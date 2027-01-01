@@ -11,7 +11,7 @@ An offline, research-only viewer for volumetric brain MRI and whole-tumor segmen
 
 ![Section MRI viewer showing a public research study](media/viewer.png)
 
-[Watch the offline gallery demo](media/demo.mp4) · [Watch the actual on-demand Analyze demo](media/live-demo.mp4)
+[Watch the offline gallery demo](media/demo.mp4) · [Watch the actual on-demand Analyze demo](media/live-demo.mp4) · [Watch the 26-second MRI slice walkthrough](media/slice-walkthrough-demo.mp4) (original scan, reference, recorded pilot prediction, and error overlay; research only).
 
 ## Run the viewer
 
