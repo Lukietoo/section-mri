@@ -1,0 +1,8 @@
+{
+  "locked_protocol_sha256": "5b491866fc8b7d053e99716ba69f62efe6b2e28e039bc869932a16b46a475ed1",
+  "component_map_sha256": "ad23e4eaacb4b7d3b5557af41d5bbdaf7aa8aadabde90dc114972cbc27719e9f",
+  "retained_id_count": 63,
+  "confirmed_components_with_multiple_retained_ids": [],
+  "status": "no_confirmed_multi_id_component_in_locked_pilot",
+  "limitations": "Source-image similarity screen only, not patient/site independence."
+}

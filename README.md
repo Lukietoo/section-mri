@@ -18,6 +18,8 @@ The optional [local viewer](live/README.md) runs the exact pinned pretrained Seg
 
 ## Research evaluation
 
+**Important split-audit finding:** an intensity-scale-aware examination of the full 484-scan dataset confirmed 114 near-identical source-volume pairs, including 48 crossing the publisher's declared splits. Nineteen of the 56 frozen-model test cases have a confirmed numerical source link to a declared train/validation image. The original full-cohort mean remains 0.9116; the 37 cases with no confirmed such link average 0.9012 (19 linked cases: 0.9319). These observed differences are not a causal measure of leakage or proof of actual historical training membership. [Read the full source-linked reanalysis](research/wide-audit/REANALYSIS.md).
+
 | Cohort | Whole-tumor Dice (mean) | Cases |
 |---|---:|---:|
 | Publisher-curated viewer examples | 0.9215 | 4 |
@@ -45,6 +47,12 @@ FLAIR-zero mean paired change was −0.2344 (descriptive paired bootstrap 95% in
 ## Pre-training data leakage audit
 
 An intensity-scale-aware audit of the original 72 proposed training-pilot studies found four near-identical MRI pairs missed by exact voxel fingerprints, including one pair crossing the provisional train/test partition. Independent full-resolution verification found identical nonzero foreground support in all 16 corresponding channels and minimum foreground Pearson correlation greater than 0.999998. Both IDs of every pair were excluded before any model training or held-out predictions, leaving a 43/10/11 revised case-level candidate set before the separate prior-source context screen; no patient identity or site independence claim. [Audit finding, actual image comparison and reproducibility evidence](research/leakage-audit/README.md).
+
+## Dataset-wide source audit
+
+All 116,886 unordered source-image pairs were screened, all 333 flags confirmed or rejected using full-resolution four-sequence comparisons, and all 1,936 published sequence fingerprints matched. Twenty previously documented repeated-range controls were confirmed; 94 confirmed pairs were outside those control ranges (not a novelty claim). Twenty-six of 72 publisher test IDs have a confirmed source-image link to train/validation. The 63 retained IDs of our separate locked training pilot do not share any confirmed pair component. These tests cannot establish patient or site independence.
+
+[Complete source-only audit report](research/wide-audit/SOURCE-AUDIT.md) · [Auditable source code, protocols, and evidence](research/wide-audit/source-audit-evidence.zip) · [Case-level linkage reanalysis](research/wide-audit/REANALYSIS.md) · [Reanalysis code and results](research/wide-audit/reanalysis-evidence.zip).
 
 ## Explore model failure modes
 
