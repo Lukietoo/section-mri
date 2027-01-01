@@ -27,6 +27,10 @@ jobs:
         run: |
           python3 research/verify_evidence.py
           python3 -m unittest discover -s research -p test_verify_evidence.py -v
+      - name: Verify dataset-wide source audit and linkage reanalysis
+        run: |
+          python3 research/wide-audit/verify_committed.py
+          python3 -m unittest discover -s research/wide-audit -p test_verify_committed.py -v
       - name: Analytic research-method tests
         run: |
           python3 -m venv "$RUNNER_TEMP/section-venv"
