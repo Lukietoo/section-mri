@@ -35,8 +35,7 @@ python live/server.py --inputs evaluation-input --port 8765
 ```
 
 Open **http://127.0.0.1:8765** in a recent Chromium browser. Internet access is needed only
-for fetching the licensed research assets and dependencies above; after setup all app
-preview, analysis and rendering traffic stays on loopback. Press Ctrl+C in the running
+for fetching the licensed research assets and dependencies above. The app HTTP interface stays on loopback. Section sets the documented ORT_DISABLE_TELEMETRY=1 before initializing ONNX Runtime to prevent native 1DS telemetry; the API opt-out is also applied. See the [pinned runtime privacy notice](https://github.com/microsoft/onnxruntime/blob/v1.32.0/docs/Privacy.md#disabling-telemetry). Press Ctrl+C in the running
 terminal to stop the server (and terminate an active inference child). Use another local
 port with `--port` if necessary. It intentionally binds only to 127.0.0.1 rather than
 exposing the server on the network. Do not reverse-proxy or deploy this local demo publicly.
@@ -135,3 +134,5 @@ the local job to remain idle. None starts model inference.
 The recovered source was independently re-tested end-to-end after the reset. Actual Analyze produced the exact prior pinned CPU mask and passed 3,110 pixel checks, linked viewer navigation, and touch emulation. See the final section of VERIFICATION.md and live-retest.log. The accompanying live demo is an actual recording; only the waiting interval was accelerated and labeled. The video is separate from the earlier offline gallery demo.
 
 The cancellation regression exercises the actual local viewer and pinned weights: start, cancel a running CPU job, check cancelled result is unavailable, start again, reject a stale cancellation ID, and verify the completed model mask. A 390px touch-emulated browser also starts and cancels an actual analysis. Run `PYTHON=/path/to/venv/bin/python CHROMIUM=/path/to/chromium node live/test_cancel_live.cjs evaluation-input`.
+
+Starting Analyze again from a prior result switches to the source-only study page while the new inference runs; cancelling returns to source-only with no falsely labeled current-run metric. The actual browser rerun-state regression uses the pinned model and verifies both result URLs are unavailable after a new run is cancelled.

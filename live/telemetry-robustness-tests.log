@@ -1,0 +1,11 @@
+test_locked_order_and_optional_scope (test_orchestration.TestOrchestration.test_locked_order_and_optional_scope) ... ok
+test_known_dice_and_empty (test_robustness.TestStressTest.test_known_dice_and_empty) ... ok
+test_perturbations_do_not_modify_input_or_other_channels (test_robustness.TestStressTest.test_perturbations_do_not_modify_input_or_other_channels) ... ok
+test_sliding_coverage (test_robustness.TestStressTest.test_sliding_coverage) ... ok
+test_incomplete_or_failed_omits_mean (test_summary.TestPairedSummary.test_incomplete_or_failed_omits_mean) ... ok
+test_paired_stats_and_repeatability (test_summary.TestPairedSummary.test_paired_stats_and_repeatability) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.107s
+
+OK

@@ -6,6 +6,8 @@
   const status=document.getElementById('analysis-status');
   const open=document.getElementById('open-result');
   const resultId=document.currentScript.dataset.result;
+  const resultSummary=document.getElementById('result-summary');
+  const labelPrevious=()=>{if(resultSummary&&resultSummary.textContent.startsWith('Current run:'))resultSummary.textContent=resultSummary.textContent.replace('Current run:','Previous run:')};
   let pending=null, timer=null, canceling=false;
   const poll=async()=>{
     clearTimeout(timer);
@@ -14,7 +16,11 @@
       if(!res.ok)throw Error('Status unavailable');
       const data=await res.json();
       open.hidden=true;
+      if(resultId&&data.id!==resultId)labelPrevious();
       const busy=data.state==='running'||data.state==='cancelling';
+      if(busy&&resultId&&data.case===study.value&&data.id!==resultId){
+        location.replace('/?case='+encodeURIComponent(study.value));return;
+      }
       cancel.hidden=!(busy&&data.case===study.value);
       cancel.disabled=canceling||data.state==='cancelling';
       button.disabled=busy; study.disabled=busy;
@@ -50,7 +56,7 @@
       const res=await fetch('/analyze',{method:'POST',headers:{'Content-Type':'application/json'},
                                       body:JSON.stringify({case:study.value})});
       const data=await res.json();
-      if(res.status===202){pending=data.id;await poll();}
+      if(res.status===202){pending=data.id;if(resultId){labelPrevious();location.replace('/?case='+encodeURIComponent(study.value));return;}await poll();}
       else if(res.status===409){await poll();}
       else {status.textContent=data.error||'Could not start analysis.';button.disabled=false;study.disabled=false;}
     }catch{await poll();}

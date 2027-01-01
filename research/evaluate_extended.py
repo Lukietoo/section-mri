@@ -3,7 +3,11 @@ Official MSD inputs acquired by fetch_extended_cases.py. No case substitutions."
 import argparse, contextlib, hashlib,json,pathlib,platform,traceback
 import nibabel as nib
 import numpy as np
+# Set the documented full 1DS telemetry opt-out before runtime initialization.
+import os
+os.environ["ORT_DISABLE_TELEMETRY"] = "1"
 import onnxruntime as ort
+ort.disable_telemetry_events()
 from run_prediction import run,EXPECTED_SHA
 from evaluate_samples import metrics
 
