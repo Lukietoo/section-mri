@@ -1,0 +1,63 @@
+{
+  "research_question": "How much does simulated missing FLAIR or T1ce change the frozen four-channel SegResNet whole-tumor Dice for a previously fixed 12-case non-demo public MRI sample?",
+  "selection": "The initial_12_case_ids field of the existing locked 56-case parent manifest, in exact original order. No case selection based on baseline or perturbation results. The baseline complete-input result is already known; this protocol is declared before perturbation inference.",
+  "source_plan_sha256": "65449896bbb77a371eb39653c6a27d3efb5dbe571bc190e14a1f35103c98fb32",
+  "source_evaluation_sha256": "d54b9c6c5bd86d65351ed09e54d1f89e6de54db279deccd02b17b7ab8b5b1be8",
+  "model_sha256": "5304a90200c56e269d4f072f26da43a03cf24c138c8b74a466263a2d7a8971d7",
+  "cohort": [
+    "BRATS_267",
+    "BRATS_229",
+    "BRATS_228",
+    "BRATS_089",
+    "BRATS_191",
+    "BRATS_093",
+    "BRATS_464",
+    "BRATS_157",
+    "BRATS_197",
+    "BRATS_218",
+    "BRATS_327",
+    "BRATS_264"
+  ],
+  "channel_order": [
+    "FLAIR",
+    "T1",
+    "T1ce",
+    "T2"
+  ],
+  "primary_conditions": [
+    "no_flair_zero",
+    "no_t1ce_zero"
+  ],
+  "primary_hypothesis": "Each missing channel has a negative mean paired difference (perturbed minus complete-input whole-tumor Dice).",
+  "secondary": "Report channel-to-channel paired differences descriptively, not a superiority claim. Exploratory T2-for-FLAIR copy substitution on the first four fixed cases, comparing to FLAIR-zero and complete input. This is a synthetic tensor substitution, not a real FLAIR image and not a clinical recommendation.",
+  "exploratory_condition": "no_flair_copy_t2",
+  "exploratory_cases": [
+    "BRATS_267",
+    "BRATS_229",
+    "BRATS_228",
+    "BRATS_089"
+  ],
+  "control": "Rerun complete input for the first fixed case and demand exact voxel agreement with the existing baseline mask before perturbing any case.",
+  "method": "Exact parent preprocessing and crop from all four complete co-registered sequences, then mask a selected normalized channel with all zeros or replace missing normalized FLAIR with normalized T2. Freeze geometry/window grid/threshold and weights across conditions. No training, no threshold tuning, no reference input to inference. This is a controlled stress test; complete-input crop is available by design, not evidence for prospectively missing scans.",
+  "metrics": "Primary equal-weight per-case Dice; paired condition-minus-complete mean, median, extrema, all 12 cases and deterministic 10,000 paired bootstrap replicates with seed 1729, percentile 95% descriptive interval. No hypothesis tests or claims of generalization. Secondary each case precision, voxel recall, predicted volume, false positives, false negatives, mask agreement with complete baseline; empty predictions retained (positive reference => Dice=0); failures documented and no substitution.",
+  "frozen_threshold": "whole-tumor output logits averaged uniformly across 160^3 sliding windows at stride 80; >0 after unpadding",
+  "stop_rule": "Run the complete-input control then each zero-channel condition for all fixed 12 cases. An exploratory fixed four-case T2 copy condition is optional if compute budget allows, with no cherry-picking or promotion based on outcomes. If interruption report exact completion counts, no complete aggregate except fully paired conditions.",
+  "limitations": "Retrospective simulation on complete, preprocessed data; fixed existing model and publisher split, not independent clinical validation, no tumor-negative subjects, no real missing acquisitions, no clinical utility/diagnosis claims. Existing split audited for exact fingerprints and known scaled duplicates excluded; patient/site independence not independently established. Missing-modality training approach already published. No novelty claim.",
+  "primary_sources": [
+    {
+      "citation": "Feng X et al. Brain Tumor Segmentation for Multi-Modal MRI with Missing Information. J Digit Imaging 2023. 36:2075\u20132087.",
+      "url": "https://doi.org/10.1007/s10278-023-00860-7",
+      "relevance": "Original sequence-dropout study compared zeroed missing channels with and without training-time sequence dropout; this motivates a frozen-model zero-ablation baseline."
+    },
+    {
+      "citation": "Shen Y, Gao M. Brain Tumor Segmentation on MRI with Missing Modalities. IPMI 2019:417\u2013428.",
+      "url": "https://doi.org/10.1007/978-3-030-20351-1_32",
+      "relevance": "Their model uses channel-independent encoding, feature fusion and channel dropout; their results support studying dependence on which channel is absent."
+    },
+    {
+      "citation": "BraSyn challenge: Brain MR Image Synthesis for Tumor Segmentation (2023).",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10441440/",
+      "relevance": "Primary challenge description identifies incomplete MRI protocols as motivation for image synthesis research. We do not synthesize missing images here."
+    }
+  ]
+}

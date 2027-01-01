@@ -1,0 +1,58 @@
+# Section
+
+An offline, research-only viewer for volumetric brain MRI and whole-tumor segmentation. Inspect four MRI sequences in synchronized axial, coronal and sagittal slices, compare real pretrained segmentation results with the dataset's reference annotation, and adjust overlay opacity and contrast.
+
+![Section MRI viewer showing a public research study](media/viewer.png)
+
+[Watch the offline gallery demo](media/demo.mp4) · [Watch the actual on-demand Analyze demo](media/live-demo.mp4)
+
+## Run the viewer
+
+Download `Section-MRI-Gallery.html` and open it in a recent Chromium browser. All four de-identified public research examples are bundled in the offline HTML. No registration, network, server, account, API, or upload is needed. The masks are precomputed from actual CPU model inference, not calculated inside this standalone viewer. The single-study version is `Section-MRI-Viewer.html`.
+
+## Real local model inference
+
+The optional [local viewer](live/README.md) runs the exact pinned pretrained SegResNet on demand for allowlisted public research studies, without uploading scans. The latest actual browser test started Analyze, ran CPU ONNX inference, and produced a fresh native mask that matched the previous independent prediction byte-for-byte. The test used two windows, 38.2 seconds of CPU model execution and 46.2 seconds end to end on this machine; not a general runtime estimate. During conversion to a 29-second actual demo, only the waiting interval was played at 6× and labeled.
+
+![Actual live inference result](media/live-result.png)
+
+## Research evaluation
+
+| Cohort | Whole-tumor Dice (mean) | Cases |
+|---|---:|---:|
+| Publisher-curated viewer examples | 0.9215 | 4 |
+| Fixed initial non-demo subset | 0.8964 | 12 |
+| All eligible non-demo cases (includes the 12) | 0.9116 | 56 |
+
+The 56-case cohort excludes publisher demo IDs and known intensity-scaled repeated scan IDs from the model publisher's declared test split. All 56 completed, and all 224 canonical modality fingerprints matched the publisher's records. Three cases had Dice below 0.8. This is an evaluation of a **pretrained** 3D SegResNet model (not a new trained model), using Medical Segmentation Decathlon Task01 BrainTumour. This measures overlap on annotated, tumor-positive research cases; it is not detection accuracy, clinical sensitivity/specificity, or external validation. We audit published split records, not the historical training process.
+
+[Full per-case evaluation](research/RESULTS.md) · [Reproduction and model attribution](README-MODEL.md) · [Data provenance](README-SOURCE.md)
+
+## Missing-sequence robustness experiment
+
+We predeclared a paired perturbation experiment on 12 fixed non-demo research cases from the above 56-case cohort. Same pretrained model, same complete-input normalization/crop and threshold, only one channel zeroed, no training or exclusions.
+
+| Simulated input | Mean whole-tumor Dice (n=12) |
+|---|---:|
+| Complete | 0.8964 |
+| FLAIR zero | 0.6620 |
+| T1 post-contrast zero | 0.8801 |
+
+FLAIR-zero mean paired change was −0.2344 (descriptive paired bootstrap 95% interval −0.3633 to −0.1215), with 11/12 cases declining. Removing T1 post-contrast had a smaller average change in whole-tumor overlap (−0.0163). All 24 primary and 4 fixed exploratory perturbations plus complete-input control ran. A simple T2 tensor substitution improved FLAIR-zero mean by 0.0297 on the predeclared four-case exploratory subset, but did not restore the complete-input result. These are synthetic perturbations of one frozen model, not actual missing acquisitions, clinical validity, or a novel method. No new model was trained.
+
+[Full research report](research/robustness/Section-MRI-Robustness-Report.md) · [Experimental protocol](research/robustness/protocol.json) · [Reproducible evidence](research/robustness/evidence.zip) · [Proposed controlled modality-dropout training plan](research/robustness/Training-Pilot-Plan.md)
+
+## Implementation
+
+- Vanilla JavaScript and Canvas; linked three-plane navigation using native voxel coordinates and spacing.
+- Reproducible Python / NumPy / nibabel / ONNX Runtime inference, constant-weight overlapping 160³ windows and fixed threshold.
+- SHA-256 checks of the embedded data, original source volumes and model weights, plus a published-split fingerprint audit.
+- Actual Chromium end-to-end tests for all study switches, both masks, opacity, window/level, corrupted data handling, and orientation with an independent asymmetric phantom.
+
+The 56-case experiment can be reproduced by running the scripts in `research/` using the exact pinned ONNX weights from [README-MODEL.md](README-MODEL.md). See [research/REPRODUCE.md](research/REPRODUCE.md). For the four-case gallery, see [README-EVALUATION.md](README-EVALUATION.md).
+
+**Research and educational use only. Not for diagnosis, treatment, or use on real patient data.** The viewer is not a medical device.
+
+## Attribution
+
+Public dataset: Medical Segmentation Decathlon (MSD) Task01 BrainTumour / BraTS 2016 and 2017. Pretrained SegResNet model and sample mirror: Mohammad Sakib Hossain. Model architecture: Myronenko (2018). The derived MRI and mask data, including the demonstration video and screenshot that contain them, are CC BY-SA 4.0; see [DATA-LICENSE.md](DATA-LICENSE.md) and the full source/model notes. No model weights or original NIfTI patient scans are committed.

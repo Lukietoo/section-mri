@@ -1,0 +1,16 @@
+cropped (130, 150, 136) padding [(15, 15), (5, 5), (12, 12)] windows 1
+window 1 / 1 elapsed_s 20.4
+{
+  "case": "BRATS_370.nii.gz",
+  "scan_sha256": "e3554faa7428f401122e089c0c043ae3ec9ce7e192d5c8aa990edce421162aeb",
+  "model_sha256": "5304a90200c56e269d4f072f26da43a03cf24c138c8b74a466263a2d7a8971d7",
+  "predicted_voxels": 43843,
+  "prediction_sha256": "6eb69298fcc717c0c609d0fedd2cc7b7e19fc15a2a4a48beaa7f7c9a76ed02a6",
+  "roi": 160,
+  "overlap": 0.5,
+  "windows": 1,
+  "threads": 1,
+  "inference_seconds": 20.88,
+  "onnxruntime": "1.32.0",
+  "python": "3.12.16"
+}

@@ -1,0 +1,16 @@
+# Section MRI — missing-sequence research pilot
+This is a controlled sensitivity evaluation of an existing pretrained segmentation model, not a trained-new model or clinical product. The exact fixed cohort, hypothesis, two primary zero-channel interventions, optional four-case copy experiment, outcome measures and data lineage were locked in protocol.json before executing perturbations.
+
+## Reproduce
+1. Extract the parent's Section-MRI-Full-Evaluation-Evidence.zip (SHA-256 0073abc860d9ca2d9ac410da20f1f44761e25ab41325de10031445a302182e46) into a local source directory. It contains the exact existing extended-evaluation-plan.json, extended-output/extended-evaluation.json, saved complete-input research prediction masks and tar offsets/digests. Use its fetch_extended_cases.py and instructions to fetch the licensed public original images and annotations into extended-input/. The code validates the exact parent source records and does not require the original 56 scans once the twelve fixed scans and labels are available at the source filenames.
+2. Create a Python 3.12 environment and install pinned versions with python -m pip install -r requirements.txt. The parent's data fetching script additionally uses requests (see parent instructions).
+3. Download the official released weights from https://huggingface.co/MohammadSakibHossain/brain-tumor-segmentation-mlops/resolve/a2759f030872aabc250ec6c6d6c0f7e7f0feee1d/models/segresnet.onnx. SHA-256 must equal 5304a90200c56e269d4f072f26da43a03cf24c138c8b74a466263a2d7a8971d7. Do not substitute weights or retrain in this evaluation.
+4. Run:
+
+    python -m unittest -v test_robustness.py test_summary.py test_orchestration.py
+    OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python run_all.py path/to/parent_source path/to/segresnet.onnx out
+    python summarize.py out report
+
+The actual complete-input control must match all baseline voxels, or the runner stops before ablation. A successful job's mask and hash are persisted atomically into results.json, enabling resumable execution; corrupt/missing checkpoint output is rejected. The sequential driver releases the ONNX process and memory after each job; this is a resource fix after an initial process was killed with exit 137 during the second primary condition. The model, exact input transformation, threshold, cohort and protocol were not changed. Two completed jobs were verified and reused. Optional --limit N stops after N newly completed jobs; subsequent calls resume safely. Failed jobs remain explicit. The --skip-optional flag omits only the optional predeclared fixed four-case copy condition; primary conditions are never skipped. The report script hashes all completed predictions and omits aggregate results for any incomplete condition.
+
+Original scans and weights are not bundled. Source/model credit: Medical Segmentation Decathlon Task01 BrainTumour (BraTS 2016/2017); pretrained SegResNet by Mohammad Sakib Hossain, original architecture by Myronenko. See the parent evidence for citations and source audit. Original open data and model/derived masks under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); preserve attribution and share-alike conditions on redistribution. No clinical or diagnostic claims.

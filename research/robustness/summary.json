@@ -1,0 +1,79 @@
+{
+  "no_flair_zero": {
+    "n": 12,
+    "mean_dice": 0.6619874125240812,
+    "median_dice": 0.7841027648792918,
+    "min_dice": 0.055169429088117554,
+    "max_dice": 0.9072099577266323,
+    "same_cohort_baseline_mean": 0.8963687581270938,
+    "mean_delta": -0.23438134560301252,
+    "median_delta": -0.16390241134184286,
+    "min_delta": -0.7738600841866418,
+    "max_delta": 0.08222081466190989,
+    "paired_bootstrap_95pct": [
+      -0.3632703419102533,
+      -0.12154520114575654
+    ],
+    "cases_lower": 11,
+    "cases_equal": 0,
+    "cases_higher": 1,
+    "empty_predictions": 0,
+    "mean_inference_seconds": 45.3025
+  },
+  "no_t1ce_zero": {
+    "n": 12,
+    "mean_dice": 0.8800680157746358,
+    "median_dice": 0.923732771537189,
+    "min_dice": 0.7730602850361176,
+    "max_dice": 0.9588602753697093,
+    "same_cohort_baseline_mean": 0.8963687581270938,
+    "mean_delta": -0.016300742352458097,
+    "median_delta": -0.00792156172839309,
+    "min_delta": -0.10957340965642837,
+    "max_delta": 0.05902821594742269,
+    "paired_bootstrap_95pct": [
+      -0.039983433669426534,
+      0.005258829315794706
+    ],
+    "cases_lower": 8,
+    "cases_equal": 0,
+    "cases_higher": 4,
+    "empty_predictions": 0,
+    "mean_inference_seconds": 38.75
+  },
+  "no_flair_copy_t2": {
+    "n": 4,
+    "mean_dice": 0.7568156448562717,
+    "median_dice": 0.8010904332842395,
+    "min_dice": 0.5941446033189153,
+    "max_dice": 0.8309371095376926,
+    "same_cohort_baseline_mean": 0.9312608141250107,
+    "mean_delta": -0.17444516926873901,
+    "median_delta": -0.150971608407517,
+    "min_delta": -0.28848909137363066,
+    "max_delta": -0.1073483688862914,
+    "paired_bootstrap_95pct": [
+      -0.24583408261363762,
+      -0.11260871260997496
+    ],
+    "cases_lower": 4,
+    "cases_equal": 0,
+    "cases_higher": 0,
+    "empty_predictions": 0,
+    "mean_inference_seconds": 37.905
+  },
+  "copy_vs_zero_exploratory": {
+    "n": 4,
+    "mean_zero": 0.7271165176106071,
+    "mean_copy": 0.7568156448562717,
+    "mean_copy_minus_zero": 0.02969912724566451,
+    "copy_higher_count": 3
+  },
+  "primary_complete_control": true,
+  "primary_completion": {
+    "no_flair_zero": 12,
+    "no_t1ce_zero": 12
+  },
+  "channel_contrast_flair_minus_t1ce": -0.21808060325055448,
+  "failures": []
+}

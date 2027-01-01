@@ -1,0 +1,1608 @@
+{
+  "protocol_sha256": "421c115196130e8a496025b291d488152b5031c078cbc25fd75e67711b22c31b",
+  "model_sha256": "5304a90200c56e269d4f072f26da43a03cf24c138c8b74a466263a2d7a8971d7",
+  "source_plan_sha256": "65449896bbb77a371eb39653c6a27d3efb5dbe571bc190e14a1f35103c98fb32",
+  "source_evaluation_sha256": "d54b9c6c5bd86d65351ed09e54d1f89e6de54db279deccd02b17b7ab8b5b1be8",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "nibabel": "5.5.0",
+  "onnxruntime": "1.32.0",
+  "threads": 1,
+  "jobs": [
+    {
+      "case": "BRATS_267",
+      "condition": "complete_control",
+      "baseline_dice": 0.9644851155454295,
+      "predicted_voxels": 79330,
+      "reference_voxels": 80434,
+      "intersection_voxels": 77045,
+      "false_positive_voxels": 2285,
+      "false_negative_voxels": 3389,
+      "dice": 0.9644851155454295,
+      "precision": 0.9711962687507878,
+      "voxel_recall": 0.9578660765347987,
+      "prediction_reference_volume_ratio": 0.9862744610488102,
+      "inference_seconds": 86.09,
+      "windows": 2,
+      "crop_shape": [
+        137,
+        167,
+        136
+      ],
+      "crop_bounds": [
+        [
+          52,
+          189
+        ],
+        [
+          26,
+          193
+        ],
+        [
+          0,
+          136
+        ]
+      ],
+      "padding": [
+        [
+          11,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "prediction_sha256": "696ed372396ca0ffa52dcbaa7d71ed4c704961e9a169163e78f00e12dd052a6b",
+      "file": "BRATS_267_complete_control.nii.gz",
+      "dice_delta": 0.0,
+      "agreement_dice_with_baseline": 1.0,
+      "exact_baseline_voxel_match": true,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_267",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.9644851155454295,
+      "predicted_voxels": 57938,
+      "reference_voxels": 80434,
+      "intersection_voxels": 56493,
+      "false_positive_voxels": 1445,
+      "false_negative_voxels": 23941,
+      "dice": 0.8165380279247246,
+      "precision": 0.9750595464116815,
+      "voxel_recall": 0.7023522391028669,
+      "prediction_reference_volume_ratio": 0.7203172787627122,
+      "inference_seconds": 110.35,
+      "windows": 2,
+      "crop_shape": [
+        137,
+        167,
+        136
+      ],
+      "crop_bounds": [
+        [
+          52,
+          189
+        ],
+        [
+          26,
+          193
+        ],
+        [
+          0,
+          136
+        ]
+      ],
+      "padding": [
+        [
+          11,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "prediction_sha256": "115f55ce3eac2c67ea60157d7d5024f314175c5e0ff4c31e0c878d1c826dc4a9",
+      "file": "BRATS_267_no_flair_zero.nii.gz",
+      "dice_delta": -0.14794708762070485,
+      "agreement_dice_with_baseline": 0.8244018999329779,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_267",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.9644851155454295,
+      "predicted_voxels": 76446,
+      "reference_voxels": 80434,
+      "intersection_voxels": 75213,
+      "false_positive_voxels": 1233,
+      "false_negative_voxels": 5221,
+      "dice": 0.9588602753697093,
+      "precision": 0.9838709677419355,
+      "voxel_recall": 0.9350896387099983,
+      "prediction_reference_volume_ratio": 0.9504189770495064,
+      "inference_seconds": 41.14,
+      "windows": 2,
+      "crop_shape": [
+        137,
+        167,
+        136
+      ],
+      "crop_bounds": [
+        [
+          52,
+          189
+        ],
+        [
+          26,
+          193
+        ],
+        [
+          0,
+          136
+        ]
+      ],
+      "padding": [
+        [
+          11,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "prediction_sha256": "976c2acbba20f574b0afc0fd601a67c9c40ad407e4454e4f665dd0f280a59b14",
+      "file": "BRATS_267_no_t1ce_zero.nii.gz",
+      "dice_delta": -0.0056248401757201805,
+      "agreement_dice_with_baseline": 0.9762351068200493,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_229",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.9291182803907162,
+      "predicted_voxels": 111473,
+      "reference_voxels": 166825,
+      "intersection_voxels": 111382,
+      "false_positive_voxels": 91,
+      "false_negative_voxels": 55443,
+      "dice": 0.8004513147776844,
+      "precision": 0.9991836588232128,
+      "voxel_recall": 0.667657725161097,
+      "prediction_reference_volume_ratio": 0.6682032069533943,
+      "inference_seconds": 41.87,
+      "windows": 2,
+      "crop_shape": [
+        140,
+        166,
+        141
+      ],
+      "crop_bounds": [
+        [
+          50,
+          190
+        ],
+        [
+          28,
+          194
+        ],
+        [
+          0,
+          141
+        ]
+      ],
+      "padding": [
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "prediction_sha256": "5167b737496d155c52a78180a3f5ec9f009850771eaddccee9cda777d2b0c4e6",
+      "file": "BRATS_229_no_flair_zero.nii.gz",
+      "dice_delta": -0.12866696561303181,
+      "agreement_dice_with_baseline": 0.8601748730915478,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_229",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.9291182803907162,
+      "predicted_voxels": 144556,
+      "reference_voxels": 166825,
+      "intersection_voxels": 143064,
+      "false_positive_voxels": 1492,
+      "false_negative_voxels": 23761,
+      "dice": 0.9188999971096502,
+      "precision": 0.989678740418938,
+      "voxel_recall": 0.8575693091563015,
+      "prediction_reference_volume_ratio": 0.8665128128278136,
+      "inference_seconds": 44.26,
+      "windows": 2,
+      "crop_shape": [
+        140,
+        166,
+        141
+      ],
+      "crop_bounds": [
+        [
+          50,
+          190
+        ],
+        [
+          28,
+          194
+        ],
+        [
+          0,
+          141
+        ]
+      ],
+      "padding": [
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "prediction_sha256": "388b02430aa8a8df5b23fdfc235e6c769b9656f194ff2281654c9f22e7db4663",
+      "file": "BRATS_229_no_t1ce_zero.nii.gz",
+      "dice_delta": -0.010218283281065998,
+      "agreement_dice_with_baseline": 0.9737923102201774,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_228",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.8826336946925459,
+      "predicted_voxels": 41622,
+      "reference_voxels": 117088,
+      "intersection_voxels": 41560,
+      "false_positive_voxels": 62,
+      "false_negative_voxels": 75528,
+      "dice": 0.5237225127591204,
+      "precision": 0.9985104031521791,
+      "voxel_recall": 0.3549467067504783,
+      "prediction_reference_volume_ratio": 0.35547622301175186,
+      "inference_seconds": 36.28,
+      "windows": 2,
+      "crop_shape": [
+        131,
+        168,
+        131
+      ],
+      "crop_bounds": [
+        [
+          56,
+          187
+        ],
+        [
+          27,
+          195
+        ],
+        [
+          7,
+          138
+        ]
+      ],
+      "padding": [
+        [
+          14,
+          15
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "prediction_sha256": "57504ee30ca3576299743d0bf3eb2c58700445887427fc7f36349062aef3cd1c",
+      "file": "BRATS_228_no_flair_zero.nii.gz",
+      "dice_delta": -0.3589111819334255,
+      "agreement_dice_with_baseline": 0.5636778558030242,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_228",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.8826336946925459,
+      "predicted_voxels": 77554,
+      "reference_voxels": 117088,
+      "intersection_voxels": 75235,
+      "false_positive_voxels": 2319,
+      "false_negative_voxels": 41853,
+      "dice": 0.7730602850361176,
+      "precision": 0.9700982541197102,
+      "voxel_recall": 0.6425509018857611,
+      "prediction_reference_volume_ratio": 0.6623565181743646,
+      "inference_seconds": 39.05,
+      "windows": 2,
+      "crop_shape": [
+        131,
+        168,
+        131
+      ],
+      "crop_bounds": [
+        [
+          56,
+          187
+        ],
+        [
+          27,
+          195
+        ],
+        [
+          7,
+          138
+        ]
+      ],
+      "padding": [
+        [
+          14,
+          15
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "prediction_sha256": "48a7bb854cf9ebfd280f47d1c246528520a58480e6f3aedc9095ab760ab36373",
+      "file": "BRATS_228_no_t1ce_zero.nii.gz",
+      "dice_delta": -0.10957340965642837,
+      "agreement_dice_with_baseline": 0.8383758612238229,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_089",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.9488061658713511,
+      "predicted_voxels": 113988,
+      "reference_voxels": 182336,
+      "intersection_voxels": 113752,
+      "false_positive_voxels": 236,
+      "false_negative_voxels": 68584,
+      "dice": 0.7677542149808992,
+      "precision": 0.9979296066252588,
+      "voxel_recall": 0.6238592488592488,
+      "prediction_reference_volume_ratio": 0.6251535626535627,
+      "inference_seconds": 45.68,
+      "windows": 2,
+      "crop_shape": [
+        136,
+        175,
+        142
+      ],
+      "crop_bounds": [
+        [
+          53,
+          189
+        ],
+        [
+          25,
+          200
+        ],
+        [
+          0,
+          142
+        ]
+      ],
+      "padding": [
+        [
+          12,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "prediction_sha256": "32045f1affef27a91f0dac22aa7d1e4577f06c8fdb434d0e3033e25ecca8ddc9",
+      "file": "BRATS_089_no_flair_zero.nii.gz",
+      "dice_delta": -0.1810519508904519,
+      "agreement_dice_with_baseline": 0.8120192324853382,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_089",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.9488061658713511,
+      "predicted_voxels": 170710,
+      "reference_voxels": 182336,
+      "intersection_voxels": 169045,
+      "false_positive_voxels": 1665,
+      "false_negative_voxels": 13291,
+      "dice": 0.9576372484038908,
+      "precision": 0.9902466170698846,
+      "voxel_recall": 0.927107098982099,
+      "prediction_reference_volume_ratio": 0.9362385924885925,
+      "inference_seconds": 45.95,
+      "windows": 2,
+      "crop_shape": [
+        136,
+        175,
+        142
+      ],
+      "crop_bounds": [
+        [
+          53,
+          189
+        ],
+        [
+          25,
+          200
+        ],
+        [
+          0,
+          142
+        ]
+      ],
+      "padding": [
+        [
+          12,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "prediction_sha256": "a5f71322ee473c5248af57d55ea0842056920dd093e61c48d8ed45b97b6d708d",
+      "file": "BRATS_089_no_t1ce_zero.nii.gz",
+      "dice_delta": 0.008831082532539614,
+      "agreement_dice_with_baseline": 0.9816518391203807,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_191",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.963873989657839,
+      "predicted_voxels": 133972,
+      "reference_voxels": 183470,
+      "intersection_voxels": 133074,
+      "false_positive_voxels": 898,
+      "false_negative_voxels": 50396,
+      "dice": 0.8384145765210652,
+      "precision": 0.9932971068581494,
+      "voxel_recall": 0.725317490597918,
+      "prediction_reference_volume_ratio": 0.7302120237641031,
+      "inference_seconds": 21.16,
+      "windows": 1,
+      "crop_shape": [
+        142,
+        157,
+        131
+      ],
+      "crop_bounds": [
+        [
+          50,
+          192
+        ],
+        [
+          33,
+          190
+        ],
+        [
+          8,
+          139
+        ]
+      ],
+      "padding": [
+        [
+          9,
+          9
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "prediction_sha256": "88569f9a23e229e20dbbdf610cb3601054449df50c856ca2e8d5a55085c47bb9",
+      "file": "BRATS_191_no_flair_zero.nii.gz",
+      "dice_delta": -0.12545941313677378,
+      "agreement_dice_with_baseline": 0.8517693687493827,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_191",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.963873989657839,
+      "predicted_voxels": 173817,
+      "reference_voxels": 183470,
+      "intersection_voxels": 169480,
+      "false_positive_voxels": 4337,
+      "false_negative_voxels": 13990,
+      "dice": 0.9487051026205824,
+      "precision": 0.9750484705178435,
+      "voxel_recall": 0.9237477516760233,
+      "prediction_reference_volume_ratio": 0.9473864937046929,
+      "inference_seconds": 20.62,
+      "windows": 1,
+      "crop_shape": [
+        142,
+        157,
+        131
+      ],
+      "crop_bounds": [
+        [
+          50,
+          192
+        ],
+        [
+          33,
+          190
+        ],
+        [
+          8,
+          139
+        ]
+      ],
+      "padding": [
+        [
+          9,
+          9
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "prediction_sha256": "5147c0328a9eefca5c6a2db444a9223135c7239da0088ab873d83fb7e7e63fca",
+      "file": "BRATS_191_no_t1ce_zero.nii.gz",
+      "dice_delta": -0.015168887037256606,
+      "agreement_dice_with_baseline": 0.9656558688658068,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_093",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.9445211011644342,
+      "predicted_voxels": 118990,
+      "reference_voxels": 175707,
+      "intersection_voxels": 112672,
+      "false_positive_voxels": 6318,
+      "false_negative_voxels": 63035,
+      "dice": 0.7646633661014534,
+      "precision": 0.9469031011009329,
+      "voxel_recall": 0.6412493526154337,
+      "prediction_reference_volume_ratio": 0.6772069411008099,
+      "inference_seconds": 44.18,
+      "windows": 2,
+      "crop_shape": [
+        136,
+        163,
+        137
+      ],
+      "crop_bounds": [
+        [
+          53,
+          189
+        ],
+        [
+          26,
+          189
+        ],
+        [
+          0,
+          137
+        ]
+      ],
+      "padding": [
+        [
+          12,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "prediction_sha256": "e385eb8cb0d3eea5c4c4ef42b16d3c1a680f8755d051abcf13885de8eb315328",
+      "file": "BRATS_093_no_flair_zero.nii.gz",
+      "dice_delta": -0.17985773506298086,
+      "agreement_dice_with_baseline": 0.756102197424721,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_093",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.9445211011644342,
+      "predicted_voxels": 175735,
+      "reference_voxels": 175707,
+      "intersection_voxels": 166959,
+      "false_positive_voxels": 8776,
+      "false_negative_voxels": 8748,
+      "dice": 0.9501368646889102,
+      "precision": 0.9500611716504965,
+      "voxel_recall": 0.9502125697894791,
+      "prediction_reference_volume_ratio": 1.000159356200948,
+      "inference_seconds": 44.6,
+      "windows": 2,
+      "crop_shape": [
+        136,
+        163,
+        137
+      ],
+      "crop_bounds": [
+        [
+          53,
+          189
+        ],
+        [
+          26,
+          189
+        ],
+        [
+          0,
+          137
+        ]
+      ],
+      "padding": [
+        [
+          12,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "prediction_sha256": "c264f5f5515857c6ae53b820c8ba5c3a10aebe6b734867d447a44b318810a327",
+      "file": "BRATS_093_no_t1ce_zero.nii.gz",
+      "dice_delta": 0.005615763524476014,
+      "agreement_dice_with_baseline": 0.9649855859291747,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_464",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.945412029893036,
+      "predicted_voxels": 78760,
+      "reference_voxels": 91560,
+      "intersection_voxels": 77258,
+      "false_positive_voxels": 1502,
+      "false_negative_voxels": 14302,
+      "dice": 0.9072099577266323,
+      "precision": 0.980929405789741,
+      "voxel_recall": 0.8437964176496286,
+      "prediction_reference_volume_ratio": 0.8602009611183923,
+      "inference_seconds": 45.96,
+      "windows": 2,
+      "crop_shape": [
+        128,
+        163,
+        139
+      ],
+      "crop_bounds": [
+        [
+          58,
+          186
+        ],
+        [
+          29,
+          192
+        ],
+        [
+          4,
+          143
+        ]
+      ],
+      "padding": [
+        [
+          16,
+          16
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "prediction_sha256": "41245eb7100e9f644119e85024bae7fd391086d65c1e6a4fb14b3c37d7055dd6",
+      "file": "BRATS_464_no_flair_zero.nii.gz",
+      "dice_delta": -0.0382020721664037,
+      "agreement_dice_with_baseline": 0.8737554849020482,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_464",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.945412029893036,
+      "predicted_voxels": 88366,
+      "reference_voxels": 91560,
+      "intersection_voxels": 84564,
+      "false_positive_voxels": 3802,
+      "false_negative_voxels": 6996,
+      "dice": 0.939986438869313,
+      "precision": 0.9569744019192902,
+      "voxel_recall": 0.9235910878112713,
+      "prediction_reference_volume_ratio": 0.9651157710790739,
+      "inference_seconds": 41.41,
+      "windows": 2,
+      "crop_shape": [
+        128,
+        163,
+        139
+      ],
+      "crop_bounds": [
+        [
+          58,
+          186
+        ],
+        [
+          29,
+          192
+        ],
+        [
+          4,
+          143
+        ]
+      ],
+      "padding": [
+        [
+          16,
+          16
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "prediction_sha256": "c59c9b0ee566df59f51496087bbb26c622004ada69be2480c89d39f07de0c243",
+      "file": "BRATS_464_no_t1ce_zero.nii.gz",
+      "dice_delta": -0.005425591023722975,
+      "agreement_dice_with_baseline": 0.9449494597794121,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_157",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.8290295132747593,
+      "predicted_voxels": 17340,
+      "reference_voxels": 176753,
+      "intersection_voxels": 5354,
+      "false_positive_voxels": 11986,
+      "false_negative_voxels": 171399,
+      "dice": 0.055169429088117554,
+      "precision": 0.3087658592848904,
+      "voxel_recall": 0.030290857863798634,
+      "prediction_reference_volume_ratio": 0.09810300249500715,
+      "inference_seconds": 37.96,
+      "windows": 2,
+      "crop_shape": [
+        141,
+        173,
+        139
+      ],
+      "crop_bounds": [
+        [
+          49,
+          190
+        ],
+        [
+          24,
+          197
+        ],
+        [
+          0,
+          139
+        ]
+      ],
+      "padding": [
+        [
+          9,
+          10
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "prediction_sha256": "b39362c3603cc97b66b71e609524ae819607c5827c5013100778c7dd2162b857",
+      "file": "BRATS_157_no_flair_zero.nii.gz",
+      "dice_delta": -0.7738600841866418,
+      "agreement_dice_with_baseline": 0.06931039396805244,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_157",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.8290295132747593,
+      "predicted_voxels": 128539,
+      "reference_voxels": 176753,
+      "intersection_voxels": 119432,
+      "false_positive_voxels": 9107,
+      "false_negative_voxels": 57321,
+      "dice": 0.7824115928357114,
+      "precision": 0.929149907810081,
+      "voxel_recall": 0.6756999881190136,
+      "prediction_reference_volume_ratio": 0.7272238660729945,
+      "inference_seconds": 38.28,
+      "windows": 2,
+      "crop_shape": [
+        141,
+        173,
+        139
+      ],
+      "crop_bounds": [
+        [
+          49,
+          190
+        ],
+        [
+          24,
+          197
+        ],
+        [
+          0,
+          139
+        ]
+      ],
+      "padding": [
+        [
+          9,
+          10
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "prediction_sha256": "1bf7d8ce8d3425dcfc37b32077b49fa60afdd8ba7f3fce25c197e28b5c8bcf1d",
+      "file": "BRATS_157_no_t1ce_zero.nii.gz",
+      "dice_delta": -0.04661792043904789,
+      "agreement_dice_with_baseline": 0.8973442730356921,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_197",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.7801051497818806,
+      "predicted_voxels": 120648,
+      "reference_voxels": 113287,
+      "intersection_voxels": 42036,
+      "false_positive_voxels": 78612,
+      "false_negative_voxels": 71251,
+      "dice": 0.3593818795819351,
+      "precision": 0.348418539884623,
+      "voxel_recall": 0.37105757942217554,
+      "prediction_reference_volume_ratio": 1.0649765639482023,
+      "inference_seconds": 36.58,
+      "windows": 2,
+      "crop_shape": [
+        148,
+        179,
+        136
+      ],
+      "crop_bounds": [
+        [
+          46,
+          194
+        ],
+        [
+          25,
+          204
+        ],
+        [
+          1,
+          137
+        ]
+      ],
+      "padding": [
+        [
+          6,
+          6
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "prediction_sha256": "0634af3f564ad9fde2c089be4816d0832aed9d9e4142aa16ba7e43daa12dbd44",
+      "file": "BRATS_197_no_flair_zero.nii.gz",
+      "dice_delta": -0.4207232701999455,
+      "agreement_dice_with_baseline": 0.21226446437894536,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_197",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.7801051497818806,
+      "predicted_voxels": 93175,
+      "reference_voxels": 113287,
+      "intersection_voxels": 80772,
+      "false_positive_voxels": 12403,
+      "false_negative_voxels": 32515,
+      "dice": 0.7824393835185167,
+      "precision": 0.8668848940166354,
+      "voxel_recall": 0.7129856029376715,
+      "prediction_reference_volume_ratio": 0.8224685974560187,
+      "inference_seconds": 38.0,
+      "windows": 2,
+      "crop_shape": [
+        148,
+        179,
+        136
+      ],
+      "crop_bounds": [
+        [
+          46,
+          194
+        ],
+        [
+          25,
+          204
+        ],
+        [
+          1,
+          137
+        ]
+      ],
+      "padding": [
+        [
+          6,
+          6
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "prediction_sha256": "27b6b25bff91ff23768d84340121669f10f02ba63118da0f6ddd74fbbc724b8a",
+      "file": "BRATS_197_no_t1ce_zero.nii.gz",
+      "dice_delta": 0.0023342337366361043,
+      "agreement_dice_with_baseline": 0.9352516414961494,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_218",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.7822381719140772,
+      "predicted_voxels": 114106,
+      "reference_voxels": 138799,
+      "intersection_voxels": 109313,
+      "false_positive_voxels": 4793,
+      "false_negative_voxels": 29486,
+      "dice": 0.8644589865759871,
+      "precision": 0.957995197447987,
+      "voxel_recall": 0.787563310974863,
+      "prediction_reference_volume_ratio": 0.8220952600523058,
+      "inference_seconds": 40.49,
+      "windows": 2,
+      "crop_shape": [
+        138,
+        181,
+        145
+      ],
+      "crop_bounds": [
+        [
+          52,
+          190
+        ],
+        [
+          20,
+          201
+        ],
+        [
+          0,
+          145
+        ]
+      ],
+      "padding": [
+        [
+          11,
+          11
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "prediction_sha256": "45d533d7a4eb4f5d9a6a15d8e41d5d5d7cef1a4627ec6a77f9b6727e63d83658",
+      "file": "BRATS_218_no_flair_zero.nii.gz",
+      "dice_delta": 0.08222081466190989,
+      "agreement_dice_with_baseline": 0.6631197352731313,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_218",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.7822381719140772,
+      "predicted_voxels": 109403,
+      "reference_voxels": 138799,
+      "intersection_voxels": 104402,
+      "false_positive_voxels": 5001,
+      "false_negative_voxels": 34397,
+      "dice": 0.8412663878614999,
+      "precision": 0.954288273630522,
+      "voxel_recall": 0.7521812116801995,
+      "prediction_reference_volume_ratio": 0.7882117306320651,
+      "inference_seconds": 37.98,
+      "windows": 2,
+      "crop_shape": [
+        138,
+        181,
+        145
+      ],
+      "crop_bounds": [
+        [
+          52,
+          190
+        ],
+        [
+          20,
+          201
+        ],
+        [
+          0,
+          145
+        ]
+      ],
+      "padding": [
+        [
+          11,
+          11
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "prediction_sha256": "2814501dadeffd9afa74c70d56fa02ec0e8e7dc9c246d68466f515cfc115249b",
+      "file": "BRATS_218_no_t1ce_zero.nii.gz",
+      "dice_delta": 0.05902821594742269,
+      "agreement_dice_with_baseline": 0.9222304963844089,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_327",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.9417760592930812,
+      "predicted_voxels": 85501,
+      "reference_voxels": 122656,
+      "intersection_voxels": 83815,
+      "false_positive_voxels": 1686,
+      "false_negative_voxels": 38841,
+      "dice": 0.8053056106688702,
+      "precision": 0.9802809323867557,
+      "voxel_recall": 0.6833338768588573,
+      "prediction_reference_volume_ratio": 0.6970796373597704,
+      "inference_seconds": 44.78,
+      "windows": 2,
+      "crop_shape": [
+        133,
+        167,
+        140
+      ],
+      "crop_bounds": [
+        [
+          56,
+          189
+        ],
+        [
+          29,
+          196
+        ],
+        [
+          3,
+          143
+        ]
+      ],
+      "padding": [
+        [
+          13,
+          14
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "prediction_sha256": "35d41a5acaf56e74a9a8cfb3798d26898d09ebc86fa2c6aaf7dc0a4bd0c11131",
+      "file": "BRATS_327_no_flair_zero.nii.gz",
+      "dice_delta": -0.13647044862421098,
+      "agreement_dice_with_baseline": 0.8065090742429468,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_327",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.9417760592930812,
+      "predicted_voxels": 132333,
+      "reference_voxels": 122656,
+      "intersection_voxels": 118387,
+      "false_positive_voxels": 13946,
+      "false_negative_voxels": 4269,
+      "dice": 0.9285655459647278,
+      "precision": 0.8946143441167358,
+      "voxel_recall": 0.9651953430733107,
+      "prediction_reference_volume_ratio": 1.0788954474302113,
+      "inference_seconds": 36.88,
+      "windows": 2,
+      "crop_shape": [
+        133,
+        167,
+        140
+      ],
+      "crop_bounds": [
+        [
+          56,
+          189
+        ],
+        [
+          29,
+          196
+        ],
+        [
+          3,
+          143
+        ]
+      ],
+      "padding": [
+        [
+          13,
+          14
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "prediction_sha256": "aeb4cc455b998336b0f00007b85c72273069cd82a126ea10f8627260f2713640",
+      "file": "BRATS_327_no_t1ce_zero.nii.gz",
+      "dice_delta": -0.013210513328353324,
+      "agreement_dice_with_baseline": 0.974206402940323,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_264",
+      "condition": "no_flair_zero",
+      "baseline_dice": 0.8444258260459758,
+      "predicted_voxels": 8467,
+      "reference_voxels": 25060,
+      "intersection_voxels": 7389,
+      "false_positive_voxels": 1078,
+      "false_negative_voxels": 17671,
+      "dice": 0.44077907358248575,
+      "precision": 0.8726821778670131,
+      "voxel_recall": 0.29485235434956103,
+      "prediction_reference_volume_ratio": 0.3378691141260974,
+      "inference_seconds": 38.34,
+      "windows": 2,
+      "crop_shape": [
+        143,
+        163,
+        119
+      ],
+      "crop_bounds": [
+        [
+          52,
+          195
+        ],
+        [
+          29,
+          192
+        ],
+        [
+          22,
+          141
+        ]
+      ],
+      "padding": [
+        [
+          8,
+          9
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          21
+        ]
+      ],
+      "prediction_sha256": "39f917a6685eadde0d81df6c10bc40d2a9c0d4ddd4e6f098fdf0c6d96b8545a4",
+      "file": "BRATS_264_no_flair_zero.nii.gz",
+      "dice_delta": -0.4036467524634901,
+      "agreement_dice_with_baseline": 0.3723033072878274,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_264",
+      "condition": "no_t1ce_zero",
+      "baseline_dice": 0.8444258260459758,
+      "predicted_voxels": 38118,
+      "reference_voxels": 25060,
+      "intersection_voxels": 24603,
+      "false_positive_voxels": 13515,
+      "false_negative_voxels": 457,
+      "dice": 0.7788470670169996,
+      "precision": 0.6454430977490949,
+      "voxel_recall": 0.9817637669592977,
+      "prediction_reference_volume_ratio": 1.5210694333599362,
+      "inference_seconds": 36.83,
+      "windows": 2,
+      "crop_shape": [
+        143,
+        163,
+        119
+      ],
+      "crop_bounds": [
+        [
+          52,
+          195
+        ],
+        [
+          29,
+          192
+        ],
+        [
+          22,
+          141
+        ]
+      ],
+      "padding": [
+        [
+          8,
+          9
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          20,
+          21
+        ]
+      ],
+      "prediction_sha256": "28082329f60f18a30b8b944971126efe6b348ffda4caea67e8b6831b66a2b8df",
+      "file": "BRATS_264_no_t1ce_zero.nii.gz",
+      "dice_delta": -0.06557875902897625,
+      "agreement_dice_with_baseline": 0.9034670002416524,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_267",
+      "condition": "no_flair_copy_t2",
+      "baseline_dice": 0.9644851155454295,
+      "predicted_voxels": 97931,
+      "reference_voxels": 80434,
+      "intersection_voxels": 69599,
+      "false_positive_voxels": 28332,
+      "false_negative_voxels": 10835,
+      "dice": 0.780410955064054,
+      "precision": 0.7106942643289663,
+      "voxel_recall": 0.8652932839346545,
+      "prediction_reference_volume_ratio": 1.2175323868016013,
+      "inference_seconds": 39.91,
+      "windows": 2,
+      "crop_shape": [
+        137,
+        167,
+        136
+      ],
+      "crop_bounds": [
+        [
+          52,
+          189
+        ],
+        [
+          26,
+          193
+        ],
+        [
+          0,
+          136
+        ]
+      ],
+      "padding": [
+        [
+          11,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "prediction_sha256": "136d7f6c3f5f9a8e75fd54e36fa760078aaea57d51d6e03fcf26b43651459a8d",
+      "file": "BRATS_267_no_flair_copy_t2.nii.gz",
+      "dice_delta": -0.18407416048137548,
+      "agreement_dice_with_baseline": 0.7782761013420888,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_229",
+      "condition": "no_flair_copy_t2",
+      "baseline_dice": 0.9291182803907162,
+      "predicted_voxels": 149575,
+      "reference_voxels": 166825,
+      "intersection_voxels": 130004,
+      "false_positive_voxels": 19571,
+      "false_negative_voxels": 36821,
+      "dice": 0.8217699115044248,
+      "precision": 0.8691559418351997,
+      "voxel_recall": 0.7792836805035217,
+      "prediction_reference_volume_ratio": 0.896598231679904,
+      "inference_seconds": 35.95,
+      "windows": 2,
+      "crop_shape": [
+        140,
+        166,
+        141
+      ],
+      "crop_bounds": [
+        [
+          50,
+          190
+        ],
+        [
+          28,
+          194
+        ],
+        [
+          0,
+          141
+        ]
+      ],
+      "padding": [
+        [
+          10,
+          10
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "prediction_sha256": "6ea02f8c7bfad802f2904ea78878f7f31513223023f2b4ff1854de61ec396dca",
+      "file": "BRATS_229_no_flair_copy_t2.nii.gz",
+      "dice_delta": -0.1073483688862914,
+      "agreement_dice_with_baseline": 0.8664331122306468,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_228",
+      "condition": "no_flair_copy_t2",
+      "baseline_dice": 0.8826336946925459,
+      "predicted_voxels": 100694,
+      "reference_voxels": 117088,
+      "intersection_voxels": 64697,
+      "false_positive_voxels": 35997,
+      "false_negative_voxels": 52391,
+      "dice": 0.5941446033189153,
+      "precision": 0.6425109738415398,
+      "voxel_recall": 0.5525502186389724,
+      "prediction_reference_volume_ratio": 0.8599856518174365,
+      "inference_seconds": 37.09,
+      "windows": 2,
+      "crop_shape": [
+        131,
+        168,
+        131
+      ],
+      "crop_bounds": [
+        [
+          56,
+          187
+        ],
+        [
+          27,
+          195
+        ],
+        [
+          7,
+          138
+        ]
+      ],
+      "padding": [
+        [
+          14,
+          15
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          14,
+          15
+        ]
+      ],
+      "prediction_sha256": "b5b9439b6a12547534cfbdcf0c14514e98e90e1ef205df42142f801cd76df3d8",
+      "file": "BRATS_228_no_flair_copy_t2.nii.gz",
+      "dice_delta": -0.28848909137363066,
+      "agreement_dice_with_baseline": 0.6278362233669497,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    },
+    {
+      "case": "BRATS_089",
+      "condition": "no_flair_copy_t2",
+      "baseline_dice": 0.9488061658713511,
+      "predicted_voxels": 177814,
+      "reference_voxels": 182336,
+      "intersection_voxels": 149631,
+      "false_positive_voxels": 28183,
+      "false_negative_voxels": 32705,
+      "dice": 0.8309371095376926,
+      "precision": 0.8415029187802985,
+      "voxel_recall": 0.8206333362583362,
+      "prediction_reference_volume_ratio": 0.9751996314496314,
+      "inference_seconds": 38.67,
+      "windows": 2,
+      "crop_shape": [
+        136,
+        175,
+        142
+      ],
+      "crop_bounds": [
+        [
+          53,
+          189
+        ],
+        [
+          25,
+          200
+        ],
+        [
+          0,
+          142
+        ]
+      ],
+      "padding": [
+        [
+          12,
+          12
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          9,
+          9
+        ]
+      ],
+      "prediction_sha256": "07a9b388f46255c3ec441b0bc488577ecab1d38bee0f99cf556a1a98d1e76491",
+      "file": "BRATS_089_no_flair_copy_t2.nii.gz",
+      "dice_delta": -0.11786905633365852,
+      "agreement_dice_with_baseline": 0.8640345139355248,
+      "exact_baseline_voxel_match": false,
+      "status": "complete"
+    }
+  ]
+}

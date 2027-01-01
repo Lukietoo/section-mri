@@ -1,0 +1,10 @@
+{
+  "sourcePackedSha256": "29e78c5c0ea10be967f3fef29b33a5a5641cee2d5282f062a313d4fb029a5667",
+  "predictionSha256": "89f5c1df97adb1524b33b8ac7be67610fec09db7aac421bd5d4b5e381a11e2d6",
+  "modelSha256": "5304a90200c56e269d4f072f26da43a03cf24c138c8b74a466263a2d7a8971d7",
+  "note": "Whole-tumour SegResNet prediction, independently computed on this sample using the publicly released pretrained model by Mohammad Sakib Hossain (CC BY-SA 4.0). This is a single-scan research demonstration, not a diagnostic result or validated accuracy estimate.",
+  "predictionVoxelCount": 131623,
+  "referenceVoxelCount": 126609,
+  "intersectionVoxelCount": 119359,
+  "caseDice": 0.9244322934415564
+}

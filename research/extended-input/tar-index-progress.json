@@ -1,0 +1,456 @@
+{
+  "etag": "\"dfd1b5a5df62dadb48cad3d347148c70-907\"",
+  "offset": 7608230400,
+  "members": {
+    "Task01_BrainTumour/imagesTr/BRATS_218.nii.gz": {
+      "offset": 49124352,
+      "length": 11060839
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_267.nii.gz": {
+      "offset": 996786176,
+      "length": 9197071
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_089.nii.gz": {
+      "offset": 1139717632,
+      "length": 9126462
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_197.nii.gz": {
+      "offset": 1212919296,
+      "length": 9456713
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_093.nii.gz": {
+      "offset": 1540803584,
+      "length": 9246870
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_228.nii.gz": {
+      "offset": 1641961472,
+      "length": 9161253
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_191.nii.gz": {
+      "offset": 1946342912,
+      "length": 7923318
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_264.nii.gz": {
+      "offset": 2845130752,
+      "length": 8588392
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_229.nii.gz": {
+      "offset": 3913862144,
+      "length": 8689122
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_157.nii.gz": {
+      "offset": 4037991424,
+      "length": 11994416
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_464.nii.gz": {
+      "offset": 4596787200,
+      "length": 8151686
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_327.nii.gz": {
+      "offset": 4716127232,
+      "length": 8514589
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_218.nii.gz": {
+      "offset": 7593837568,
+      "length": 30924
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_267.nii.gz": {
+      "offset": 7596701696,
+      "length": 24776
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_089.nii.gz": {
+      "offset": 7597132800,
+      "length": 35765
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_197.nii.gz": {
+      "offset": 7597341696,
+      "length": 38416
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_093.nii.gz": {
+      "offset": 7598305280,
+      "length": 42842
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_228.nii.gz": {
+      "offset": 7598603776,
+      "length": 34898
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_191.nii.gz": {
+      "offset": 7599590400,
+      "length": 38920
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_264.nii.gz": {
+      "offset": 7602410496,
+      "length": 15122
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_229.nii.gz": {
+      "offset": 7605639168,
+      "length": 39305
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_157.nii.gz": {
+      "offset": 7606065152,
+      "length": 54342
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_464.nii.gz": {
+      "offset": 7607741952,
+      "length": 26781
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_327.nii.gz": {
+      "offset": 7608139264,
+      "length": 31743
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_318.nii.gz": {
+      "offset": 37593088,
+      "length": 11530498
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_461.nii.gz": {
+      "offset": 269062144,
+      "length": 8346446
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_384.nii.gz": {
+      "offset": 358590464,
+      "length": 8923137
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_121.nii.gz": {
+      "offset": 433965568,
+      "length": 10945622
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_042.nii.gz": {
+      "offset": 470922752,
+      "length": 9389963
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_142.nii.gz": {
+      "offset": 480313344,
+      "length": 8953105
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_164.nii.gz": {
+      "offset": 786911744,
+      "length": 9628047
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_208.nii.gz": {
+      "offset": 886422528,
+      "length": 9425403
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_185.nii.gz": {
+      "offset": 1111821824,
+      "length": 10470756
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_097.nii.gz": {
+      "offset": 1192539136,
+      "length": 10207390
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_060.nii.gz": {
+      "offset": 1292129280,
+      "length": 10406028
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_144.nii.gz": {
+      "offset": 1413855232,
+      "length": 9541601
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_247.nii.gz": {
+      "offset": 1477667840,
+      "length": 10343224
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_224.nii.gz": {
+      "offset": 1550051328,
+      "length": 9363683
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_193.nii.gz": {
+      "offset": 1559415808,
+      "length": 9504058
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_355.nii.gz": {
+      "offset": 1600617472,
+      "length": 9540181
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_181.nii.gz": {
+      "offset": 1670974464,
+      "length": 10669586
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_183.nii.gz": {
+      "offset": 1866320896,
+      "length": 10635883
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_234.nii.gz": {
+      "offset": 1876957696,
+      "length": 9064004
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_202.nii.gz": {
+      "offset": 2113330688,
+      "length": 8859761
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_101.nii.gz": {
+      "offset": 2153076224,
+      "length": 9996617
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_046.nii.gz": {
+      "offset": 2303383552,
+      "length": 8844588
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_146.nii.gz": {
+      "offset": 2312228864,
+      "length": 11100708
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_054.nii.gz": {
+      "offset": 2380943360,
+      "length": 8195676
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_051.nii.gz": {
+      "offset": 2536162304,
+      "length": 8521820
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_250.nii.gz": {
+      "offset": 3067473408,
+      "length": 11031147
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_425.nii.gz": {
+      "offset": 3237118976,
+      "length": 6902004
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_366.nii.gz": {
+      "offset": 3372247040,
+      "length": 9198721
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_395.nii.gz": {
+      "offset": 3526993408,
+      "length": 8574278
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_022.nii.gz": {
+      "offset": 3535568384,
+      "length": 9295470
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_130.nii.gz": {
+      "offset": 3602003968,
+      "length": 10700919
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_301.nii.gz": {
+      "offset": 3661380096,
+      "length": 9212350
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_370.nii.gz": {
+      "offset": 3741638144,
+      "length": 7576684
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_180.nii.gz": {
+      "offset": 3903319552,
+      "length": 10541707
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_038.nii.gz": {
+      "offset": 4094876160,
+      "length": 9208594
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_145.nii.gz": {
+      "offset": 4104085504,
+      "length": 6202495
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_110.nii.gz": {
+      "offset": 4120024064,
+      "length": 11539466
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_128.nii.gz": {
+      "offset": 4292404224,
+      "length": 10716813
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_163.nii.gz": {
+      "offset": 4372085248,
+      "length": 10374594
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_171.nii.gz": {
+      "offset": 4392552448,
+      "length": 11603042
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_211.nii.gz": {
+      "offset": 4484312576,
+      "length": 10535888
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_239.nii.gz": {
+      "offset": 4670670848,
+      "length": 9041187
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_476.nii.gz": {
+      "offset": 4724642816,
+      "length": 8824322
+    },
+    "Task01_BrainTumour/imagesTr/BRATS_090.nii.gz": {
+      "offset": 4733468160,
+      "length": 11293704
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_318.nii.gz": {
+      "offset": 7593806336,
+      "length": 30572
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_461.nii.gz": {
+      "offset": 7594520064,
+      "length": 36051
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_384.nii.gz": {
+      "offset": 7594746368,
+      "length": 22826
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_121.nii.gz": {
+      "offset": 7594963456,
+      "length": 19299
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_042.nii.gz": {
+      "offset": 7595049472,
+      "length": 17389
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_142.nii.gz": {
+      "offset": 7595067392,
+      "length": 40415
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_164.nii.gz": {
+      "offset": 7596132864,
+      "length": 23259
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_208.nii.gz": {
+      "offset": 7596419584,
+      "length": 28089
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_185.nii.gz": {
+      "offset": 7597073408,
+      "length": 18614
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_097.nii.gz": {
+      "offset": 7597275648,
+      "length": 40158
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_060.nii.gz": {
+      "offset": 7597598208,
+      "length": 46840
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_144.nii.gz": {
+      "offset": 7598006272,
+      "length": 21570
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_247.nii.gz": {
+      "offset": 7598162944,
+      "length": 27334
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_224.nii.gz": {
+      "offset": 7598348800,
+      "length": 15354
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_193.nii.gz": {
+      "offset": 7598364672,
+      "length": 26290
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_355.nii.gz": {
+      "offset": 7598511616,
+      "length": 15543
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_181.nii.gz": {
+      "offset": 7598697984,
+      "length": 45722
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_183.nii.gz": {
+      "offset": 7599397376,
+      "length": 14338
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_234.nii.gz": {
+      "offset": 7599412736,
+      "length": 28392
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_202.nii.gz": {
+      "offset": 7600087552,
+      "length": 42926
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_101.nii.gz": {
+      "offset": 7600235520,
+      "length": 28652
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_046.nii.gz": {
+      "offset": 7600677376,
+      "length": 33439
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_146.nii.gz": {
+      "offset": 7600711680,
+      "length": 24258
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_054.nii.gz": {
+      "offset": 7600900608,
+      "length": 28112
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_051.nii.gz": {
+      "offset": 7601344000,
+      "length": 28425
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_250.nii.gz": {
+      "offset": 7603062784,
+      "length": 42048
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_425.nii.gz": {
+      "offset": 7603581440,
+      "length": 24051
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_366.nii.gz": {
+      "offset": 7603938304,
+      "length": 34684
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_395.nii.gz": {
+      "offset": 7604407296,
+      "length": 19209
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_022.nii.gz": {
+      "offset": 7604427264,
+      "length": 43880
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_130.nii.gz": {
+      "offset": 7604697600,
+      "length": 20611
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_301.nii.gz": {
+      "offset": 7604868608,
+      "length": 19333
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_370.nii.gz": {
+      "offset": 7605083136,
+      "length": 20828
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_180.nii.gz": {
+      "offset": 7605608960,
+      "length": 29409
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_038.nii.gz": {
+      "offset": 7606244352,
+      "length": 43078
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_145.nii.gz": {
+      "offset": 7606288384,
+      "length": 27095
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_110.nii.gz": {
+      "offset": 7606343680,
+      "length": 23625
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_128.nii.gz": {
+      "offset": 7606833152,
+      "length": 14851
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_163.nii.gz": {
+      "offset": 7607076352,
+      "length": 23709
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_171.nii.gz": {
+      "offset": 7607132672,
+      "length": 13819
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_211.nii.gz": {
+      "offset": 7607350784,
+      "length": 26802
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_239.nii.gz": {
+      "offset": 7607986688,
+      "length": 38537
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_476.nii.gz": {
+      "offset": 7608171520,
+      "length": 23209
+    },
+    "Task01_BrainTumour/labelsTr/BRATS_090.nii.gz": {
+      "offset": 7608195584,
+      "length": 34530
+    }
+  },
+  "headers": 1276,
+  "header_bytes_transferred": 34439168
+}

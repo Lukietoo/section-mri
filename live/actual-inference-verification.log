@@ -1,0 +1,99 @@
+Section research viewer: http://127.0.0.1:36699  (Ctrl+C stops local server)
+127.0.0.1 - - [31/Dec/2026 22:02:19] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:19] "POST /analyze HTTP/1.1" 400 -
+127.0.0.1 - - [31/Dec/2026 22:02:19] "POST /analyze HTTP/1.1" 400 -
+127.0.0.1 - - [31/Dec/2026 22:02:19] "POST /analyze HTTP/1.1" 403 -
+127.0.0.1 - - [31/Dec/2026 22:02:19] "GET /segresnet.onnx HTTP/1.1" 404 -
+127.0.0.1 - - [31/Dec/2026 22:02:19] "GET /result?id=[local-job-id] HTTP/1.1" 404 -
+127.0.0.1 - - [31/Dec/2026 22:02:19] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:23] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:23] "GET /live.js HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:24] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:28] "GET /?case=BRATS_095 HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:28] "GET /live.js HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:29] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:29] "GET /?case=BRATS_075 HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:30] "GET /live.js HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:30] "GET /status HTTP/1.1" 200 -
+Source preview: actual local browser loaded all three linked planes; model output absent before Analyze.
+127.0.0.1 - - [31/Dec/2026 22:02:31] "POST /analyze HTTP/1.1" 202 -
+127.0.0.1 - - [31/Dec/2026 22:02:31] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:31] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:31] "POST /analyze HTTP/1.1" 409 -
+Analyze: genuine CPU job active; duplicate refused; source navigator remains visible and no model mask is exposed.
+127.0.0.1 - - [31/Dec/2026 22:02:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:34] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:35] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:36] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:37] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:38] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:39] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:40] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:41] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:42] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:43] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:44] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:45] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:46] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:47] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:48] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:49] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:50] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:51] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:52] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:53] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:54] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:55] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:56] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:57] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:58] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:02:59] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:00] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:01] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:02] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:03] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:04] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:05] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:07] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:08] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:09] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:10] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:11] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:12] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:13] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:14] "GET /status HTTP/1.1" 200 -
+[0;93m2026-12-31 22:02:32.191067423 [W:onnxruntime:Default, telemetry_1ds.cc:613 operator()] Failed to persist telemetry device ID; using an in-memory identifier[m
+cropped (142, 176, 133) padding [(9, 9), (0, 0), (13, 14)] windows 2
+window 1 / 2 elapsed_s 18.9
+window 2 / 2 elapsed_s 37.9
+{
+  "case": "BRATS_075.nii.gz",
+  "scan_sha256": "c7d9af18283a3e9b7c34c27d946f3fcc9e63190e07ab66bc3d1240aaa73281dc",
+  "model_sha256": "5304a90200c56e269d4f072f26da43a03cf24c138c8b74a466263a2d7a8971d7",
+  "predicted_voxels": 131623,
+  "prediction_sha256": "45afac16d095734d1197f9d8a5e771ee5267385a2bd3858c1f6c9ee29f8459b6",
+  "roi": 160,
+  "overlap": 0.5,
+  "windows": 2,
+  "threads": 1,
+  "inference_seconds": 38.2,
+  "onnxruntime": "1.32.0",
+  "python": "3.12.16"
+}
+
+127.0.0.1 - - [31/Dec/2026 22:03:15] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:16] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:17] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:18] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:18] "GET /result?id=[local-job-id] HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:18] "GET /live.js HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:18] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:19] "GET /status HTTP/1.1" 200 -
+Fresh cropped browser prediction exactly equals earlier offline gallery mask bytes.
+Real inference result: {"id":"[local-job-id]","case":"BRATS_075","state":"complete","stage":"Locally computed","metrics":{"prediction_sha256":"45afac16d095734d1197f9d8a5e771ee5267385a2bd3858c1f6c9ee29f8459b6","predicted_voxels":131623,"reference_voxels":126609,"intersection_voxels":119359,"dice":0.9244322934415564,"model_sha256":"5304a90200c56e269d4f072f26da43a03cf24c138c8b74a466263a2d7a8971d7","input_sha256":"c7d9af18283a3e9b7c34c27d946f3fcc9e63190e07ab66bc3d1240aaa73281dc"},"elapsed_s":46.2}
+Browser overlay/source verification: {"count":131623,"rcount":126609,"intersection":119359,"hash":"89f5c1df97adb1524b33b8ac7be67610fec09db7aac421bd5d4b5e381a11e2d6","checked":3110,"case":"BRATS_075","geometry":"RAS","sha":"bef9e07b9a2986ef44d7741d3b803b8302d2924731bf3d7f8be8b90eb19df032"}
+127.0.0.1 - - [31/Dec/2026 22:03:23] "GET /result?id=[local-job-id] HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:24] "GET /live.js HTTP/1.1" 200 -
+127.0.0.1 - - [31/Dec/2026 22:03:24] "GET /status HTTP/1.1" 200 -
+PASS: desktop real Analyze -> running -> verified model overlay; same result opened and used on 390px touch emulation; no page errors or off-host browser requests.

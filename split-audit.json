@@ -1,0 +1,37 @@
+{
+  "repo_commit": "7a98459a40b685b090cac86c9e011f90f14e2250",
+  "publisher_records_sha256": {
+    "audit-msd_split.json": "5e6e8798a31ba50e52b1cb60159eb569db8cb8db0542ec27f59518084c6681b3",
+    "audit-msd_fingerprints.json": "9cf13b8183a3d320783870431bee53e6e608a5566584aaf017786a6ca73ec019",
+    "audit-manifest.json": "06a14f313d5fa070a684e362c147815fc3df0939fe5e984fe8d4152cc4eb9cec"
+  },
+  "model_digest_match": true,
+  "split_counts": {
+    "train": 340,
+    "val": 72,
+    "test": 72
+  },
+  "sets_pairwise_disjoint": true,
+  "cases": {
+    "BRATS_075": {
+      "test_manifest": true,
+      "all_4_channel_voxel_fingerprints_match": true,
+      "same_sequence_duplicates_in_train_or_val": []
+    },
+    "BRATS_095": {
+      "test_manifest": true,
+      "all_4_channel_voxel_fingerprints_match": true,
+      "same_sequence_duplicates_in_train_or_val": []
+    },
+    "BRATS_156": {
+      "test_manifest": true,
+      "all_4_channel_voxel_fingerprints_match": true,
+      "same_sequence_duplicates_in_train_or_val": []
+    },
+    "BRATS_238": {
+      "test_manifest": true,
+      "all_4_channel_voxel_fingerprints_match": true,
+      "same_sequence_duplicates_in_train_or_val": []
+    }
+  }
+}

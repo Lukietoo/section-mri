@@ -1,0 +1,15 @@
+{
+  "revision": "a2759f030872aabc250ec6c6d6c0f7e7f0feee1d",
+  "model_sha256": "5304a90200c56e269d4f072f26da43a03cf24c138c8b74a466263a2d7a8971d7",
+  "selection": "All four samples published in the pinned model release; no performance-based selection by Section; publisher-curated subset of claimed holdout, not independent external data. All known tumor-positive.",
+  "sha256": {
+    "BRATS_075.nii.gz": "c7d9af18283a3e9b7c34c27d946f3fcc9e63190e07ab66bc3d1240aaa73281dc",
+    "BRATS_075_seg.nii.gz": "dc18b23c38afeee634548e6c6dfab9d6991d2b47476a1248e5a836f3350d278d",
+    "BRATS_095.nii.gz": "126b605c4d59e7b39554c4e6e62797710af8ac1779fcd3f0a5feef072b142288",
+    "BRATS_095_seg.nii.gz": "15b956a812bd419124687c8cb49fa07eaf1b85e93feec043452674038d4182af",
+    "BRATS_156.nii.gz": "c24c9abc617fd9d5f1817544da06f601985929461c06a382e3843a89baacd9e1",
+    "BRATS_156_seg.nii.gz": "31aa24d0ef9668ead451584a831e8fb8beb0262b58cd017dc6354b8aa41d0d4a",
+    "BRATS_238.nii.gz": "ee34379aa2d667e0e4e901038bb8394b0cc5621ef6c6c5fb396441652aca23ed",
+    "BRATS_238_seg.nii.gz": "a56884586ca04e5c94182cb429b7191242a62b560426aa13da12f1f37a1490a6"
+  }
+}

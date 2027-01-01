@@ -1,0 +1,58 @@
+{
+  "dims": [
+    154,
+    188,
+    139
+  ],
+  "spacing": [
+    1,
+    1,
+    1
+  ],
+  "focus": [
+    110,
+    70,
+    67
+  ],
+  "modalities": [
+    "FLAIR",
+    "T1",
+    "T1 + contrast",
+    "T2"
+  ],
+  "source": "https://medicaldecathlon.com/",
+  "case": "BRATS_075",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "mirror": "https://huggingface.co/MohammadSakibHossain/brain-tumor-segmentation-mlops/tree/a2759f030872aabc250ec6c6d6c0f7e7f0feee1d/samples",
+  "attribution": "Medical Segmentation Decathlon Task01 BrainTumour (BraTS 2016/2017), BRATS_075 (source training-set case). CC BY-SA 4.0. Simpson et al. (2019); Antonelli et al. (2022). Sample mirror: MohammadSakibHossain, pinned revision a2759f0.",
+  "creditNote": "Whole annotated lesion (edema and enhancing/non-enhancing tumor) combined into one region. Display-only derivative, cropped and intensity-normalized. See README-SOURCE.md for changes, source URLs and licence.",
+  "cropOrigin": [
+    41,
+    18,
+    0
+  ],
+  "cropStop": [
+    195,
+    206,
+    139
+  ],
+  "orientation": "RAS",
+  "normalizationMax": [
+    1448.0,
+    1301.0,
+    1283.0,
+    1222.0
+  ],
+  "sourceShape": [
+    240,
+    240,
+    155,
+    4
+  ],
+  "referenceVoxelCount": 126609,
+  "sourceSha256": {
+    "image": "c7d9af18283a3e9b7c34c27d946f3fcc9e63190e07ab66bc3d1240aaa73281dc",
+    "reference": "dc18b23c38afeee634548e6c6dfab9d6991d2b47476a1248e5a836f3350d278d"
+  }
+}
