@@ -1,0 +1,5 @@
+56 complete-input results; 29 paired/control jobs, source digests and summary arithmetic verified.
+Section-MRI-Gallery.html: 4 embedded study payloads, masks and Dice verified.
+Section-MRI-Robustness.html: 3 embedded study payloads, masks and Dice verified.
+36 exploratory surface-metric rows verified against source prediction digests.
+Archive consistency passed. This does not reproduce inference or independently validate clinical performance.

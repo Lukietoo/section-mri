@@ -60,6 +60,8 @@ selector and unexpected bytes cause failure, not a fake result.
 CPU time varies; the actual model usually takes tens of seconds to a few minutes rather
 than a fixed fake progress bar. The status line reports the stage the server reached and
 wall-clock elapsed time. There is one active job at a time; duplicate requests are refused.
+While a job is active, use **Cancel** to stop that specific local run. The button is enabled only for the selected active case; the server keeps the analysis slot occupied until the child exits and temporary files are cleaned up. A cancelled run never exposes a result or a made-up score. Start Analyze again after cancellation. Stale and cross-origin requests cannot interrupt a newer job.
+
 The previous result is replaced when a new run starts. Navigating to a result does not
 compute again or pretend a precomputed mask is a live prediction.
 
@@ -131,3 +133,5 @@ the local job to remain idle. None starts model inference.
 
 ## Final re-verification
 The recovered source was independently re-tested end-to-end after the reset. Actual Analyze produced the exact prior pinned CPU mask and passed 3,110 pixel checks, linked viewer navigation, and touch emulation. See the final section of VERIFICATION.md and live-retest.log. The accompanying live demo is an actual recording; only the waiting interval was accelerated and labeled. The video is separate from the earlier offline gallery demo.
+
+The cancellation regression exercises the actual local viewer and pinned weights: start, cancel a running CPU job, check cancelled result is unavailable, start again, reject a stale cancellation ID, and verify the completed model mask. A 390px touch-emulated browser also starts and cancels an actual analysis. Run `PYTHON=/path/to/venv/bin/python CHROMIUM=/path/to/chromium node live/test_cancel_live.cjs evaluation-input`.

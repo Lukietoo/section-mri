@@ -116,6 +116,9 @@ def render_result(inputs: Path, predictions: Path, case: str):
                                 intersection_voxels=intersection, dice=dice,
                                 model_sha256=EXPECTED_SHA, input_sha256=sha(scan))
 
+class AnalysisCancelled(RuntimeError):
+    pass
+
 class Analysis:
     def __init__(self, inputs: Path):
         self.inputs = inputs
@@ -157,7 +160,7 @@ class Analysis:
         if case not in self.available:
             raise ValueError("Sample unavailable")
         with self.lock:
-            if self.stopping or (self.job and self.job["state"] == "running"):
+            if self.stopping or (self.job and self.job["state"] in ("running", "cancelling")):
                 raise RuntimeError("An analysis is already running")
             run_id = uuid.uuid4().hex
             self.result = None
@@ -167,8 +170,27 @@ class Analysis:
             self.worker.start()
             return run_id
 
+    def cancel(self, run_id):
+        with self.lock:
+            if not self.job or self.job["id"] != run_id or self.job["state"] not in ("running", "cancelling"):
+                raise RuntimeError("Local analysis no longer running")
+            self.job.update(state="cancelling", stage="Stopping local analysis")
+            proc = self.proc
+            if proc and proc.poll() is None:
+                try:
+                    proc.terminate()
+                except ProcessLookupError:
+                    pass
+
+    def _check_active(self):
+        # Caller holds the lock. A cancelled job retains the active slot
+        # until its child and temporary files have finished cleaning up.
+        if self.job["state"] == "cancelling" or self.stopping:
+            raise AnalysisCancelled("Local analysis cancelled")
+
     def _stage(self, message):
         with self.lock:
+            self._check_active()
             self.job["stage"] = message
 
     def _run(self, case, run_id):
@@ -182,8 +204,7 @@ class Analysis:
                 # This is exactly the original standalone inference code. Its only inputs
                 # are the verified MRI and model weights, never the reference mask.
                 with self.lock:
-                    if self.stopping:
-                        raise RuntimeError("Local server stopped")
+                    self._check_active()
                     proc = subprocess.Popen([sys.executable, str(ROOT/"run_prediction.py"),
                                              str(scan), str(self.inputs/"segresnet.onnx"), str(mask)],
                                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
@@ -198,21 +219,27 @@ class Analysis:
                 finally:
                     with self.lock:
                         self.proc = None
+                with self.lock:
+                    self._check_active()
                 print(out, flush=True)
                 if proc.returncode or not mask.is_file():
                     raise RuntimeError("SegResNet did not produce a mask")
                 self._stage("Checking geometry and packing the new mask")
                 meta, encoded, metrics = render_result(self.inputs, work, case)
             with self.lock:
+                self._check_active()
                 self.result = (run_id, meta, encoded)
                 self.job.update(state="complete", stage="Locally computed", metrics=metrics,
                                 elapsed_s=time.monotonic()-self.job["start"])
         except Exception as exc:
-            print(f"Analysis failed for {case}: {exc}", file=sys.stderr, flush=True)
             with self.lock:
                 self.result = None
-                self.job.update(state="error", stage="Analysis failed. Check the local terminal, then retry.",
+                cancelled = isinstance(exc, AnalysisCancelled) or self.job["state"] == "cancelling" or self.stopping
+                self.job.update(state="cancelled" if cancelled else "error",
+                                stage="Analysis cancelled" if cancelled else "Analysis failed. Check the local terminal, then retry.",
                                 elapsed_s=time.monotonic()-self.job["start"])
+            if not cancelled:
+                print(f"Analysis failed for {case}: {exc}", file=sys.stderr, flush=True)
 
     def get_result(self, run_id):
         with self.lock:
@@ -264,6 +291,7 @@ def page(meta, encoded, available, result_id=None):
     row = f'''<section class="live-controls" aria-label="Local analysis">
 <label>Research sample<select id="live-study" aria-label="Select research sample">{options}</select></label>
 <button id="analyze">{"Analyze again" if result_id else "Analyze"}</button>
+<button id="cancel" hidden>Cancel</button>
 <p id="analysis-status" role="status" aria-live="polite">{"Locally computed" if result_id else "Ready to analyze a fixed research sample"}</p>
 <a id="open-result" hidden>Open result</a>
 </section>{result_line}'''
@@ -340,7 +368,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         if not self._valid_host():
             return
-        if self.path!="/analyze":
+        if self.path not in ("/analyze", "/cancel"):
             return self._json(404,{"error":"Not found"})
         # No cross-site requests, including forms and DNS rebinding. No upload route.
         if self.headers.get("Origin") not in {f"http://{h}" for h in self.server.hosts}:
@@ -352,6 +380,14 @@ class Handler(BaseHTTPRequestHandler):
             if not 0<n<=128:
                 return self._json(400,{"error":"JSON case ID only"})
             body=json.loads(self.rfile.read(n))
+            if self.path == "/cancel":
+                if not isinstance(body,dict) or set(body)!={"id"} or not isinstance(body["id"],str) or not re.fullmatch("[a-f0-9]{32}",body["id"]):
+                    return self._json(400,{"error":"JSON analysis ID only"})
+                try:
+                    self.server.state.cancel(body["id"])
+                except RuntimeError:
+                    return self._json(409,{"error":"Local analysis no longer running"})
+                return self._json(202,{"id":body["id"]})
             if not isinstance(body,dict) or set(body)!={"case"} or not isinstance(body["case"],str):
                 return self._json(400,{"error":"JSON case ID only"})
             run_id=self.server.state.start(body["case"])

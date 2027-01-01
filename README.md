@@ -12,7 +12,7 @@ Download `Section-MRI-Gallery.html` and open it in a recent Chromium browser. Al
 
 ## Real local model inference
 
-The optional [local viewer](live/README.md) runs the exact pinned pretrained SegResNet on demand for allowlisted public research studies, without uploading scans. The latest actual browser test started Analyze, ran CPU ONNX inference, and produced a fresh native mask that matched the previous independent prediction byte-for-byte. The test used two windows, 38.2 seconds of CPU model execution and 46.2 seconds end to end on this machine; not a general runtime estimate. During conversion to a 29-second actual demo, only the waiting interval was played at 6× and labeled.
+The optional [local viewer](live/README.md) runs the exact pinned pretrained SegResNet on demand for allowlisted public research studies, without uploading scans. An active Analyze run can be cancelled and restarted; the cancelled job never exposes a stale mask. The latest actual browser test started Analyze, ran CPU ONNX inference, and produced a fresh native mask that matched the previous independent prediction byte-for-byte. The test used two windows, 38.2 seconds of CPU model execution and 46.2 seconds end to end on this machine; not a general runtime estimate. During conversion to a 29-second actual demo, only the waiting interval was played at 6× and labeled.
 
 ![Actual live inference result](media/live-result.png)
 
@@ -41,6 +41,18 @@ We predeclared a paired perturbation experiment on 12 fixed non-demo research ca
 FLAIR-zero mean paired change was −0.2344 (descriptive paired bootstrap 95% interval −0.3633 to −0.1215), with 11/12 cases declining. Removing T1 post-contrast had a smaller average change in whole-tumor overlap (−0.0163). All 24 primary and 4 fixed exploratory perturbations plus complete-input control ran. A simple T2 tensor substitution improved FLAIR-zero mean by 0.0297 on the predeclared four-case exploratory subset, but did not restore the complete-input result. These are synthetic perturbations of one frozen model, not actual missing acquisitions, clinical validity, or a novel method. No new model was trained.
 
 [Full research report](research/robustness/Section-MRI-Robustness-Report.md) · [Experimental protocol](research/robustness/protocol.json) · [Reproducible evidence](research/robustness/evidence.zip) · [Proposed controlled modality-dropout training plan](research/robustness/Training-Pilot-Plan.md)
+
+## Pre-training data leakage audit
+
+An intensity-scale-aware audit of the original 72 proposed training-pilot studies found four near-identical MRI pairs missed by exact voxel fingerprints, including one pair crossing the provisional train/test partition. Independent full-resolution verification found identical nonzero foreground support in all 16 corresponding channels and minimum foreground Pearson correlation greater than 0.999998. Both IDs of every pair were excluded before any model training or held-out predictions, leaving a 43/10/11 revised case-level candidate set before the separate prior-source context screen; no patient identity or site independence claim. [Audit finding, actual image comparison and reproducibility evidence](research/leakage-audit/README.md).
+
+## Explore model failure modes
+
+Open `Section-MRI-Robustness.html` for a film-first tri-planar comparison of recorded masks from complete, zero-FLAIR and zero-post-contrast inputs in three illustrative studies. Slices and original MRI sequence stay fixed when the overlay changes. The cases were selected after evaluation for illustration, not for scoring. In the separate exploratory analysis of all 12 paired cases, mean boundary HD95 increased from 5.89 to 15.24 mm with FLAIR zeroed and to 7.54 mm with T1 post-contrast zeroed. [Reproduce boundary measurements](research/robustness/SURFACE-ANALYSIS.md) · [Viewer source and tests](research/robustness/viewer/README.md). [Watch the actual comparison demo](media/robustness-demo.mp4).
+
+## Verify the saved evidence
+
+Run `python research/verify_evidence.py` offline with Python 3. It verifies the fixed case sets, recorded voxel-count arithmetic, 29 archived mask digests, seven embedded study payloads, and traceability of the surface-metric rows. This checks consistency of committed evidence, not an independent rerun of inference.
 
 ## Implementation
 
