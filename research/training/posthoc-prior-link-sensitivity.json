@@ -1,0 +1,79 @@
+{
+  "status": "posthoc_descriptive_prior_link_sensitivity_not_primary",
+  "rule": "exclude exactly the two independent source-linked test case IDs from this separate descriptive subset only; no other exclusion or replacement; source rule is not score-based",
+  "cross_project_source_links_sha256": "b167fae1f66d2c8f2ad84dc69e51e30da8879f68eb1bc43b213dd1ea89d1127d",
+  "locked_pilot_sha256": "5b491866fc8b7d053e99716ba69f62efe6b2e28e039bc869932a16b46a475ed1",
+  "source_primary_results_sha256": "9b0470dcb2c047a7d093492b8e9a7e0533198eca6ff316bf09a4fe653f077b85",
+  "original_locked_test_count": 11,
+  "descriptive_subset_count": 9,
+  "excluded_test_ids": [
+    "BRATS_420",
+    "BRATS_466"
+  ],
+  "retained_test_ids": [
+    "BRATS_342",
+    "BRATS_300",
+    "BRATS_120",
+    "BRATS_047",
+    "BRATS_031",
+    "BRATS_037",
+    "BRATS_257",
+    "BRATS_405",
+    "BRATS_059"
+  ],
+  "prior_linked_training_ids_remain_in_actual_training": [
+    "BRATS_035",
+    "BRATS_387"
+  ],
+  "results": {
+    "full": {
+      "complete_mean": 0.6339122146907581,
+      "dropout_mean": 0.4886581358381292,
+      "paired_delta_mean": -0.14525407885262887,
+      "descriptive_unadjusted_case_bootstrap_95": [
+        -0.17701204166384,
+        -0.11617592005340892
+      ],
+      "positive_cases": 0,
+      "negative_cases": 9,
+      "tied_cases": 0
+    },
+    "flair_zero": {
+      "complete_mean": 0.3085547569723458,
+      "dropout_mean": 0.38699304912955823,
+      "paired_delta_mean": 0.07843829215721246,
+      "descriptive_unadjusted_case_bootstrap_95": [
+        -0.006074624421688333,
+        0.1637532060172525
+      ],
+      "positive_cases": 7,
+      "negative_cases": 2,
+      "tied_cases": 0
+    },
+    "t1ce_zero": {
+      "complete_mean": 0.6325550233971735,
+      "dropout_mean": 0.45771690959567785,
+      "paired_delta_mean": -0.17483811380149564,
+      "descriptive_unadjusted_case_bootstrap_95": [
+        -0.21466755418737077,
+        -0.13395402763759914
+      ],
+      "positive_cases": 0,
+      "negative_cases": 9,
+      "tied_cases": 0
+    },
+    "missing_combined": {
+      "complete_mean": 0.4705548901847596,
+      "dropout_mean": 0.42235497936261807,
+      "paired_delta_mean": -0.048199910822141555,
+      "descriptive_unadjusted_case_bootstrap_95": [
+        -0.0972784065389806,
+        -0.0052951090519164435
+      ],
+      "positive_cases": 3,
+      "negative_cases": 6,
+      "tied_cases": 0
+    }
+  },
+  "limitations": "Not a new independent test, no new inference, not patient-level grouping, source graph links are not proof of shared patients or tuning. Primary 11-case report remains authoritative."
+}

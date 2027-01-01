@@ -1,0 +1,37 @@
+{
+  "scope": "Post-hoc source-only cross-project linkage from complete confirmation graph, not evidence of tuning, shared patient identity, or actual historic training membership. Does not revise locked pilot membership or metrics.",
+  "group_map_sha256": "ad23e4eaacb4b7d3b5557af41d5bbdaf7aa8aadabde90dc114972cbc27719e9f",
+  "prior_case_plan_sha256": "65449896bbb77a371eb39653c6a27d3efb5dbe571bc190e14a1f35103c98fb32",
+  "locked_pilot_sha256": "5b491866fc8b7d053e99716ba69f62efe6b2e28e039bc869932a16b46a475ed1",
+  "direct_prior_evaluated_or_demo_ids_reused": [],
+  "links": [
+    {
+      "pilot_case": "BRATS_035",
+      "pilot_partition": "train",
+      "prior_case": "BRATS_384",
+      "prior_role": "frozen_model_evaluation_56",
+      "prior_nested_12": false
+    },
+    {
+      "pilot_case": "BRATS_387",
+      "pilot_partition": "train",
+      "prior_case": "BRATS_038",
+      "prior_role": "frozen_model_evaluation_56",
+      "prior_nested_12": false
+    },
+    {
+      "pilot_case": "BRATS_420",
+      "pilot_partition": "test",
+      "prior_case": "BRATS_110",
+      "prior_role": "frozen_model_evaluation_56",
+      "prior_nested_12": false
+    },
+    {
+      "pilot_case": "BRATS_466",
+      "pilot_partition": "test",
+      "prior_case": "BRATS_238",
+      "prior_role": "published_demo_id",
+      "prior_nested_12": false
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+Verified public reference BRATS_342 (19860 bytes, fetched)
+Verified public reference BRATS_300 (39443 bytes, fetched)
+Verified public reference BRATS_120 (19157 bytes, fetched)
+Verified public reference BRATS_047 (44135 bytes, fetched)
+Verified public reference BRATS_031 (18919 bytes, fetched)
+Verified public reference BRATS_037 (28873 bytes, fetched)
+Verified public reference BRATS_466 (13208 bytes, fetched)
+Verified public reference BRATS_257 (27816 bytes, fetched)
+Verified public reference BRATS_405 (21075 bytes, fetched)
+Verified public reference BRATS_059 (29335 bytes, fetched)
+Verified public reference BRATS_420 (21749 bytes, fetched)
+Verified public reference BRATS_344 (31255 bytes, fetched)
+Verified public reference BRATS_336 (25621 bytes, fetched)
+Verified public reference BRATS_081 (29121 bytes, fetched)
+Verified public reference BRATS_240 (50733 bytes, fetched)
+Verified public reference BRATS_071 (23170 bytes, fetched)
+Verified public reference BRATS_057 (35185 bytes, fetched)
+Verified public reference BRATS_407 (22993 bytes, fetched)
+Verified public reference BRATS_064 (41936 bytes, fetched)
+Verified public reference BRATS_454 (20249 bytes, fetched)
+{
+  "status": "all_saved_prediction_overlaps_replayed",
+  "protocol_sha256": "5b491866fc8b7d053e99716ba69f62efe6b2e28e039bc869932a16b46a475ed1",
+  "reference_cases": 20,
+  "reference_bytes": 563833,
+  "newly_fetched_count": 20,
+  "stages": {
+    "primary": {
+      "predictions_verified": 132,
+      "max_absolute_dice_error": 0
+    },
+    "validation_full": {
+      "predictions_verified": 36,
+      "max_absolute_dice_error": 0
+    }
+  },
+  "scope": "Raw public reference versus saved derived masks; no model weights/inference or clinical validation."
+}

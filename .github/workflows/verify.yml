@@ -52,6 +52,12 @@ jobs:
           "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -s research/training/viewer -p test_pack.py -v
           cd research/robustness
           "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -p 'test_*.py' -v
+      - name: Verify complete public evidence and clean-room negative regressions
+        run: |
+          "$RUNNER_TEMP/section-venv/bin/python" research/verify_all.py
+          "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -s research/training -p 'test_reference_replay.py' -v
+          python3 -m unittest discover -s research/training -p 'test_matched_surface_offline.py' -v
+          python3 -m unittest discover -s research/training -p 'test_cache_rehydrate_proof.py' -v
       - name: Install pinned browser test dependencies
         run: |
           npm install --prefix "$RUNNER_TEMP/section-browser" --no-save --no-audit --no-fund playwright@1.62.1

@@ -2,6 +2,13 @@
 
 An offline, research-only viewer for volumetric brain MRI and whole-tumor segmentation. Inspect four MRI sequences in synchronized axial, coronal and sagittal slices, compare real pretrained segmentation results with the dataset's reference annotation, and adjust overlay opacity and contrast.
 
+**Research highlights**
+- Audited all 484 annotated MRI scans and 116,886 source-image pairs. Confirmed 114 near-identical image pairs, 48 across the publisher's declared partitions.
+- Trained four matched 3D SegResNet models from scratch, checked 132 internal held-out and 36 validation predictions; the modality-dropout primary hypothesis failed.
+- Built and actual-browser-tested a local MRI viewer, linked slices, model/reference masks and disagreement overlays. No clinical diagnostic or novelty claim.
+
+[Two-page research brief (PDF)](research/Section-MRI-Research-Brief.pdf) · [Complete experiment report](research/training/Section-MRI-Matched-Training-Final-Report.md) · [Clean-room reproducibility](research/training/REPRODUCE-FROZEN.md)
+
 ![Section MRI viewer showing a public research study](media/viewer.png)
 
 [Watch the offline gallery demo](media/demo.mp4) · [Watch the actual on-demand Analyze demo](media/live-demo.mp4)
@@ -52,7 +59,7 @@ An intensity-scale-aware audit of the original 72 proposed training-pilot studie
 
 ## Dataset-wide source audit
 
-All 116,886 unordered source-image pairs were screened, all 333 flags confirmed or rejected using full-resolution four-sequence comparisons, and all 1,936 published sequence fingerprints matched. Twenty previously documented repeated-range controls were confirmed; 94 confirmed pairs were outside those control ranges (not a novelty claim). Twenty-six of 72 publisher test IDs have a confirmed source-image link to train/validation. The 63 retained IDs of our separate locked training pilot do not share any confirmed pair component. These tests cannot establish patient or site independence.
+All 116,886 unordered source-image pairs were screened, all 333 flags confirmed or rejected using full-resolution four-sequence comparisons, and all 1,936 published sequence fingerprints matched. Twenty previously documented repeated-range controls were confirmed; 94 confirmed pairs were outside those control ranges (not a novelty claim). Twenty-six of 72 publisher test IDs have a confirmed source-image link to train/validation. The 63 retained IDs of our separate locked training pilot do not share any confirmed pair component. A wider post-hoc cross-project graph check found four retained pilot IDs linked to earlier project data (two training, two internal held-out; no exact prior case IDs reused). No within-pilot source components cross the retained splits and no outcomes or membership changed. A separate nine-case source-rule-only sensitivity still found a negative combined Dice result; [full source-link limitation and sensitivity](research/training/CROSS-PROJECT-SOURCE-LINKS.md). These tests cannot establish patient or site independence.
 
 [Complete source-only audit report](research/wide-audit/SOURCE-AUDIT.md) · [Auditable source code, protocols, and evidence](research/wide-audit/source-audit-evidence.zip) · [Case-level linkage reanalysis](research/wide-audit/REANALYSIS.md) · [Reanalysis code and results](research/wide-audit/reanalysis-evidence.zip).
 
@@ -79,6 +86,8 @@ Primary descriptive paired-case bootstrap 95% interval [−0.0947, −0.0166], 3
 
 The fixed viewer also has an **Errors** toggle on each recorded prediction: green overlap, amber missed annotation, blue extra prediction, on the unchanged source MRI. All six error modes were verified pixel-by-pixel at sampled native canvas coordinates in actual desktop/touch browsers. No additional inference or changes to predictions. [Watch the real error-overlay workflow](media/trained-error-overlay-demo.mp4), with only 3.04 seconds of initial loading trimmed.
 
+A separate **post-hoc boundary analysis** of all 168 saved masks (second raw-reference legacy-method pass verified exact) found combined missing-input HD95 rising from 67.32 to 77.74 mm and ASSD 19.27 to 29.04 mm, both worse on every one of the original 11 case IDs. Even FLAIR-zero's numerical Dice gain coexisted with worse boundary distances. [Full exploratory analysis](research/training/Section-MRI-Matched-Surface-Analysis.md). This does not change the locked primary result.
+
 ![Paired training comparison](research/training/Section-MRI-Matched-Training-Results.svg)
 
 ## Explore model failure modes
@@ -87,7 +96,16 @@ Open `Section-MRI-Robustness.html` for a film-first tri-planar comparison of rec
 
 ## Verify the saved evidence
 
-Run `python research/verify_evidence.py` offline with Python 3. It verifies the fixed case sets, recorded voxel-count arithmetic, 29 archived mask digests, seven embedded study payloads, and traceability of the surface-metric rows. This checks consistency of committed evidence, not an independent rerun of inference.
+For a single numerical check, install NumPy and run:
+
+```sh
+python -m pip install numpy==2.3.5
+python research/verify_all.py
+```
+
+It verifies the original frozen-model results/embedded masks, complete 484-scan source audit, grouped/source-link manifest and reanalysis, all 168 new-pilot archived predictions, paired endpoint and bootstrap, matched training schedules/weight-reference metadata, source-link sensitivity, post-hoc boundary arithmetic, and recorded full cache rebuild proof. This is an offline evidence consistency check, not an independent rerun of inference. Actual browser tests are separate.
+
+For direct saved-mask verification against official source labels, see [clean-room instructions](research/training/REPRODUCE-FROZEN.md). A fresh actual replay downloaded only 20 pinned public label files (0.56 MB), independently reproduced all 168 integer overlap/Dice values with zero disagreement, and did not load model weights. Separately, the entire 63-case cache regenerated byte-for-byte across all 275 files from previously verified public source bytes without changing frozen audit/lock or original cache. Neither is new training or clinical validation.
 
 ## Implementation
 
