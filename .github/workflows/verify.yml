@@ -45,6 +45,10 @@ jobs:
           "$RUNNER_TEMP/section-venv/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 nibabel==5.5.0 scipy==1.16.3 onnxruntime==1.32.0
           "$RUNNER_TEMP/section-venv/bin/python" research/training/verify_committed.py
           "$RUNNER_TEMP/section-venv/bin/python" research/training/verify_validation_committed.py
+          "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -s research/training -p 'test_matched_training_provenance.py' -v
+          cp research/training/posthoc_relative_gap.py "$RUNNER_TEMP/section-primary/"
+          "$RUNNER_TEMP/section-venv/bin/python" "$RUNNER_TEMP/section-primary/posthoc_relative_gap.py" --output "$RUNNER_TEMP/posthoc-interpretation.json"
+          cmp research/training/posthoc-interpretation.json "$RUNNER_TEMP/posthoc-interpretation.json"
           "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -s research/training/viewer -p test_pack.py -v
           cd research/robustness
           "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -p 'test_*.py' -v

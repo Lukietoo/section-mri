@@ -3,7 +3,7 @@
 **Research-only, case-level exploratory segmentation experiment.** New weights trained from scratch on publicly licensed MRI data; no clinical, independent-patient, site-generalization, or tumor-detection claims.
 
 ## Research question
-Can zeroing a random training MRI modality improve whole-tumor segmentation when a test modality is absent, without materially reducing complete-input Dice? Both arms started from identical random weights and used the same patch order, architecture, optimizer and update budget. The missing-sequence sensitivity study of the released model motivated this test, but its prior evaluation cases were not reused.
+Can zeroing a random training MRI modality improve whole-tumor segmentation when a test modality is absent, without materially reducing complete-input Dice? Both arms started from identical random weights and used the same patch order, architecture, optimizer and update budget. The missing-sequence sensitivity study of the released model motivated this test, but its prior evaluation case IDs were not reused; this is not proof of patient-level independence.
 
 ## Locked method
 - 43 training, 9 validation and 11 held-out internal case IDs. The original 72 hash-ranked IDs were conservatively revised to exclude both members of each of four independently flagged scale-repeat pairs before any training or held-out prediction. A subsequent prior-12 source identity screen detected and excluded a fifth related candidate from validation, leaving a strict 63-case subset; no replacements or model-outcome-based exclusion. No test scores were used to select hyperparameters or compute budget.

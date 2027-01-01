@@ -1,0 +1,75 @@
+{
+  "status": "posthoc_exploratory_interpretation_only",
+  "scope": "Derived from fully verified primary test rows, after locked study. Not a predeclared endpoint, no model selection/tuning or additional inference. Descriptive unadjusted case bootstrap intervals. Case-level not patient-independent.",
+  "relative_missing_gap": {
+    "flair_zero": {
+      "complete_full_mean": 0.6043287161029657,
+      "dropout_full_mean": 0.45921600988245254,
+      "complete_missing_mean": 0.31108720009240826,
+      "dropout_missing_mean": 0.37244737428468605,
+      "complete_gap": -0.2932415160105574,
+      "dropout_gap": -0.08676863559776658,
+      "relative_gap_contrast": 0.20647288041279085,
+      "descriptive_unadjusted_case_bootstrap_95": [
+        0.13469195781153634,
+        0.2860680076205603
+      ]
+    },
+    "t1ce_zero": {
+      "complete_full_mean": 0.6043287161029657,
+      "dropout_full_mean": 0.45921600988245254,
+      "complete_missing_mean": 0.6025176841108869,
+      "dropout_missing_mean": 0.43265017559037494,
+      "complete_gap": -0.001811031992078766,
+      "dropout_gap": -0.026565834292077626,
+      "relative_gap_contrast": -0.024754802299998865,
+      "descriptive_unadjusted_case_bootstrap_95": [
+        -0.04030966280156186,
+        -0.008922976136932487
+      ]
+    },
+    "missing_combined": {
+      "complete_full_mean": 0.6043287161029657,
+      "dropout_full_mean": 0.45921600988245254,
+      "complete_missing_mean": 0.4568024421016476,
+      "dropout_missing_mean": 0.4025487749375305,
+      "complete_gap": -0.14752627400131813,
+      "dropout_gap": -0.056667234944922096,
+      "relative_gap_contrast": 0.09085903905639603,
+      "descriptive_unadjusted_case_bootstrap_95": [
+        0.056355648697571266,
+        0.1273758161525016
+      ]
+    }
+  },
+  "volume_error": {
+    "complete": {
+      "full": {
+        "mean_signed_relative_volume_error": 1.627004116483149,
+        "mean_absolute_relative_volume_error": 1.6462574199523778
+      },
+      "flair_zero": {
+        "mean_signed_relative_volume_error": -0.2816108930030765,
+        "mean_absolute_relative_volume_error": 0.656816904750568
+      },
+      "t1ce_zero": {
+        "mean_signed_relative_volume_error": 1.5546208243939645,
+        "mean_absolute_relative_volume_error": 1.56822852560064
+      }
+    },
+    "dropout": {
+      "full": {
+        "mean_signed_relative_volume_error": 4.0849731521976675,
+        "mean_absolute_relative_volume_error": 4.0849731521976675
+      },
+      "flair_zero": {
+        "mean_signed_relative_volume_error": 2.8116890541163193,
+        "mean_absolute_relative_volume_error": 2.825919213707305
+      },
+      "t1ce_zero": {
+        "mean_signed_relative_volume_error": 4.343436017339898,
+        "mean_absolute_relative_volume_error": 4.343436017339898
+      }
+    }
+  }
+}

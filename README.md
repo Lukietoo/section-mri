@@ -48,7 +48,7 @@ FLAIR-zero mean paired change was −0.2344 (descriptive paired bootstrap 95% in
 
 An intensity-scale-aware audit of the original 72 proposed training-pilot studies found four near-identical MRI pairs missed by exact voxel fingerprints, including one pair crossing the provisional train/test partition. Independent full-resolution verification found identical nonzero foreground support in all 16 corresponding channels and minimum foreground Pearson correlation greater than 0.999998. Both IDs of every pair were excluded before any model training or held-out predictions, leaving a 43/10/11 revised case-level candidate set before the separate prior-source context screen; no patient identity or site independence claim. [Audit finding, actual image comparison and reproducibility evidence](research/leakage-audit/README.md).
 
-[Download the two-page research brief (PDF)](research/Section-MRI-Research-Brief.pdf).
+[Download the two-page final research brief (PDF)](research/Section-MRI-Research-Brief.pdf).
 
 ## Dataset-wide source audit
 
@@ -74,6 +74,8 @@ Primary descriptive paired-case bootstrap 95% interval [−0.0947, −0.0166], 3
 **Separate predeclared validation-only diagnostic:** all 36 fixed-model complete-input predictions on the nine validation IDs were also independently verified. Complete-input mean Dice 0.7890 vs 0.6389 (paired change −0.1501; descriptive 95% paired-case bootstrap [−0.1787, −0.1209]; all nine worsened). This reproduces the full-input degradation direction on validation, not a second independent test; no new tuning or model updates. [Final training report](research/training/Section-MRI-Matched-Training-Final-Report.md) · [Validation-specific evidence](research/training/validation-evidence.zip).
 
 [Full matched-training report](research/training/Section-MRI-Matched-Training-Primary-Report.md) · [All 132 masks, source, protocol, and verified evidence](research/training/primary-evidence.zip) · [Open the fixed illustrative trained-model viewer](Section-MRI-Trained-Pilot.html) · [Watch the actual viewer demo](media/trained-pilot-demo.mp4).
+
+[Exploratory interpretation](research/training/Section-MRI-Exploratory-Interpretation.md): the combined relative decline from each arm's own complete-input baseline shrank, but absolute missing-input Dice and complete-input performance worsened. Reporting relative drop alone would therefore mislead. Post-hoc secondary description only; the predeclared primary criterion is unchanged. The public evidence verifier also reconstructs the matched schedules and modality-drop RNG, checks 1,100 fixed step records and all 168 evaluation weight references, with nine positive/negative tests.
 
 The fixed viewer also has an **Errors** toggle on each recorded prediction: green overlap, amber missed annotation, blue extra prediction, on the unchanged source MRI. All six error modes were verified pixel-by-pixel at sampled native canvas coordinates in actual desktop/touch browsers. No additional inference or changes to predictions. [Watch the real error-overlay workflow](media/trained-error-overlay-demo.mp4), with only 3.04 seconds of initial loading trimmed.
 
