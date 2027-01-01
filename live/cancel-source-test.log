@@ -1,0 +1,15 @@
+127.0.0.1 - - [01/Jan/2027 00:16:00] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:16:06] "GET /?case=BRATS_075 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:16:07] "GET /live.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:16:07] "GET /segresnet.onnx HTTP/1.1" 404 -
+127.0.0.1 - - [01/Jan/2027 00:16:07] "GET /result?id=00000000000000000000000000000000 HTTP/1.1" 404 -
+127.0.0.1 - - [01/Jan/2027 00:16:07] "POST /analyze HTTP/1.1" 400 -
+127.0.0.1 - - [01/Jan/2027 00:16:07] "POST /analyze HTTP/1.1" 400 -
+127.0.0.1 - - [01/Jan/2027 00:16:07] "POST /analyze HTTP/1.1" 403 -
+127.0.0.1 - - [01/Jan/2027 00:16:07] "POST /analyze HTTP/1.1" 415 -
+127.0.0.1 - - [01/Jan/2027 00:16:07] "GET / HTTP/1.1" 403 -
+127.0.0.1 - - [01/Jan/2027 00:16:07] "GET /status HTTP/1.1" 200 -
+PASS exact source preview data equals original four MRI layers and reference annotation in offline gallery
+PASS actual source-only HTTP render: geometry=[154, 188, 139] RAS, reference voxels=126609, SHA=29e78c5c0ea10be967f3fef29b33a5a5641cee2d5282f062a313d4fb029a5667
+PASS allowlist, arbitrary file, cross-origin POST, wrong content-type, wrong Host and absent result; no inference started
+PASS corrupt source fails closed before serving; no heavy computation performed

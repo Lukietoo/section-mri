@@ -1,0 +1,11 @@
+test_actual_training_and_heldout_cache_bytes (test_rehydrate_locked_cache.RecoveryTest.test_actual_training_and_heldout_cache_bytes) ... ACTUAL CACHE DIGEST PROOF {"case_count": 2, "cases": [{"cache_digests_match": true, "cache_sha256": {"bg.npy": "eabf9fcb4cf49214eaaf991a506e6d41c81b7e384726b348177911e2f6dddb4d", "fg.npy": "f844dd7c3cfca286a288e1b989d31b8321924078669611725709a283e8120530", "metadata.json": "5a2fefdce7af14bd38acccc555f0b44bb9edb8f02392bf49d83238ff075e2404", "x.npy": "d86c24fdf96211c5b11ae31f76bb981ea003f378cfe46affd80eeed313ad9044", "y.npy": "bfe9cfb28e8c1503de14065a435882006e5d8e15217fe888245e27e4c300e2ca"}, "case": "BRATS_443", "files": 5}, {"cache_digests_match": true, "cache_sha256": {"metadata.json": "09be95eb8448ae4faaffe51f7bd3e87471045d9711bf92da3a671cc9279d3535", "x.npy": "8c83bbdd3f253121a016fd2faf5882ca085bc1aee09000ad958f778575eed063", "y.npy": "8f52baec32ca918e748da7d929673dfdbcd271aaf0f663cbd2b75b62f8840d3f"}, "case": "BRATS_342", "files": 3}], "complete_final_cohort": false, "frozen_audit_sha256": "0c68decc762c23513be09682a7d607a58fe3cceb5baaa93333f256051780cb3d", "frozen_files_unchanged": true, "locked_protocol_sha256": "5b491866fc8b7d053e99716ba69f62efe6b2e28e039bc869932a16b46a475ed1", "status": "all_selected_cache_bytes_verified"}
+ok
+test_changed_digest_rejected (test_rehydrate_locked_cache.RecoveryTest.test_changed_digest_rejected) ... ok
+test_existing_destination_rejected (test_rehydrate_locked_cache.RecoveryTest.test_existing_destination_rejected) ... ok
+test_frozen_evidence_destination_rejected (test_rehydrate_locked_cache.RecoveryTest.test_frozen_evidence_destination_rejected) ... ok
+test_wrong_case_does_not_write (test_rehydrate_locked_cache.RecoveryTest.test_wrong_case_does_not_write) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 10.149s
+
+OK

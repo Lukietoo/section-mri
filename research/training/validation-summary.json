@@ -1,0 +1,118 @@
+{
+  "stage": "validation_full",
+  "complete_count": 36,
+  "seeds": [
+    17,
+    29
+  ],
+  "cases": 9,
+  "conditions": {
+    "full": {
+      "conditions": [
+        "full"
+      ],
+      "complete_mean": 0.7889677789888557,
+      "dropout_mean": 0.638851445858085,
+      "paired_delta_mean": -0.15011633313077077,
+      "paired_delta_median": -0.15360821003143021,
+      "case_bootstrap_95": [
+        -0.17869256370014558,
+        -0.12088925612140118
+      ],
+      "positive_cases": 0,
+      "negative_cases": 9,
+      "tied_cases": 0,
+      "per_case": [
+        {
+          "case": "BRATS_344",
+          "complete_mean": 0.7252626989503937,
+          "dropout_mean": 0.5058564527849245,
+          "delta": -0.21940624616546922
+        },
+        {
+          "case": "BRATS_336",
+          "complete_mean": 0.8147972175898175,
+          "dropout_mean": 0.6139315113131056,
+          "delta": -0.20086570627671185
+        },
+        {
+          "case": "BRATS_081",
+          "complete_mean": 0.8916206035259974,
+          "dropout_mean": 0.704836038881217,
+          "delta": -0.18678456464478033
+        },
+        {
+          "case": "BRATS_240",
+          "complete_mean": 0.7998279821479026,
+          "dropout_mean": 0.6934776900085389,
+          "delta": -0.10635029213936376
+        },
+        {
+          "case": "BRATS_071",
+          "complete_mean": 0.5749363954046549,
+          "dropout_mean": 0.45315257417760774,
+          "delta": -0.12178382122704717
+        },
+        {
+          "case": "BRATS_057",
+          "complete_mean": 0.853395756620427,
+          "dropout_mean": 0.7327228461956353,
+          "delta": -0.12067291042479167
+        },
+        {
+          "case": "BRATS_407",
+          "complete_mean": 0.8334109270000225,
+          "dropout_mean": 0.6798027169685923,
+          "delta": -0.15360821003143021
+        },
+        {
+          "case": "BRATS_064",
+          "complete_mean": 0.9049009049540843,
+          "dropout_mean": 0.8289781462791219,
+          "delta": -0.07592275867496234
+        },
+        {
+          "case": "BRATS_454",
+          "complete_mean": 0.702557524706402,
+          "dropout_mean": 0.5369050361140217,
+          "delta": -0.16565248859238024
+        }
+      ]
+    }
+  },
+  "per_seed_means": {
+    "17": {
+      "complete": {
+        "full": 0.8097986672597947
+      },
+      "dropout": {
+        "full": 0.7210750840952292
+      }
+    },
+    "29": {
+      "complete": {
+        "full": 0.7681368907179169
+      },
+      "dropout": {
+        "full": 0.5566278076209409
+      }
+    }
+  },
+  "empty_prediction_counts": {
+    "complete": {
+      "full": 0
+    },
+    "dropout": {
+      "full": 0
+    }
+  },
+  "mean_absolute_volume_error_fraction": {
+    "complete": {
+      "full": 0.32818584940294415
+    },
+    "dropout": {
+      "full": 1.1034664942553474
+    }
+  },
+  "wall_inference_seconds": 2978.5719923240067
+}

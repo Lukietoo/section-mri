@@ -1,0 +1,72 @@
+name: Verify Section research evidence
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  offline-evidence-and-viewer:
+    # Standard public GitHub-hosted runner; no larger runner, paid API, cache, artifacts, weights, or raw scans.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      ORT_DISABLE_TELEMETRY: "1"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Verify committed evidence
+        run: |
+          python3 research/verify_evidence.py
+          python3 -m unittest discover -s research -p test_verify_evidence.py -v
+      - name: Verify dataset-wide source audit and linkage reanalysis
+        run: |
+          python3 research/wide-audit/verify_committed.py
+          python3 -m unittest discover -s research/wide-audit -p test_verify_committed.py -v
+      - name: Reconstruct source-grouped manifest
+        run: |
+          mkdir -p "$RUNNER_TEMP/section-audit" "$RUNNER_TEMP/section-primary"
+          python3 -m zipfile -e research/wide-audit/source-audit-evidence.zip "$RUNNER_TEMP/section-audit"
+          python3 -m zipfile -e research/training/primary-evidence.zip "$RUNNER_TEMP/section-primary"
+          python3 research/wide-audit/grouped/build_grouped_manifest.py research "$RUNNER_TEMP/section-audit/evidence/component-map.json" "$RUNNER_TEMP/section-primary/evidence/locked-protocol.json" "$RUNNER_TEMP/grouped.json"
+          cmp research/wide-audit/grouped/grouped-manifest.json "$RUNNER_TEMP/grouped.json"
+          python3 -m unittest discover -s research/wide-audit/grouped -p test_grouped_manifest.py -v
+      - name: Analytic research-method tests
+        run: |
+          python3 -m venv "$RUNNER_TEMP/section-venv"
+          "$RUNNER_TEMP/section-venv/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 nibabel==5.5.0 scipy==1.16.3 onnxruntime==1.32.0
+          "$RUNNER_TEMP/section-venv/bin/python" research/training/verify_committed.py
+          "$RUNNER_TEMP/section-venv/bin/python" research/training/verify_validation_committed.py
+          "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -s research/training -p 'test_matched_training_provenance.py' -v
+          cp research/training/posthoc_relative_gap.py "$RUNNER_TEMP/section-primary/"
+          "$RUNNER_TEMP/section-venv/bin/python" "$RUNNER_TEMP/section-primary/posthoc_relative_gap.py" --output "$RUNNER_TEMP/posthoc-interpretation.json"
+          cmp research/training/posthoc-interpretation.json "$RUNNER_TEMP/posthoc-interpretation.json"
+          "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -s research/training/viewer -p test_pack.py -v
+          cd research/robustness
+          "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -p 'test_*.py' -v
+      - name: Verify complete public evidence and clean-room negative regressions
+        run: |
+          "$RUNNER_TEMP/section-venv/bin/python" research/verify_all.py
+          "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -s research/training -p 'test_reference_replay.py' -v
+          python3 -m unittest discover -s research/training -p 'test_matched_surface_offline.py' -v
+          python3 -m unittest discover -s research/training -p 'test_cache_rehydrate_proof.py' -v
+      - name: Install pinned browser test dependencies
+        run: |
+          npm install --prefix "$RUNNER_TEMP/section-browser" --no-save --no-audit --no-fund playwright@1.62.1
+          node "$RUNNER_TEMP/section-browser/node_modules/playwright/cli.js" install --with-deps chromium
+      - name: Test actual offline viewers
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/section-browser/node_modules"
+          export CHROMIUM="$(node -e 'console.log(require("playwright").chromium.executablePath())')"
+          node test-gallery.cjs
+          node test-input.cjs
+          node research/robustness/viewer/test.cjs
+          node research/training/viewer/test_viewer.cjs Section-MRI-Trained-Pilot.html

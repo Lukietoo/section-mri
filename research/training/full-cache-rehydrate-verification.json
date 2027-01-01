@@ -1,0 +1,745 @@
+{
+  "status": "full63_locked_cache_rehydrate_verified",
+  "case_count": 63,
+  "complete_final_cohort": true,
+  "locked_protocol_sha256": "5b491866fc8b7d053e99716ba69f62efe6b2e28e039bc869932a16b46a475ed1",
+  "frozen_audit_sha256": "0c68decc762c23513be09682a7d607a58fe3cceb5baaa93333f256051780cb3d",
+  "frozen_files_unchanged": true,
+  "destination": "new isolated disposable duplicate cache (path omitted from public record)",
+  "cases": [
+    {
+      "case": "BRATS_443",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "d86c24fdf96211c5b11ae31f76bb981ea003f378cfe46affd80eeed313ad9044",
+        "y.npy": "bfe9cfb28e8c1503de14065a435882006e5d8e15217fe888245e27e4c300e2ca",
+        "metadata.json": "5a2fefdce7af14bd38acccc555f0b44bb9edb8f02392bf49d83238ff075e2404",
+        "fg.npy": "f844dd7c3cfca286a288e1b989d31b8321924078669611725709a283e8120530",
+        "bg.npy": "eabf9fcb4cf49214eaaf991a506e6d41c81b7e384726b348177911e2f6dddb4d"
+      }
+    },
+    {
+      "case": "BRATS_450",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "c54bb03d1547e13d118dbc2b3acd7b25ae3ba1ba38874a12460c34116b2919b0",
+        "y.npy": "1c3fcfafc93025ce7d1db356b0f2dfd28b70fe1d86a15c01284d6b712065bcb5",
+        "metadata.json": "908da7863d0d703c61c6f5f14ecea2070b7c5cc2b7146dcb82229567a5b636a8",
+        "fg.npy": "f059dcbbd67203943ceccff7cf2b46eaaaabe6ee09103229f5b3ceb6fedc298b",
+        "bg.npy": "c6a431285666cdee12529ad0d5cec82c46b46d10c3a3801f3158727f7c873de2"
+      }
+    },
+    {
+      "case": "BRATS_400",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "75d55ba5335d79253562a2671e61b8bce9e141ff83a375f86b222a72a51cdb0b",
+        "y.npy": "f33390ced201498385bfd8b9b4e0119e03e154fd0f8a4e596594c12b9165e1f5",
+        "metadata.json": "6ee2472dea830d8786df15d03dc480d4a4ef9c943d72947a8bb031d9f7940dd8",
+        "fg.npy": "88b91273fe59b7b0c902882afbc5bc5a8180e29d217aa1a29bb41169385be027",
+        "bg.npy": "8971c7e255f921297ab63c8955d01ec1573ebd84505d2dec43d50ae12951566f"
+      }
+    },
+    {
+      "case": "BRATS_427",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "35787be7c2d62add086d8938e978d8dcaad909d46bc8ed6d15be28b35821aa71",
+        "y.npy": "543b0652596ec8c76295f36080b9611c3bcd311b9e14cd7906f8bcd271065b46",
+        "metadata.json": "e32ed46c10c0b6932b9b88ff6068312cc8d62026f75bff271e05593d9b4d21d4",
+        "fg.npy": "45c087b13464b6714efc8f25bca3742a307833caad99353a79be38a82cb1c1fd",
+        "bg.npy": "fee86e157dbdd7d63abf24515deb07681081158d747d0a167573c9807e38934e"
+      }
+    },
+    {
+      "case": "BRATS_322",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "7d91e7b7cf8c0627838c79bc21b362f5e3fec51f998635fd7630fc3ef4837987",
+        "y.npy": "b8dc7a4a07e2deae9c82e88cb4d98424ca1aac84e12c18bb949c1d2eb026dc48",
+        "metadata.json": "01e7880bdeaa1bfe7db6457cbeb650f413ee72a5e7c2743d38243b13f07fef16",
+        "fg.npy": "e7c57cde631e3eac8fd11b1367d4242a160cf9de39840c2dfa4d0254588f8030",
+        "bg.npy": "68439f18878faf8d38281c3b45f5e3d749711cb7e0161652ca9a747dcabd353f"
+      }
+    },
+    {
+      "case": "BRATS_245",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "0a0dd92157ded37d0e51902365ce75ee01b47d6d7506be679df3ee146adf2f5f",
+        "y.npy": "9205a560235846ad8748156ba437ebb7fe04129226e08258194df436c0aee33f",
+        "metadata.json": "df1c7d1d6d06ac583f7f7f98cb24feadbabcdbea49fb762182de235432cae986",
+        "fg.npy": "e57bbc465df8e1d299d0f7c0c26209e5847e9d8592bb9a06311496a01261b1a7",
+        "bg.npy": "c0d0b67c88493aeaf2fc72ba3f117e9bef3ea6f68e3b6729abf4663cb01d97dc"
+      }
+    },
+    {
+      "case": "BRATS_335",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "0cdbe113b10193133f57ebdf2abdf95fac9815da7577f3e6f8a83e0d253bd052",
+        "y.npy": "d976f217342a6be6e441eee33ca4f016692e2a04d46438ab05c7cd19ace483f2",
+        "metadata.json": "b7a4a290177c7f9696359133cbec473e2008c7d605bab443c07f5eadc90ca12a",
+        "fg.npy": "36ae61abbf56b690206f4f6f1ff4f8356c7c6a64e5111990d30f89b409fa6c92",
+        "bg.npy": "f96c721384cc9aa90f88c4e1ae452a2f7b266eb833aff470389b6def3e337c08"
+      }
+    },
+    {
+      "case": "BRATS_324",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "f05cac9a6b84f388229ca0b9e1276d311314052f1936704eab4105af40194e9d",
+        "y.npy": "afe64eabdcf9a929d478ee7fdcd2c6faf9f9635814c913c9dcc74217c9e3ab3b",
+        "metadata.json": "3b60118f2a66023b6a079fc761ea6177f88cc731823ef606179d76c3766077ee",
+        "fg.npy": "651e1a42a9dc18c23b4164215803ea0ebcc0a1814cec12d85fdbc51c525d0d45",
+        "bg.npy": "14fe64f6679333350becad656a1752322b8746042e49c70c1e40309bcf74cc74"
+      }
+    },
+    {
+      "case": "BRATS_232",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "eedb1973ecf281a6130033b909c55c41b96b116d505e68bcf84723fd44a0ba6a",
+        "y.npy": "4d96756f9d1a4dfe58033e55539343970ec532e508b68edb0e90c01d5968b4cb",
+        "metadata.json": "ac5beb2550cf2708a51d4b51adb9e7244a8c6e1538ece64ea34fe6cb0d264986",
+        "fg.npy": "f0d66c1203b40b8a284246eb943926797d6b5d0907401e007441a21ddecb3e57",
+        "bg.npy": "1f34d06fc652d377ed8f6c77a326d222b27bde4a1bd723bf18cb013a1f914ce6"
+      }
+    },
+    {
+      "case": "BRATS_404",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "b13abba5f97b91383903c93de6ed394d506142dc006d7640233ce97bac614029",
+        "y.npy": "deb2802b3a1e358f098b53580adbce1822334ac75c62468fe9ead1716c81cab9",
+        "metadata.json": "86d69c7d45ed095911c296fc48fc6b00271f150b4138924c66a1294cbd61cd1c",
+        "fg.npy": "11d5bf211757ce338adaa8d51ce23732be4b0a59b302d1d3906e3bf577655b0b",
+        "bg.npy": "3672dc832055e36913381e5e7d8252bc7195232b25ec4d63b334e39ba3d872bc"
+      }
+    },
+    {
+      "case": "BRATS_417",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "20b7be9c710d936c090f20b15a716f161c563f7bbe17b9a4eec765b506b8cf5d",
+        "y.npy": "ee206464becc9916847379db8a173c2e8bbaa00408e0f3e4191f2c8adca24c0e",
+        "metadata.json": "7c6384f26da99663b99a67586489a63042fe0d70efce14073688f1068ef37d6b",
+        "fg.npy": "41c18f847cef9f15045c0cafc5770c78a3203f77ca48da5b77cfb3c46289c4cf",
+        "bg.npy": "0f74fb47a46d6345716f8b5af7ebdb5fca1254df9f7cfc136b782cd4bff0537f"
+      }
+    },
+    {
+      "case": "BRATS_357",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "eb2ba77358839aec6e7b1f7072d3d05ba07c483b5fb17d9a81dff9549ff42842",
+        "y.npy": "58ae1ce70077bec6097bdb25b2f5d2b864df37f74574bb6aa4fe630b7b84ae42",
+        "metadata.json": "aae1939230c04e4b39ddc5c757d39b2879b96ce4578030eabbe74748690dde81",
+        "fg.npy": "3ba97c8605c6b798d0698a476c1caa564f0bfcdeb41cf648c726317f14fcc9b2",
+        "bg.npy": "97cd5080bc2ff7541246f07d96c9251149281a4e6215deec454403ba5842fad2"
+      }
+    },
+    {
+      "case": "BRATS_136",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "d96f076fe567aa6e5ad89652d7e63880bb83225c54cb058495b4ef75efcf969d",
+        "y.npy": "9ecefb47140f3420c60a67bb3653bf4dda421e4fde362e6ac46be87de76d2b7c",
+        "metadata.json": "8b32dea8e408132da2f99b784fbf447f744dc74537c0ec0869604d2f880c0c7d",
+        "fg.npy": "de7c902a5629afd03eb2537d008d1c4a5f9a3ce040c5aedb4e023f734de28c1e",
+        "bg.npy": "4fde6ea0c7e1d6d46cae0a7272e4bd89d10d13d69030f9185ac4ca70150cbbac"
+      }
+    },
+    {
+      "case": "BRATS_387",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "beb4400232145577cc3069a70c55d773f1bb6e94f0cfcdfc1882791ad727c5e3",
+        "y.npy": "0653496f3f23314c12407ddb75610adcc5697bda64a94ce959046037a520de25",
+        "metadata.json": "5fe513a1c2d8dde3904130b728119a6ac8686b4ae84ef0ff77f3ed96d2f719a8",
+        "fg.npy": "cd4316aa84bb516c3ac519574aadbf2178ee6059e2663f5201170e08a5bf1b8e",
+        "bg.npy": "03318950193dd96c3de012afc360d85799819b9fe3606d484387538f3f1672c4"
+      }
+    },
+    {
+      "case": "BRATS_403",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "ed59f6ef3de99a03f5ecf114ecb0d01b6212821eb74ca04c3cb1e44fc98ad4b6",
+        "y.npy": "efe5f2eec030eb244baf4ec4d6e023c7eec233b9cbe0d3b89e3e7e7456291c69",
+        "metadata.json": "d959b731aaa039d58db01323a62ec4a038fb77da18dfa079af87b3e845545f6e",
+        "fg.npy": "190227cd07e01e855938668041410bd0f61aeddddd59434bf6ed28ab13cdaf71",
+        "bg.npy": "6fb62f69ece320f74f53d3cd1787e83cf044eb7094b2e7eb2dea8299b400b780"
+      }
+    },
+    {
+      "case": "BRATS_124",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "0c50740cbb2c797d580ccc71de548c8653e4f94176b54cb9539627800c97e835",
+        "y.npy": "7b542a3aa6156d43c56f4589c7975c840e4b4869e85b46ae20d52cd2771619ec",
+        "metadata.json": "b639b0b38b00a87064366624e3cce101bcf88110de46696f2a90edae37c6b674",
+        "fg.npy": "7105d51fb9f5f0fa4258931294b04eb9478e630e40f925dcae712e3231ff82e4",
+        "bg.npy": "396e2a2eb8fad6e67313755f62052b31fa89cd2d8bea4d31580ad19c9f40758c"
+      }
+    },
+    {
+      "case": "BRATS_356",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "b8c79384963198254d7ddd00931858796d716eae2095a958f51b8e4d7305085f",
+        "y.npy": "fbaa6f2538d358936956e6c8d9b0c290282c68ff5d1b6162ce369522d7ac22d7",
+        "metadata.json": "86bc928b9ce5f94fc43a608e6f77e3deef7ec98a0028c52b10dfee441e40a971",
+        "fg.npy": "d1693d5ac50dead0d3fb8ef2d3f43951d9affdfc4362b1f8074b6885f352d6d4",
+        "bg.npy": "d68c62374e6b7bd6d92067f4f8ed2c88f0d3b7d6cbd3cbe7a3bd25d0e1cd0daa"
+      }
+    },
+    {
+      "case": "BRATS_351",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "f81fdcd1489033f3948b529be4f6baa8795d37b20c1c87ba77c27d5afab622fc",
+        "y.npy": "aae746b368c8bbc006974e71b21c136b1335f99cae44a9055ec5611796e9a189",
+        "metadata.json": "09c9f97a2f31d62011625d80027742430c24ed930ef64af5afdeea83069eecfa",
+        "fg.npy": "26ea2578123edefcac340fa853660f01fe49ac04c4677df66da735124e949c0a",
+        "bg.npy": "386efd6000d63ff55a3d7435c84a1d40b95d0d1b60f60f5c3ea14ce1738c7291"
+      }
+    },
+    {
+      "case": "BRATS_033",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "bfaf66efcca963e54804f4e4fdb506e0a41f701ce01cc502551d61877de94883",
+        "y.npy": "efacce4bd38eb000ca6f80d43ac01ace693e1106743fdc4b1422abdd47b127d9",
+        "metadata.json": "a205959fb1eaeda4594f5e448fec7294530cf65e7ed30227a2c60efc199a8e93",
+        "fg.npy": "ce0cd3356a99fe5d907dac2d9c6e2ce42717f72123b621df3b06921b5ca1b380",
+        "bg.npy": "5ad1ed63fc5caa79d3fd1edb31195f3ef4aab4ed369506cba7cb0f8e7a2f9b1e"
+      }
+    },
+    {
+      "case": "BRATS_484",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "50b6c887e2fa08a01a32e371eef822069ec03f9f7bcf7afc18e51870d0aab09c",
+        "y.npy": "5ff256a22a983079bed940a0743ccba549e15c3b2c181052e26bce2bb7563772",
+        "metadata.json": "8280f062814aef7b618ce49828e43d6139d0f4a46597fd7da3932760edd6b19b",
+        "fg.npy": "2e28b6dbfffabfe254177eb593b5da79f8cbd88fb29c5e1cd11cc76cee17b82c",
+        "bg.npy": "f0e91947a84e31bfb8c3178c9504319ca8edc75d9bbba708e4e67f1ca1bca614"
+      }
+    },
+    {
+      "case": "BRATS_453",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "c7d91932d712d4a61154b44cc2768e5a767c9303527a2cdd24017018e892e2be",
+        "y.npy": "048b77a5c4d024dfda2fe165ddf544ebbd9095cc130002a998deaa622d75ac06",
+        "metadata.json": "b3b18c8fe36478ab2269bc230c1ae87663ecb5bf33158b23d02366d954396462",
+        "fg.npy": "0b61afd0fc0b9b92200945c0d511189868228d0d4b71655974eda5ea14cf568b",
+        "bg.npy": "6d47c6ba17a50fbdad537d5848d1742e05410bc1ec4f9184bb7d4a9cc017fe09"
+      }
+    },
+    {
+      "case": "BRATS_479",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "a20f1b04713b85db9f069b2934050ba94385ac8cfd9a80c38ea18503a848e63b",
+        "y.npy": "d0d378b52eedc9463d65e7527e21b893186bd187737030347363a83fdf655553",
+        "metadata.json": "7b8681b763238cefad26f3d88a6d97331e52fbf4de81fadfe6bef561b412d5ea",
+        "fg.npy": "dbbc6f8ae259abe2361f14d87417d0fae550d25056ee75de46e00eb1dd229294",
+        "bg.npy": "e61149f7fafbedc444aef5e1ff6a253f14c893682bd16f6cac51ebac78fe3cac"
+      }
+    },
+    {
+      "case": "BRATS_141",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "433fc1d088096528cbb84c0aced211c412e771c951239cde91c338028a437941",
+        "y.npy": "6882ab4e01c4641019691683a72280fc3b3523cf22af427eaf69ee2b783f3896",
+        "metadata.json": "185a93b1f2c2537d68f0881135a968ea1670c7117a0da45828f7838417c2d525",
+        "fg.npy": "245a6c23dfa3618e8b4e2311956665c9f7ad0233ce12ee157b8dc1f7eed11478",
+        "bg.npy": "8e0b7e82e80823ac7b2ddf853d1c9e19a0973c4fd41fe527b0c6ae35076b1be3"
+      }
+    },
+    {
+      "case": "BRATS_297",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "c3b0592ef9d7a6fda3b52c310ef94dbb41fabfb2387089125a8123a4e92a10ca",
+        "y.npy": "b09d329798b2d0b174e39182fc0c8305124405816f16084a0a0a0db8cde44574",
+        "metadata.json": "1320eb3a3f6ceb07ff19718e51c84531b9fdbd7d6e3517e217d8744f565b9a10",
+        "fg.npy": "b2165a05947a591bcbdbff12225b405741e8895c321c652acb8676439dd89591",
+        "bg.npy": "0760f2a0794c691c742d5b2c09edf42e580a06542923ce95c54dd8c4fe43d3b8"
+      }
+    },
+    {
+      "case": "BRATS_143",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "15b635e79009a8ce57d4dd7432aa9746d6b67c185baeac7f6d06c1be205ffd45",
+        "y.npy": "a6338fcddb33eece06fdc7c5497e1df9fd40ca4cb8020af19cf80cc0e744c65c",
+        "metadata.json": "1b50c8c7ab5928c5009da084cf7eb60c78a3dfc059d4cfb7f68cd2748eee6f13",
+        "fg.npy": "16c1f7860a79d299187f07ef7a0126eab59cb8e70e083acb57376b6d39852c26",
+        "bg.npy": "7921e7d2126f8c8b53b515a2faa0af989bb53c5dbd6a5f675e2f951f7c705087"
+      }
+    },
+    {
+      "case": "BRATS_174",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "acf01a9efd88b1fafaf93499a1cbed2822ae88cb2a10f30b3c36d77b1c1c738b",
+        "y.npy": "cc3addf0116cbaaa43f3d092e70cc8a3e229b7e935c5046f55e5eef5121cefb0",
+        "metadata.json": "88a9cd24e3029fefb5dd16b45e7a2cbcb39fd3f35c4e27afa0918f8e28e38d20",
+        "fg.npy": "1d588b41034da918109d004d509d314a8958523eb957bebd65ace47546263e87",
+        "bg.npy": "79a675e6dfbcd5d1de6209d0f57d210bad67f3002850c3f62f2c078fec74e7d8"
+      }
+    },
+    {
+      "case": "BRATS_249",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "766ddfdf52e1ba8a494c7226f31254dfee48e072249b5fec2695661d6dc05ee2",
+        "y.npy": "4afe51098f49c3399a64464a60984a506cf5c0fcf568574c5c503ee72dae39a8",
+        "metadata.json": "05a88d35383f4633808cca7f2ba200947cf7d4747d617685bc677d310e122930",
+        "fg.npy": "ceb5b659e4937ebe900a044d8e0301d167f611b5ce9b4f99cbc4f06043becd06",
+        "bg.npy": "76338ecd5647f6329ac5a2a6ed40dbe4036bc3e44931622ff9b4629586eae6de"
+      }
+    },
+    {
+      "case": "BRATS_303",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "e840a08e568ace6b8704d28a614b77f73451051c9382040af4ff7838359399a8",
+        "y.npy": "9c6ccc402a4129eaa91f0d6bef69fe0bd6696917a0e8ab92d43d3321c8025252",
+        "metadata.json": "9bf6e6ad385a6811942db385f87da26bf599c2955254affac55d0e76be3de133",
+        "fg.npy": "8db349955a20127ba8158b3f78b00daed449846e1b585afb80803763b7b3d8f0",
+        "bg.npy": "4bafd9964d15a6d80555c87b12e5031f4ce70dfbc1068a1f7d8d61a477c80660"
+      }
+    },
+    {
+      "case": "BRATS_475",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "9d644d607ac0af63b2584986ea740a8996b970f438d3f74fd451fef0bf42fadd",
+        "y.npy": "0c1cd5d1c8a888249ac3be9dade30985a992a55034db608737cbb2097554a5db",
+        "metadata.json": "b1cd2b3e552d2a6f9ee88365a705f2a5d752ad0afe37a3ffa6ade16c47ba699a",
+        "fg.npy": "88ea4a42fbca2d00010ed5492af1f94dcaca0f0b0e320dbf204cb28be6278460",
+        "bg.npy": "0d15db75a218028a98e9b18e24d7c576168b5490622c055571bcdcbd13296436"
+      }
+    },
+    {
+      "case": "BRATS_056",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "6e1f428cedfc35330016db55505b24981ee5882f704497e2d193b8e82ea47dc5",
+        "y.npy": "c18490440cec4f68a842b5bbb0c1891943034c51c1477ee1b734404ed6659020",
+        "metadata.json": "3a8160c50c8f54377a31ff97e7a6ba1da1ce22a0362e89454c2495a33d86f5ad",
+        "fg.npy": "a834c045f866155a73c93bdb5ef3a6c9f5548f51756e94f1917bda35b026f957",
+        "bg.npy": "b34de8b2d1ed172eddca963885482ab6784d8fb0f84e91f0fcd5f265bffaf726"
+      }
+    },
+    {
+      "case": "BRATS_043",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "7217b2d00c0c07216a0c50054980bfd86c9693cbf3fae90d8a30dcce19830a5c",
+        "y.npy": "c667a5132546de56524ae54983898c72c8d1a7c32c5a14dff3c023bc743af0b0",
+        "metadata.json": "95f9698b070e22ed00cb431dfa98a161287b07f2a458ac5af04711c54cc7e6c5",
+        "fg.npy": "49051aae8354aae2d73060a27dc6a0a31aad7828306e830736af07d4e5efc6e8",
+        "bg.npy": "5fc01a459f6df60b389c8abaffd3a6088ab3e29ef2aa260d9b978df18cfdf27f"
+      }
+    },
+    {
+      "case": "BRATS_223",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "24851db85b8ca221d059df267c42342781b315500b5d6729a7223bd4e86cb4f3",
+        "y.npy": "055b7e8da3422c7d1b7c4919b5694b2304ff05f0ddd9fd65a5ec61c788b20984",
+        "metadata.json": "921fd70711734ee3f648a74b4ebb906a924806e7cc8fc10809249e8d286ae67d",
+        "fg.npy": "5cc4348a29bfdcb0b5e949500c8795b603dc774b8dd42a79a1f7605653f57f69",
+        "bg.npy": "7d0fc0ccf7f18c0ba026af57b5abc22d95b88e00e114eb7fdf7f54400d169c86"
+      }
+    },
+    {
+      "case": "BRATS_468",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "becb7f467f55fc061b51e01cbd609fecd8d235ca4b5e3ab22a248806bca5bb92",
+        "y.npy": "0b325c5153fca1cbcb8ee803848ffc30274592badfc4af361b800c2aa5e898cc",
+        "metadata.json": "62c31691e0f16d0f984a88bda1dc625eeb27a12b2899ff8eff50bc405d4dd0a9",
+        "fg.npy": "4413fdcc1c0f174a690ec29fa955e105ed7115965f7aa2527e8e31d86e133c2e",
+        "bg.npy": "1b8e16b593ea638633f5b74f59645b20796aa6813eb3333341f21eef3a2bc758"
+      }
+    },
+    {
+      "case": "BRATS_135",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "eb7a9f884e31cc4287ef26b78caf6b635ee2a1faa7e0f51113cda12f7401493c",
+        "y.npy": "77c451a84ebdb65b4c5fff0767e76e4be0ae62a68c3725a26129e7dd4e2f1510",
+        "metadata.json": "22039473bcf4b793404b0005d070952ab13f786c1396b26c7df3b7ad7035fbc0",
+        "fg.npy": "7ac2dc90bf19a6b18fbcd132eeae16a6f4225d868f5f92d3354a0749ff39fcf4",
+        "bg.npy": "e9d7374d8515fd775b3182c14b5cbc96d2d121218fa93de8f403c3b7154658b7"
+      }
+    },
+    {
+      "case": "BRATS_061",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "a8919a890db38f39b74b3af6c263976c8501678b5d31b656cf578db874410361",
+        "y.npy": "9df3602569691d7cfd242b99337036239b10f67e27c7f02e3566b1161a7a7902",
+        "metadata.json": "2676118fab1728daa3051a6181efe423ab5897adb16212bf7366f9ba9da6e5f8",
+        "fg.npy": "811e7bf066f3562e8c866185b083cf6e5713fb6077acdb426a790a38ad4af6a2",
+        "bg.npy": "014e593148869b9b16d0a9ef4552e959e35ed26eac1c44d5bec3fbe0f7c0303c"
+      }
+    },
+    {
+      "case": "BRATS_066",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "a2e656362c769a1afea5ce9db65fa2d77426fb5973de0ca3a1dffa76b1a676d2",
+        "y.npy": "3b2da52abaa48375e69a944a01a63caa0870135f73bc12c4f0ca6e81956cbe29",
+        "metadata.json": "3b02435cc0e5d38948b2caebaa1d8985436cda847810b704ae79c952894758ca",
+        "fg.npy": "3cdb2d92a6f8bd29ca66a563404006b9af550077a3ae625ea84045cc83ac387c",
+        "bg.npy": "0f5c03e10da3e4a1ec93451d857c85954fa9bb2b2b24e361dbe461aa8d1fd267"
+      }
+    },
+    {
+      "case": "BRATS_377",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "88ce3e9dc6b4dd94114e8f143cebad53914b3121e67c676e1408765a40084c93",
+        "y.npy": "a8a43863eb1ed93363965a4227bd0bed911ecfd685ebfd08b1344aeb033a998b",
+        "metadata.json": "85474e6e31d1b74d1e2c63c4c67d09d8e6a10770cf0554d9b23cb3dc7ad1b27e",
+        "fg.npy": "b8463a758a18d59cc05831091a4c18924551dc9fb9a462400999f67e9c67a912",
+        "bg.npy": "43494c3fe4e953e138fc86c34e8fe899b6eeeb9db7cca0d59c2fc01d729b6913"
+      }
+    },
+    {
+      "case": "BRATS_076",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "1f3b131c034796a3d86de525c1c02374bd867977f39b6ffc14f12b80a2e7d9ed",
+        "y.npy": "9ba10b59535056bf1fb25ab80e890f2e40a587daa363b0dee97e26c6d7e5c057",
+        "metadata.json": "61ded7f8de730c8083b23be64f14655a542f4ce6c46913f49eb2ddd6af9114b1",
+        "fg.npy": "8c42a545b86f2f217bee1692016364b56a5ce5acffa98a841f869d94e9506b52",
+        "bg.npy": "e449503073acf7816666a16d4288d18c08561238be64d92f1c64ab9aa70260e9"
+      }
+    },
+    {
+      "case": "BRATS_132",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "13cfd6ed38180991eed39ff13794fd06717ab4e20260332753486c105b9c393d",
+        "y.npy": "8b20bebc51c2c74ed239077ba4033140c0e81c34cd7a1a725977255ba3921c8c",
+        "metadata.json": "488dc2cbb6defd875765ec2625beda4a6cb9d9bdfdac7a58941f5bbaaccff817",
+        "fg.npy": "3c33abc34ec01116e1cdcd8834714142afecd8720f805a00b2554f6b64742ee6",
+        "bg.npy": "f7292607751d8f065f84fa7061302e236c5f9af17c908d5d758255e19aa81b77"
+      }
+    },
+    {
+      "case": "BRATS_306",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "ca3591f64c692f830b09ac4bb38461a7540594fe208773d89690ab4d530eb423",
+        "y.npy": "075e754c5256717340193b533449566b97fd72709cf06e974859e8e3e07f8c74",
+        "metadata.json": "46bae63daf7a8502cf2dd21fb80a7fa2731e0aab1a098817584fce784ca20d74",
+        "fg.npy": "d75071cf0d90c0dbd30069eef57050219ed9a96ad01b773d10c3dc326d4a44cf",
+        "bg.npy": "5fb26b8cb063703626139d801943ea3eb77f0fbe1b7c2fa00533d274c5822e2f"
+      }
+    },
+    {
+      "case": "BRATS_035",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "2a2ac896cabf157d14a1c237430a567952631e7a97a705541dc791d0534179d0",
+        "y.npy": "5175a2c5d1a849bdd02df7cc55e9a2d31f818551d80163043b13deeb3804097a",
+        "metadata.json": "4cc3f6feb8efaa227fda16224e312fea8bdc9cb0e58b69a57522daa70cdf4df0",
+        "fg.npy": "02767f2df3e5e9e0d747bd0889ddeed1395b016111e1faed2dea3bb9afe6165b",
+        "bg.npy": "15db263be52a5397168d79e80efc871b7a33545982f8305c83a772646cbbbcf3"
+      }
+    },
+    {
+      "case": "BRATS_362",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "0e9b4b17c064924f425441dbd2fd6430237350a01a1a1db1d5179e58bf939130",
+        "y.npy": "dec09bc158da5211eccf07464604c11eb5fe8b76b9d0f006f57450d9c3b6ba90",
+        "metadata.json": "0188327b20d95cb2039243aa7f34f6009608b1b95a7e95742a91352a8e99c3cc",
+        "fg.npy": "7a4dada7d308366e772425bc3672320747cb95d4a170f2c921f8f31985c15dae",
+        "bg.npy": "baf5cd02a015cf16275d9217474d8d222cb5b2ff6831befc09f3bb248b31b765"
+      }
+    },
+    {
+      "case": "BRATS_116",
+      "files": 5,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "a75814aa02b220dd615ec18ec997091b1b189d43db04558c22c080b250b57ff1",
+        "y.npy": "ce09a9ae867f01a7f0271034bb73ebd705a4a339041c6d893f669f152f489695",
+        "metadata.json": "6d0b235a8f096808ddcc6db72ba30b2e28407b01d290cdec4be0d403f45379b0",
+        "fg.npy": "d7a1e301f11dc76d362df0d631422790c16e123187721b501e630a92d5e8d938",
+        "bg.npy": "42190d4b10922141faf9c2c2ef587738f3d2247084e9f9c3328afdb0f490754e"
+      }
+    },
+    {
+      "case": "BRATS_344",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "45d2693d944182d585fe0898f29e13c734d99cc3dfb7011b7cd9d1e955b544c1",
+        "y.npy": "d77090247742f6d2d9388753832e6a7f90056ed379ecd5b1bf0032a5da836dc6",
+        "metadata.json": "86d0ef4b6a2ce597768dc4b15bca6fcdc791cdbe6ce724082ac99d231580b790"
+      }
+    },
+    {
+      "case": "BRATS_336",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "cdaa1bd860e8498cca73b42ac9b9dae281898ad43933e7869125e53918b7432e",
+        "y.npy": "0993e56b080a10cced6017ef53600cec4cb905310fbd4e6a9c39c4f5ba5abdf0",
+        "metadata.json": "38ced3e1385c58f4c4d65365729139bbb59bc3f964084e58f03abbc0b9508d3d"
+      }
+    },
+    {
+      "case": "BRATS_081",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "443dd9bda6b220ac8bf9fe82fca80374cff0bf3c662310b0c5e9d936cdebfc46",
+        "y.npy": "16fa4e7be8dfc7786022b250f8f9d131dd922df70899b760d70d3af9a7f07a9b",
+        "metadata.json": "1b0603c70cf80187f44883f17c20805428b972f77e6691a84b416f005fe7a434"
+      }
+    },
+    {
+      "case": "BRATS_240",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "a9d7a88571d68452131053cfeaac5bebe56785a78e70b4ac6d5d4e4fa99adf68",
+        "y.npy": "eb8923a3ff797a0d7be859147fec7de599134c198c310f8ea3666d01365b98d2",
+        "metadata.json": "43211a1ba9953b369abe926b8b0f6fd0e9b5a8b8775c8ffc5c3b6705213395cd"
+      }
+    },
+    {
+      "case": "BRATS_071",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "a294866cef2115c3025c3a4255e5051d6799f98d9d24aebcb767882b8ffa3536",
+        "y.npy": "015ca3387a14deaafda58f7d4d73f6ba65ae28a3d384fda19cb787a71ade6983",
+        "metadata.json": "d933b282df1273fcee149839d554f4a83583949c4ee1740d20ad1c433235f6cd"
+      }
+    },
+    {
+      "case": "BRATS_057",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "f8bfdf0d85ae0571dd23416a0d0aa441c1938dec3fd8e0c9f14d50ae331e16b2",
+        "y.npy": "903c432263afb03076be7ef46ba167d97307155ccdaad69fbca17255f48b0634",
+        "metadata.json": "3a8160c50c8f54377a31ff97e7a6ba1da1ce22a0362e89454c2495a33d86f5ad"
+      }
+    },
+    {
+      "case": "BRATS_407",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "0672bdd957e73ec872983ebc062301f8a755e1269a15d5acce4b9703d806a76b",
+        "y.npy": "59de5960a3d9dd55b4b78918871491119db81539f6d3651450fda31569650f44",
+        "metadata.json": "14e9158b8205ce93bca2eb7fa2ccb279be7e30f54848afce732ca241fb07afbf"
+      }
+    },
+    {
+      "case": "BRATS_064",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "9ffcc667fcefc8ad2ba28bb552eadf4a0b221ee252a01c9aaa81ad94b488fc27",
+        "y.npy": "230fcfdcd030043b1824154f0d949ed3377a8deee943b060fccdb11f4fd45608",
+        "metadata.json": "be9dcba00eee78ab8a5bfa74308a0222eebbcaae20f8e440cca4a3fcb72ff576"
+      }
+    },
+    {
+      "case": "BRATS_454",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "700c00c4a7cba9c5997f9567c9481e4ae55d3c06359650c06cd05d8c5b3c5801",
+        "y.npy": "a17de8e9cf5727226b29e02b1bd5d1878e879e174d7e53248a245c01955eb790",
+        "metadata.json": "477745605d1eb6109585bdd02adac0618ff94923f3797cd4f37ed474554bd4ce"
+      }
+    },
+    {
+      "case": "BRATS_342",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "8c83bbdd3f253121a016fd2faf5882ca085bc1aee09000ad958f778575eed063",
+        "y.npy": "8f52baec32ca918e748da7d929673dfdbcd271aaf0f663cbd2b75b62f8840d3f",
+        "metadata.json": "09be95eb8448ae4faaffe51f7bd3e87471045d9711bf92da3a671cc9279d3535"
+      }
+    },
+    {
+      "case": "BRATS_300",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "ff3bfbe1e9d3c032ad345ea34a72d2422d7cf507e3dd639528cd01f6c005a79a",
+        "y.npy": "28fea67dcfb3032af779625f40c40cbec715d592bfd60708fa064518b39b0774",
+        "metadata.json": "9566a639e550ab32e82531450467b8493fc89318059393fc2dfc9c6b02bc4b83"
+      }
+    },
+    {
+      "case": "BRATS_120",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "d1728e03c82a0613a0e0861716b2f146810d9f95328c079a0bd82a6cae56dd17",
+        "y.npy": "8b89f0bd23349fdded12bdbe4c2ba04bc7dd0053ed63b0741907d92265ac7c0c",
+        "metadata.json": "b639b0b38b00a87064366624e3cce101bcf88110de46696f2a90edae37c6b674"
+      }
+    },
+    {
+      "case": "BRATS_047",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "456078dbcb3a6d3b139987f8324163a2d2b9550338dce926514c777c8c64eba6",
+        "y.npy": "db3d63cbc94791363d3a9ace05ef9f9594d9cb69a12b8a446d310a63f24fbad5",
+        "metadata.json": "d0fb1593b2a22fb26a4b7f731b458a434b1da5d5239e3cd41c4eadc7c142b32c"
+      }
+    },
+    {
+      "case": "BRATS_031",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "56eac7e1a830886f3a4d6ab1863c2fbb834d7aa95e002ef9c14abe80dd84ccea",
+        "y.npy": "ae6522bb4f2620c62691555b7e3e93970de8805f6c3bef5d98e12f3ba2380e06",
+        "metadata.json": "f42e965db45e729388047994f5bd5ffde7154d9cec2281ffe4f9d079280dba98"
+      }
+    },
+    {
+      "case": "BRATS_037",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "837f980cd7655bfd7248682ea9d23a3bb2e3676f308ef9f4cfc1ccaf760caa5c",
+        "y.npy": "d3697107853f21d3bedff33fb0c341500ff8d33882cc4a33c227ca2d50f68549",
+        "metadata.json": "3dfb2143929c4975b081be9643d80904ffcd3185a7dc2ba9eee4ef60b7b1bc94"
+      }
+    },
+    {
+      "case": "BRATS_466",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "152935bff37ed1817f35cf6102b4cc2fd88e78bf9b8b3aeabdc749a8ad77cfaf",
+        "y.npy": "5cf6b7d7b0ace30387322d0d7c2ececcf3485a49d00e1c7dfc6cfaccc42394ec",
+        "metadata.json": "cc85259e88b48265dd0d1f2eecc065a93e560be09f22d1f3d359b4d9eb790352"
+      }
+    },
+    {
+      "case": "BRATS_257",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "9c90422eb9661271b470b0e353baff2562de1dd9e1c69258ab397da27c19fd13",
+        "y.npy": "acba1ce7aee0e64a835ee16ebc9e1f9adebb23dbba38fe443f1de2ceb1bedd73",
+        "metadata.json": "111f183bbcd221c6e8527eab57307823bd9d2f81082904dc151d3ddc2ecb735c"
+      }
+    },
+    {
+      "case": "BRATS_405",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "01d08d6cddba253149423f40c3ec619579f8bbd111c4fb4a6c0fd921ae6c0ee3",
+        "y.npy": "6f2c0020e7fb4dc69d67713c439ae9c32e9b1c4cda8de8dc30f7614e11ef9528",
+        "metadata.json": "837abfc93837d7a4b8ff9b439f28910921424252516d634f8b42c8c8f3f262ad"
+      }
+    },
+    {
+      "case": "BRATS_059",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "9adc2239f17c116ee15bdb14d5fdb656790854593a55592a4d5944cb5fdc5ab0",
+        "y.npy": "9c6f7a888015f7aa423e8e81e0ab621f5a16c6f7a8a3e8449c5774bcfe2aba14",
+        "metadata.json": "477ce320c7147c06f274f286947d6501dee086b991552f3f1ea2528ad083e1c6"
+      }
+    },
+    {
+      "case": "BRATS_420",
+      "files": 3,
+      "cache_digests_match": true,
+      "cache_sha256": {
+        "x.npy": "74179034197d668ef322207069596d03b19545228344688a0134f8073a32c533",
+        "y.npy": "7d67003fc9de5f53eff331dbff902f380019e0c7e259f07e3ce4e9c4a7c51570",
+        "metadata.json": "bc8b45cb8e83b065c0aa24128ad97882c25b2569e37893071041f7a93e2a1117"
+      }
+    }
+  ],
+  "start_utc": "2027-01-01T14:15:56.992465+00:00",
+  "complete_utc": "2027-01-01T14:19:45.232688+00:00",
+  "elapsed_rebuild_seconds": 228.24036796600194,
+  "exact_cache_file_digests_verified": 275,
+  "original_cache_bytes": 4465070026,
+  "duplicate_cache_bytes": 3902110637,
+  "disk_free_before_bytes": 11134717952,
+  "disk_free_after_rebuild_bytes": 7231705088,
+  "frozen_evidence_hashes_before_and_after": {
+    "locked-protocol.json": "5b491866fc8b7d053e99716ba69f62efe6b2e28e039bc869932a16b46a475ed1",
+    "data-audit.json": "0c68decc762c23513be09682a7d607a58fe3cceb5baaa93333f256051780cb3d",
+    "subset-gate.json": "26b3acd046cbd347403b6bb94948b0d8c9e4efcaaa6e43e191119354eebac88b",
+    "source-metadata-audit.json": "e4a2f2b98a293a8346cb16873a2e61463d8315014d1257e6e3c9dd536f8209cb"
+  },
+  "derived_duplicate_removed": true,
+  "no_model_inference": true,
+  "disk_free_after_duplicate_cleanup_bytes": 11134676992,
+  "cleanup_utc": "2027-01-01T14:19:45.642435+00:00"
+}

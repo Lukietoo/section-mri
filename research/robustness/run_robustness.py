@@ -12,7 +12,11 @@ import traceback
 
 import nibabel as nib
 import numpy as np
+# Set the documented full 1DS telemetry opt-out before runtime initialization.
+import os
+os.environ["ORT_DISABLE_TELEMETRY"] = "1"
 import onnxruntime as ort
+ort.disable_telemetry_events()
 
 ROOT = Path(__file__).resolve().parent
 PROTOCOL_PATH = ROOT / "protocol.json"

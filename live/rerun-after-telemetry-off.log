@@ -1,0 +1,142 @@
+Section research viewer: http://127.0.0.1:42583  (Ctrl+C stops local server)
+127.0.0.1 - - [01/Jan/2027 00:27:27] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:28] "GET /live.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:28] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:30] "POST /analyze HTTP/1.1" 202 -
+127.0.0.1 - - [01/Jan/2027 00:27:30] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:31] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:34] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:35] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:36] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:37] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:38] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:39] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:40] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:41] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:42] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:43] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:44] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:45] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:46] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:47] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:48] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:49] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:50] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:51] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:52] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:53] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:54] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:55] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:56] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:57] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:27:59] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:00] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:01] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:02] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:03] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:04] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:05] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:06] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:07] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:08] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:09] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:10] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:11] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:12] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:13] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:14] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:15] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:16] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:17] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:18] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:19] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:20] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:21] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:22] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:23] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:24] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:25] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:26] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:27] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:28] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:29] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:30] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:31] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:34] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:36] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:37] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:38] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:39] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:40] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:41] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:42] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:43] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:44] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:45] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:46] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:47] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:48] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:49] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:50] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:51] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:52] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:53] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:54] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:55] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:56] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:57] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:28:58] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:00] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:01] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:02] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:03] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:04] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:05] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:06] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:07] "GET /status HTTP/1.1" 200 -
+cropped (142, 176, 133) padding [(9, 9), (0, 0), (13, 14)] windows 2
+window 1 / 2 elapsed_s 46.7
+window 2 / 2 elapsed_s 90.5
+{
+  "case": "BRATS_075.nii.gz",
+  "scan_sha256": "c7d9af18283a3e9b7c34c27d946f3fcc9e63190e07ab66bc3d1240aaa73281dc",
+  "model_sha256": "5304a90200c56e269d4f072f26da43a03cf24c138c8b74a466263a2d7a8971d7",
+  "predicted_voxels": 131623,
+  "prediction_sha256": "45afac16d095734d1197f9d8a5e771ee5267385a2bd3858c1f6c9ee29f8459b6",
+  "roi": 160,
+  "overlap": 0.5,
+  "windows": 2,
+  "threads": 1,
+  "inference_seconds": 90.99,
+  "onnxruntime": "1.32.0",
+  "python": "3.12.16"
+}
+
+127.0.0.1 - - [01/Jan/2027 00:29:08] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:09] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:10] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:11] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:12] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:14] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:15] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:16] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:16] "GET /result?id=d404b8dfcd874cf88bb9676855141953 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:17] "GET /live.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:17] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:19] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:19] "POST /analyze HTTP/1.1" 202 -
+127.0.0.1 - - [01/Jan/2027 00:29:20] "GET /?case=BRATS_075 HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:20] "GET /live.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:21] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:22] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:23] "POST /cancel HTTP/1.1" 202 -
+127.0.0.1 - - [01/Jan/2027 00:29:23] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:24] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:24] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:29:24] "GET /result?id=d404b8dfcd874cf88bb9676855141953 HTTP/1.1" 404 -
+127.0.0.1 - - [01/Jan/2027 00:29:24] "GET /result?id=02eaa09307544dfca6eda81f247c6da8 HTTP/1.1" 404 -
+AFTER: completed actual CPU result, rerun switches to clean original MRI, second actual run cancelled; neither stale nor cancelled result URL is returned; no false current result or score.

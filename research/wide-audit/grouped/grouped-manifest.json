@@ -1,0 +1,4700 @@
+{
+  "status": "example_future_source_group_manifest_not_new_test",
+  "rule": "One representative per confirmed component; retain the lexicographically first original ID in highest priority partition (test > val > train). No score inputs. Original experiments unchanged.",
+  "source_sha256": {
+    "component_map": "ad23e4eaacb4b7d3b5557af41d5bbdaf7aa8aadabde90dc114972cbc27719e9f",
+    "split": "5e6e8798a31ba50e52b1cb60159eb569db8cb8db0542ec27f59518084c6681b3",
+    "prior_plan": "65449896bbb77a371eb39653c6a27d3efb5dbe571bc190e14a1f35103c98fb32",
+    "locked_pilot": "5b491866fc8b7d053e99716ba69f62efe6b2e28e039bc869932a16b46a475ed1"
+  },
+  "partition_ids": {
+    "test": [
+      "BRATS_005",
+      "BRATS_008",
+      "BRATS_022",
+      "BRATS_038",
+      "BRATS_042",
+      "BRATS_046",
+      "BRATS_051",
+      "BRATS_054",
+      "BRATS_060",
+      "BRATS_075",
+      "BRATS_089",
+      "BRATS_090",
+      "BRATS_093",
+      "BRATS_095",
+      "BRATS_097",
+      "BRATS_101",
+      "BRATS_110",
+      "BRATS_121",
+      "BRATS_128",
+      "BRATS_130",
+      "BRATS_142",
+      "BRATS_144",
+      "BRATS_145",
+      "BRATS_146",
+      "BRATS_155",
+      "BRATS_156",
+      "BRATS_157",
+      "BRATS_163",
+      "BRATS_164",
+      "BRATS_171",
+      "BRATS_176",
+      "BRATS_180",
+      "BRATS_181",
+      "BRATS_183",
+      "BRATS_185",
+      "BRATS_191",
+      "BRATS_193",
+      "BRATS_197",
+      "BRATS_202",
+      "BRATS_208",
+      "BRATS_211",
+      "BRATS_212",
+      "BRATS_218",
+      "BRATS_224",
+      "BRATS_228",
+      "BRATS_229",
+      "BRATS_234",
+      "BRATS_238",
+      "BRATS_239",
+      "BRATS_247",
+      "BRATS_250",
+      "BRATS_264",
+      "BRATS_267",
+      "BRATS_290",
+      "BRATS_292",
+      "BRATS_294",
+      "BRATS_301",
+      "BRATS_318",
+      "BRATS_327",
+      "BRATS_355",
+      "BRATS_366",
+      "BRATS_370",
+      "BRATS_376",
+      "BRATS_381",
+      "BRATS_384",
+      "BRATS_395",
+      "BRATS_402",
+      "BRATS_425",
+      "BRATS_464"
+    ],
+    "val": [
+      "BRATS_003",
+      "BRATS_012",
+      "BRATS_027",
+      "BRATS_032",
+      "BRATS_039",
+      "BRATS_067",
+      "BRATS_069",
+      "BRATS_070",
+      "BRATS_073",
+      "BRATS_077",
+      "BRATS_078",
+      "BRATS_086",
+      "BRATS_094",
+      "BRATS_096",
+      "BRATS_107",
+      "BRATS_133",
+      "BRATS_134",
+      "BRATS_140",
+      "BRATS_152",
+      "BRATS_154",
+      "BRATS_165",
+      "BRATS_178",
+      "BRATS_179",
+      "BRATS_200",
+      "BRATS_204",
+      "BRATS_210",
+      "BRATS_213",
+      "BRATS_219",
+      "BRATS_227",
+      "BRATS_241",
+      "BRATS_243",
+      "BRATS_252",
+      "BRATS_254",
+      "BRATS_263",
+      "BRATS_266",
+      "BRATS_268",
+      "BRATS_270",
+      "BRATS_295",
+      "BRATS_304",
+      "BRATS_311",
+      "BRATS_315",
+      "BRATS_316",
+      "BRATS_319",
+      "BRATS_321",
+      "BRATS_329",
+      "BRATS_334",
+      "BRATS_340",
+      "BRATS_341",
+      "BRATS_346",
+      "BRATS_359",
+      "BRATS_368",
+      "BRATS_383",
+      "BRATS_386",
+      "BRATS_393",
+      "BRATS_418",
+      "BRATS_423",
+      "BRATS_428",
+      "BRATS_430",
+      "BRATS_434",
+      "BRATS_438",
+      "BRATS_442",
+      "BRATS_444",
+      "BRATS_456",
+      "BRATS_462",
+      "BRATS_469",
+      "BRATS_470"
+    ],
+    "train": [
+      "BRATS_001",
+      "BRATS_002",
+      "BRATS_004",
+      "BRATS_006",
+      "BRATS_009",
+      "BRATS_010",
+      "BRATS_013",
+      "BRATS_014",
+      "BRATS_015",
+      "BRATS_016",
+      "BRATS_017",
+      "BRATS_018",
+      "BRATS_020",
+      "BRATS_021",
+      "BRATS_023",
+      "BRATS_024",
+      "BRATS_025",
+      "BRATS_026",
+      "BRATS_028",
+      "BRATS_029",
+      "BRATS_030",
+      "BRATS_031",
+      "BRATS_034",
+      "BRATS_036",
+      "BRATS_040",
+      "BRATS_041",
+      "BRATS_043",
+      "BRATS_044",
+      "BRATS_045",
+      "BRATS_047",
+      "BRATS_049",
+      "BRATS_052",
+      "BRATS_053",
+      "BRATS_055",
+      "BRATS_056",
+      "BRATS_057",
+      "BRATS_058",
+      "BRATS_059",
+      "BRATS_061",
+      "BRATS_062",
+      "BRATS_063",
+      "BRATS_064",
+      "BRATS_065",
+      "BRATS_066",
+      "BRATS_068",
+      "BRATS_071",
+      "BRATS_072",
+      "BRATS_074",
+      "BRATS_076",
+      "BRATS_080",
+      "BRATS_081",
+      "BRATS_082",
+      "BRATS_083",
+      "BRATS_084",
+      "BRATS_085",
+      "BRATS_087",
+      "BRATS_088",
+      "BRATS_091",
+      "BRATS_092",
+      "BRATS_098",
+      "BRATS_099",
+      "BRATS_100",
+      "BRATS_103",
+      "BRATS_104",
+      "BRATS_105",
+      "BRATS_106",
+      "BRATS_108",
+      "BRATS_109",
+      "BRATS_111",
+      "BRATS_112",
+      "BRATS_113",
+      "BRATS_114",
+      "BRATS_115",
+      "BRATS_116",
+      "BRATS_117",
+      "BRATS_118",
+      "BRATS_119",
+      "BRATS_120",
+      "BRATS_122",
+      "BRATS_123",
+      "BRATS_124",
+      "BRATS_125",
+      "BRATS_126",
+      "BRATS_129",
+      "BRATS_131",
+      "BRATS_135",
+      "BRATS_137",
+      "BRATS_138",
+      "BRATS_139",
+      "BRATS_141",
+      "BRATS_143",
+      "BRATS_148",
+      "BRATS_149",
+      "BRATS_150",
+      "BRATS_151",
+      "BRATS_153",
+      "BRATS_158",
+      "BRATS_159",
+      "BRATS_161",
+      "BRATS_162",
+      "BRATS_167",
+      "BRATS_169",
+      "BRATS_170",
+      "BRATS_172",
+      "BRATS_173",
+      "BRATS_174",
+      "BRATS_175",
+      "BRATS_177",
+      "BRATS_182",
+      "BRATS_184",
+      "BRATS_186",
+      "BRATS_187",
+      "BRATS_188",
+      "BRATS_189",
+      "BRATS_190",
+      "BRATS_192",
+      "BRATS_194",
+      "BRATS_195",
+      "BRATS_196",
+      "BRATS_198",
+      "BRATS_199",
+      "BRATS_201",
+      "BRATS_203",
+      "BRATS_205",
+      "BRATS_206",
+      "BRATS_207",
+      "BRATS_209",
+      "BRATS_214",
+      "BRATS_215",
+      "BRATS_216",
+      "BRATS_220",
+      "BRATS_221",
+      "BRATS_222",
+      "BRATS_223",
+      "BRATS_225",
+      "BRATS_226",
+      "BRATS_230",
+      "BRATS_231",
+      "BRATS_233",
+      "BRATS_236",
+      "BRATS_237",
+      "BRATS_240",
+      "BRATS_242",
+      "BRATS_244",
+      "BRATS_245",
+      "BRATS_246",
+      "BRATS_248",
+      "BRATS_249",
+      "BRATS_251",
+      "BRATS_253",
+      "BRATS_257",
+      "BRATS_258",
+      "BRATS_259",
+      "BRATS_260",
+      "BRATS_261",
+      "BRATS_262",
+      "BRATS_265",
+      "BRATS_269",
+      "BRATS_271",
+      "BRATS_272",
+      "BRATS_273",
+      "BRATS_274",
+      "BRATS_296",
+      "BRATS_297",
+      "BRATS_298",
+      "BRATS_299",
+      "BRATS_300",
+      "BRATS_302",
+      "BRATS_303",
+      "BRATS_305",
+      "BRATS_306",
+      "BRATS_307",
+      "BRATS_308",
+      "BRATS_309",
+      "BRATS_310",
+      "BRATS_312",
+      "BRATS_313",
+      "BRATS_314",
+      "BRATS_317",
+      "BRATS_320",
+      "BRATS_322",
+      "BRATS_323",
+      "BRATS_324",
+      "BRATS_325",
+      "BRATS_326",
+      "BRATS_328",
+      "BRATS_330",
+      "BRATS_331",
+      "BRATS_332",
+      "BRATS_333",
+      "BRATS_335",
+      "BRATS_336",
+      "BRATS_337",
+      "BRATS_338",
+      "BRATS_339",
+      "BRATS_342",
+      "BRATS_343",
+      "BRATS_344",
+      "BRATS_345",
+      "BRATS_347",
+      "BRATS_348",
+      "BRATS_349",
+      "BRATS_350",
+      "BRATS_351",
+      "BRATS_352",
+      "BRATS_353",
+      "BRATS_354",
+      "BRATS_356",
+      "BRATS_357",
+      "BRATS_358",
+      "BRATS_360",
+      "BRATS_361",
+      "BRATS_362",
+      "BRATS_363",
+      "BRATS_364",
+      "BRATS_365",
+      "BRATS_367",
+      "BRATS_369",
+      "BRATS_371",
+      "BRATS_372",
+      "BRATS_373",
+      "BRATS_374",
+      "BRATS_375",
+      "BRATS_377",
+      "BRATS_378",
+      "BRATS_379",
+      "BRATS_380",
+      "BRATS_382",
+      "BRATS_414",
+      "BRATS_417",
+      "BRATS_480",
+      "BRATS_481",
+      "BRATS_482",
+      "BRATS_483",
+      "BRATS_484"
+    ]
+  },
+  "counts": {
+    "test": 69,
+    "val": 66,
+    "train": 235
+  },
+  "retained_groups": 370,
+  "excluded_redundant_ids": 114,
+  "prior_project_exposure_definition": "At least one component ID in known frozen-model evaluation/demo or locked pilot membership. This flag is conservative for these records, not exhaustive historical exposure.",
+  "partition_groups_without_recorded_project_exposure": {
+    "test": 5,
+    "val": 58,
+    "train": 183
+  },
+  "components": [
+    {
+      "component_id": "BRATS_001",
+      "representative": "BRATS_001",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_001",
+        "BRATS_275"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_275"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_002",
+      "representative": "BRATS_002",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_002",
+        "BRATS_293"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_293"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_003",
+      "representative": "BRATS_003",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_003",
+        "BRATS_281"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_281"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_003"
+      ]
+    },
+    {
+      "component_id": "BRATS_004",
+      "representative": "BRATS_004",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_004",
+        "BRATS_284"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_284"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_005",
+      "representative": "BRATS_005",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_005",
+        "BRATS_282"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_282"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_006",
+      "representative": "BRATS_006",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_006",
+        "BRATS_283"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_283"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_007",
+      "representative": "BRATS_290",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_007",
+        "BRATS_290"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_007"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_008",
+      "representative": "BRATS_008",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_008",
+        "BRATS_279"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_279"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_009",
+      "representative": "BRATS_009",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_009",
+        "BRATS_277"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_277"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_010",
+      "representative": "BRATS_010",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_010",
+        "BRATS_278"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_278"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_011",
+      "representative": "BRATS_294",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_011",
+        "BRATS_294"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_011"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_012",
+      "representative": "BRATS_012",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_012",
+        "BRATS_287"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_287"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_013",
+      "representative": "BRATS_013",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_013",
+        "BRATS_288"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_288"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_014",
+      "representative": "BRATS_014",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_014",
+        "BRATS_286"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_286"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_015",
+      "representative": "BRATS_015",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_015",
+        "BRATS_280"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_280"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_016",
+      "representative": "BRATS_016",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_016",
+        "BRATS_289"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_289"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_017",
+      "representative": "BRATS_017",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_017",
+        "BRATS_291"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_291"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_018",
+      "representative": "BRATS_018",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_018",
+        "BRATS_276"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_276"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_019",
+      "representative": "BRATS_292",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_019",
+        "BRATS_292"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_019"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_020",
+      "representative": "BRATS_020",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_020",
+        "BRATS_285"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_285"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_021",
+      "representative": "BRATS_021",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_021"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_022",
+      "representative": "BRATS_022",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_022"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_022"
+      ]
+    },
+    {
+      "component_id": "BRATS_023",
+      "representative": "BRATS_023",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_023"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_024",
+      "representative": "BRATS_024",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_024"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_025",
+      "representative": "BRATS_025",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_025"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_026",
+      "representative": "BRATS_026",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_026"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_027",
+      "representative": "BRATS_027",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_027"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_028",
+      "representative": "BRATS_028",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_028"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_029",
+      "representative": "BRATS_029",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_029"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_030",
+      "representative": "BRATS_030",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_030"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_031",
+      "representative": "BRATS_031",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_031"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_031"
+      ]
+    },
+    {
+      "component_id": "BRATS_032",
+      "representative": "BRATS_032",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_032"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_033",
+      "representative": "BRATS_383",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_033",
+        "BRATS_383"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_033"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_033"
+      ]
+    },
+    {
+      "component_id": "BRATS_034",
+      "representative": "BRATS_034",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_034"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_035",
+      "representative": "BRATS_384",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_035",
+        "BRATS_384"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_035"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_035",
+        "BRATS_384"
+      ]
+    },
+    {
+      "component_id": "BRATS_036",
+      "representative": "BRATS_036",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_036",
+        "BRATS_385"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_385"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_037",
+      "representative": "BRATS_386",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_037",
+        "BRATS_386"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_037"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_037"
+      ]
+    },
+    {
+      "component_id": "BRATS_038",
+      "representative": "BRATS_038",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_038",
+        "BRATS_387"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_387"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_038",
+        "BRATS_387"
+      ]
+    },
+    {
+      "component_id": "BRATS_039",
+      "representative": "BRATS_039",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_039"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_040",
+      "representative": "BRATS_040",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_040",
+        "BRATS_388"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_388"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_041",
+      "representative": "BRATS_041",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_041"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_042",
+      "representative": "BRATS_042",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_042"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_042"
+      ]
+    },
+    {
+      "component_id": "BRATS_043",
+      "representative": "BRATS_043",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_043",
+        "BRATS_389"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_389"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_043"
+      ]
+    },
+    {
+      "component_id": "BRATS_044",
+      "representative": "BRATS_044",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_044",
+        "BRATS_390"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_390"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_045",
+      "representative": "BRATS_045",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_045",
+        "BRATS_391"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_391"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_046",
+      "representative": "BRATS_046",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_046",
+        "BRATS_392"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_392"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_046"
+      ]
+    },
+    {
+      "component_id": "BRATS_047",
+      "representative": "BRATS_047",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_047"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_047"
+      ]
+    },
+    {
+      "component_id": "BRATS_048",
+      "representative": "BRATS_393",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_048",
+        "BRATS_393"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_048"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_049",
+      "representative": "BRATS_049",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_049",
+        "BRATS_394"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_394"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_050",
+      "representative": "BRATS_395",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_050",
+        "BRATS_395"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_050"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_395"
+      ]
+    },
+    {
+      "component_id": "BRATS_051",
+      "representative": "BRATS_051",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_051",
+        "BRATS_396"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_396"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_051"
+      ]
+    },
+    {
+      "component_id": "BRATS_052",
+      "representative": "BRATS_052",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_052"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_053",
+      "representative": "BRATS_053",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_053"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_054",
+      "representative": "BRATS_054",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_054"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_054"
+      ]
+    },
+    {
+      "component_id": "BRATS_055",
+      "representative": "BRATS_055",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_055"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_056",
+      "representative": "BRATS_056",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_056"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_056"
+      ]
+    },
+    {
+      "component_id": "BRATS_057",
+      "representative": "BRATS_057",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_057"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_057"
+      ]
+    },
+    {
+      "component_id": "BRATS_058",
+      "representative": "BRATS_058",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_058"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_059",
+      "representative": "BRATS_059",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_059"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_059"
+      ]
+    },
+    {
+      "component_id": "BRATS_060",
+      "representative": "BRATS_060",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_060"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_060"
+      ]
+    },
+    {
+      "component_id": "BRATS_061",
+      "representative": "BRATS_061",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_061",
+        "BRATS_397"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_397"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_061"
+      ]
+    },
+    {
+      "component_id": "BRATS_062",
+      "representative": "BRATS_062",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_062"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_063",
+      "representative": "BRATS_063",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_063",
+        "BRATS_398"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_398"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_064",
+      "representative": "BRATS_064",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_064",
+        "BRATS_399"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_399"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_064"
+      ]
+    },
+    {
+      "component_id": "BRATS_065",
+      "representative": "BRATS_065",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_065",
+        "BRATS_400"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_400"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_400"
+      ]
+    },
+    {
+      "component_id": "BRATS_066",
+      "representative": "BRATS_066",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_066"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_066"
+      ]
+    },
+    {
+      "component_id": "BRATS_067",
+      "representative": "BRATS_067",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_067",
+        "BRATS_401"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_401"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_068",
+      "representative": "BRATS_068",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_068"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_069",
+      "representative": "BRATS_069",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_069"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_070",
+      "representative": "BRATS_070",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_070"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_071",
+      "representative": "BRATS_071",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_071"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_071"
+      ]
+    },
+    {
+      "component_id": "BRATS_072",
+      "representative": "BRATS_072",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_072"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_073",
+      "representative": "BRATS_073",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_073"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_074",
+      "representative": "BRATS_074",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_074"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_075",
+      "representative": "BRATS_075",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_075"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_075"
+      ]
+    },
+    {
+      "component_id": "BRATS_076",
+      "representative": "BRATS_076",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_076"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_076"
+      ]
+    },
+    {
+      "component_id": "BRATS_077",
+      "representative": "BRATS_077",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_077"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_078",
+      "representative": "BRATS_078",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_078"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_079",
+      "representative": "BRATS_402",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_079",
+        "BRATS_402"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_079"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_402"
+      ]
+    },
+    {
+      "component_id": "BRATS_080",
+      "representative": "BRATS_080",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_080",
+        "BRATS_403"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_403"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_403"
+      ]
+    },
+    {
+      "component_id": "BRATS_081",
+      "representative": "BRATS_081",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_081"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_081"
+      ]
+    },
+    {
+      "component_id": "BRATS_082",
+      "representative": "BRATS_082",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_082",
+        "BRATS_404"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_404"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_404"
+      ]
+    },
+    {
+      "component_id": "BRATS_083",
+      "representative": "BRATS_083",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_083",
+        "BRATS_405"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_405"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_405"
+      ]
+    },
+    {
+      "component_id": "BRATS_084",
+      "representative": "BRATS_084",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_084",
+        "BRATS_406"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_406"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_085",
+      "representative": "BRATS_085",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_085",
+        "BRATS_407"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_407"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_407"
+      ]
+    },
+    {
+      "component_id": "BRATS_086",
+      "representative": "BRATS_086",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_086"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_087",
+      "representative": "BRATS_087",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_087",
+        "BRATS_408"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_408"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_088",
+      "representative": "BRATS_088",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_088"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_089",
+      "representative": "BRATS_089",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_089",
+        "BRATS_409"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_409"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_089"
+      ]
+    },
+    {
+      "component_id": "BRATS_090",
+      "representative": "BRATS_090",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_090"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_090"
+      ]
+    },
+    {
+      "component_id": "BRATS_091",
+      "representative": "BRATS_091",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_091",
+        "BRATS_410"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_410"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_092",
+      "representative": "BRATS_092",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_092"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_093",
+      "representative": "BRATS_093",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_093",
+        "BRATS_411"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_411"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_093"
+      ]
+    },
+    {
+      "component_id": "BRATS_094",
+      "representative": "BRATS_094",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_094",
+        "BRATS_412"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_412"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_095",
+      "representative": "BRATS_095",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_095",
+        "BRATS_413"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_413"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_095"
+      ]
+    },
+    {
+      "component_id": "BRATS_096",
+      "representative": "BRATS_096",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_096"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_097",
+      "representative": "BRATS_097",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_097"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_097"
+      ]
+    },
+    {
+      "component_id": "BRATS_098",
+      "representative": "BRATS_098",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_098",
+        "BRATS_415"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_415"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_099",
+      "representative": "BRATS_099",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_099",
+        "BRATS_416"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_416"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_100",
+      "representative": "BRATS_100",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_100"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_101",
+      "representative": "BRATS_101",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_101"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_101"
+      ]
+    },
+    {
+      "component_id": "BRATS_102",
+      "representative": "BRATS_418",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_102",
+        "BRATS_418"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_102"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_103",
+      "representative": "BRATS_103",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_103"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_104",
+      "representative": "BRATS_104",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_104"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_105",
+      "representative": "BRATS_105",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_105"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_106",
+      "representative": "BRATS_106",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_106"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_107",
+      "representative": "BRATS_107",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_107"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_108",
+      "representative": "BRATS_108",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_108"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_109",
+      "representative": "BRATS_109",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_109",
+        "BRATS_419"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_419"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_110",
+      "representative": "BRATS_110",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_110",
+        "BRATS_420"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_420"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_110",
+        "BRATS_420"
+      ]
+    },
+    {
+      "component_id": "BRATS_111",
+      "representative": "BRATS_111",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_111",
+        "BRATS_421"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_421"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_112",
+      "representative": "BRATS_112",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_112"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_113",
+      "representative": "BRATS_113",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_113",
+        "BRATS_422"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_422"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_114",
+      "representative": "BRATS_114",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_114"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_115",
+      "representative": "BRATS_115",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_115"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_116",
+      "representative": "BRATS_116",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_116"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_116"
+      ]
+    },
+    {
+      "component_id": "BRATS_117",
+      "representative": "BRATS_117",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_117"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_118",
+      "representative": "BRATS_118",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_118",
+        "BRATS_424"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_424"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_119",
+      "representative": "BRATS_119",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_119"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_120",
+      "representative": "BRATS_120",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_120"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_120"
+      ]
+    },
+    {
+      "component_id": "BRATS_121",
+      "representative": "BRATS_121",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_121"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_121"
+      ]
+    },
+    {
+      "component_id": "BRATS_122",
+      "representative": "BRATS_122",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_122"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_123",
+      "representative": "BRATS_123",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_123"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_124",
+      "representative": "BRATS_124",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_124"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_124"
+      ]
+    },
+    {
+      "component_id": "BRATS_125",
+      "representative": "BRATS_125",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_125"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_126",
+      "representative": "BRATS_126",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_126"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_127",
+      "representative": "BRATS_425",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_127",
+        "BRATS_425"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_127"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_425"
+      ]
+    },
+    {
+      "component_id": "BRATS_128",
+      "representative": "BRATS_128",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_128"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_128"
+      ]
+    },
+    {
+      "component_id": "BRATS_129",
+      "representative": "BRATS_129",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_129",
+        "BRATS_426"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_426"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_130",
+      "representative": "BRATS_130",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_130"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_130"
+      ]
+    },
+    {
+      "component_id": "BRATS_131",
+      "representative": "BRATS_131",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_131",
+        "BRATS_427"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_427"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_427"
+      ]
+    },
+    {
+      "component_id": "BRATS_132",
+      "representative": "BRATS_428",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_132",
+        "BRATS_428"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_132"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_132"
+      ]
+    },
+    {
+      "component_id": "BRATS_133",
+      "representative": "BRATS_133",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_133",
+        "BRATS_429"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_429"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_134",
+      "representative": "BRATS_134",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_134"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_135",
+      "representative": "BRATS_135",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_135"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_135"
+      ]
+    },
+    {
+      "component_id": "BRATS_136",
+      "representative": "BRATS_430",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_136",
+        "BRATS_430"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_136"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_136"
+      ]
+    },
+    {
+      "component_id": "BRATS_137",
+      "representative": "BRATS_137",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_137",
+        "BRATS_431"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_431"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_138",
+      "representative": "BRATS_138",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_138"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_139",
+      "representative": "BRATS_139",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_139"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_140",
+      "representative": "BRATS_140",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_140"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_141",
+      "representative": "BRATS_141",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_141"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_141"
+      ]
+    },
+    {
+      "component_id": "BRATS_142",
+      "representative": "BRATS_142",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_142",
+        "BRATS_432"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_432"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_142"
+      ]
+    },
+    {
+      "component_id": "BRATS_143",
+      "representative": "BRATS_143",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_143"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_143"
+      ]
+    },
+    {
+      "component_id": "BRATS_144",
+      "representative": "BRATS_144",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_144"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_144"
+      ]
+    },
+    {
+      "component_id": "BRATS_145",
+      "representative": "BRATS_145",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_145",
+        "BRATS_433"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_433"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_145"
+      ]
+    },
+    {
+      "component_id": "BRATS_146",
+      "representative": "BRATS_146",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_146"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_146"
+      ]
+    },
+    {
+      "component_id": "BRATS_147",
+      "representative": "BRATS_434",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_147",
+        "BRATS_434"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_147"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_148",
+      "representative": "BRATS_148",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_148"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_149",
+      "representative": "BRATS_149",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_149"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_150",
+      "representative": "BRATS_150",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_150"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_151",
+      "representative": "BRATS_151",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_151"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_152",
+      "representative": "BRATS_152",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_152"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_153",
+      "representative": "BRATS_153",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_153"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_154",
+      "representative": "BRATS_154",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_154",
+        "BRATS_435"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_435"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_155",
+      "representative": "BRATS_155",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_155"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_155"
+      ]
+    },
+    {
+      "component_id": "BRATS_156",
+      "representative": "BRATS_156",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_156"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_156"
+      ]
+    },
+    {
+      "component_id": "BRATS_157",
+      "representative": "BRATS_157",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_157"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_157"
+      ]
+    },
+    {
+      "component_id": "BRATS_158",
+      "representative": "BRATS_158",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_158",
+        "BRATS_436"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_436"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_159",
+      "representative": "BRATS_159",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_159",
+        "BRATS_437"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_437"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_160",
+      "representative": "BRATS_438",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_160",
+        "BRATS_438"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_160"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_161",
+      "representative": "BRATS_161",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_161"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_162",
+      "representative": "BRATS_162",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_162",
+        "BRATS_439"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_439"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_163",
+      "representative": "BRATS_163",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_163"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_163"
+      ]
+    },
+    {
+      "component_id": "BRATS_164",
+      "representative": "BRATS_164",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_164",
+        "BRATS_440"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_440"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_164"
+      ]
+    },
+    {
+      "component_id": "BRATS_165",
+      "representative": "BRATS_165",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_165",
+        "BRATS_441"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_441"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_166",
+      "representative": "BRATS_442",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_166",
+        "BRATS_442"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_166"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_167",
+      "representative": "BRATS_167",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_167",
+        "BRATS_443"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_443"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_443"
+      ]
+    },
+    {
+      "component_id": "BRATS_168",
+      "representative": "BRATS_444",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_168",
+        "BRATS_444"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_168"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_169",
+      "representative": "BRATS_169",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_169"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_170",
+      "representative": "BRATS_170",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_170"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_171",
+      "representative": "BRATS_171",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_171"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_171"
+      ]
+    },
+    {
+      "component_id": "BRATS_172",
+      "representative": "BRATS_172",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_172",
+        "BRATS_445"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_445"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_173",
+      "representative": "BRATS_173",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_173",
+        "BRATS_446"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_446"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_174",
+      "representative": "BRATS_174",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_174",
+        "BRATS_447"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_447"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_174"
+      ]
+    },
+    {
+      "component_id": "BRATS_175",
+      "representative": "BRATS_175",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_175"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_176",
+      "representative": "BRATS_176",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_176"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_176"
+      ]
+    },
+    {
+      "component_id": "BRATS_177",
+      "representative": "BRATS_177",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_177"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_178",
+      "representative": "BRATS_178",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_178"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_179",
+      "representative": "BRATS_179",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_179"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_180",
+      "representative": "BRATS_180",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_180"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_180"
+      ]
+    },
+    {
+      "component_id": "BRATS_181",
+      "representative": "BRATS_181",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_181",
+        "BRATS_448"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_448"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_181"
+      ]
+    },
+    {
+      "component_id": "BRATS_182",
+      "representative": "BRATS_182",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_182",
+        "BRATS_449"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_449"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_183",
+      "representative": "BRATS_183",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_183"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_183"
+      ]
+    },
+    {
+      "component_id": "BRATS_184",
+      "representative": "BRATS_184",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_184"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_185",
+      "representative": "BRATS_185",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_185"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_185"
+      ]
+    },
+    {
+      "component_id": "BRATS_186",
+      "representative": "BRATS_186",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_186"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_187",
+      "representative": "BRATS_187",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_187"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_188",
+      "representative": "BRATS_188",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_188"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_189",
+      "representative": "BRATS_189",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_189"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_190",
+      "representative": "BRATS_190",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_190",
+        "BRATS_450"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_450"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_450"
+      ]
+    },
+    {
+      "component_id": "BRATS_191",
+      "representative": "BRATS_191",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_191",
+        "BRATS_451"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_451"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_191"
+      ]
+    },
+    {
+      "component_id": "BRATS_192",
+      "representative": "BRATS_192",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_192"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_193",
+      "representative": "BRATS_193",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_193",
+        "BRATS_452"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_452"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_193"
+      ]
+    },
+    {
+      "component_id": "BRATS_194",
+      "representative": "BRATS_194",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_194"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_195",
+      "representative": "BRATS_195",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_195",
+        "BRATS_453"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_453"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_453"
+      ]
+    },
+    {
+      "component_id": "BRATS_196",
+      "representative": "BRATS_196",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_196"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_197",
+      "representative": "BRATS_197",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_197"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_197"
+      ]
+    },
+    {
+      "component_id": "BRATS_198",
+      "representative": "BRATS_198",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_198"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_199",
+      "representative": "BRATS_199",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_199",
+        "BRATS_454"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_454"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_454"
+      ]
+    },
+    {
+      "component_id": "BRATS_200",
+      "representative": "BRATS_200",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_200",
+        "BRATS_455"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_455"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_201",
+      "representative": "BRATS_201",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_201"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_202",
+      "representative": "BRATS_202",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_202"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_202"
+      ]
+    },
+    {
+      "component_id": "BRATS_203",
+      "representative": "BRATS_203",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_203"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_204",
+      "representative": "BRATS_204",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_204"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_205",
+      "representative": "BRATS_205",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_205"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_206",
+      "representative": "BRATS_206",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_206"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_207",
+      "representative": "BRATS_207",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_207"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_208",
+      "representative": "BRATS_208",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_208"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_208"
+      ]
+    },
+    {
+      "component_id": "BRATS_209",
+      "representative": "BRATS_209",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_209"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_210",
+      "representative": "BRATS_210",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_210"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_211",
+      "representative": "BRATS_211",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_211"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_211"
+      ]
+    },
+    {
+      "component_id": "BRATS_212",
+      "representative": "BRATS_212",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_212"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_212"
+      ]
+    },
+    {
+      "component_id": "BRATS_213",
+      "representative": "BRATS_213",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_213"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_214",
+      "representative": "BRATS_214",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_214"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_215",
+      "representative": "BRATS_215",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_215"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_216",
+      "representative": "BRATS_216",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_216"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_217",
+      "representative": "BRATS_456",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_217",
+        "BRATS_456"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_217"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_218",
+      "representative": "BRATS_218",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_218"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_218"
+      ]
+    },
+    {
+      "component_id": "BRATS_219",
+      "representative": "BRATS_219",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_219"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_220",
+      "representative": "BRATS_220",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_220",
+        "BRATS_457"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_457"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_221",
+      "representative": "BRATS_221",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_221"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_222",
+      "representative": "BRATS_222",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_222",
+        "BRATS_458"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_458"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_223",
+      "representative": "BRATS_223",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_223"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_223"
+      ]
+    },
+    {
+      "component_id": "BRATS_224",
+      "representative": "BRATS_224",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_224",
+        "BRATS_459"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_459"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_224"
+      ]
+    },
+    {
+      "component_id": "BRATS_225",
+      "representative": "BRATS_225",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_225",
+        "BRATS_460"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_460"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_226",
+      "representative": "BRATS_226",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_226"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_227",
+      "representative": "BRATS_227",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_227"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_228",
+      "representative": "BRATS_228",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_228"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_228"
+      ]
+    },
+    {
+      "component_id": "BRATS_229",
+      "representative": "BRATS_229",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_229",
+        "BRATS_461"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_461"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_229",
+        "BRATS_461"
+      ]
+    },
+    {
+      "component_id": "BRATS_230",
+      "representative": "BRATS_230",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_230"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_231",
+      "representative": "BRATS_231",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_231"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_232",
+      "representative": "BRATS_462",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_232",
+        "BRATS_462"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_232"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_232"
+      ]
+    },
+    {
+      "component_id": "BRATS_233",
+      "representative": "BRATS_233",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_233"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_234",
+      "representative": "BRATS_234",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_234",
+        "BRATS_463"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_463"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_234"
+      ]
+    },
+    {
+      "component_id": "BRATS_235",
+      "representative": "BRATS_464",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_235",
+        "BRATS_464"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_235"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_464"
+      ]
+    },
+    {
+      "component_id": "BRATS_236",
+      "representative": "BRATS_236",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_236"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_237",
+      "representative": "BRATS_237",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_237",
+        "BRATS_465"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_465"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_238",
+      "representative": "BRATS_238",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_238",
+        "BRATS_466"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_466"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_238",
+        "BRATS_466"
+      ]
+    },
+    {
+      "component_id": "BRATS_239",
+      "representative": "BRATS_239",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_239"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_239"
+      ]
+    },
+    {
+      "component_id": "BRATS_240",
+      "representative": "BRATS_240",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_240"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_240"
+      ]
+    },
+    {
+      "component_id": "BRATS_241",
+      "representative": "BRATS_241",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_241"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_242",
+      "representative": "BRATS_242",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_242"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_243",
+      "representative": "BRATS_243",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_243"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_244",
+      "representative": "BRATS_244",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_244",
+        "BRATS_467"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_467"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_245",
+      "representative": "BRATS_245",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_245"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_245"
+      ]
+    },
+    {
+      "component_id": "BRATS_246",
+      "representative": "BRATS_246",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_246"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_247",
+      "representative": "BRATS_247",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_247"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_247"
+      ]
+    },
+    {
+      "component_id": "BRATS_248",
+      "representative": "BRATS_248",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_248"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_249",
+      "representative": "BRATS_249",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_249"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_249"
+      ]
+    },
+    {
+      "component_id": "BRATS_250",
+      "representative": "BRATS_250",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_250"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_250"
+      ]
+    },
+    {
+      "component_id": "BRATS_251",
+      "representative": "BRATS_251",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_251"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_252",
+      "representative": "BRATS_252",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_252",
+        "BRATS_468"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_468"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_468"
+      ]
+    },
+    {
+      "component_id": "BRATS_253",
+      "representative": "BRATS_253",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_253"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_254",
+      "representative": "BRATS_254",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_254"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_255",
+      "representative": "BRATS_469",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_255",
+        "BRATS_469"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_255"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_256",
+      "representative": "BRATS_470",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_256",
+        "BRATS_470"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_256"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_257",
+      "representative": "BRATS_257",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_257"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_257"
+      ]
+    },
+    {
+      "component_id": "BRATS_258",
+      "representative": "BRATS_258",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_258"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_259",
+      "representative": "BRATS_259",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_259"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_260",
+      "representative": "BRATS_260",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_260"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_261",
+      "representative": "BRATS_261",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_261",
+        "BRATS_471"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_471"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_262",
+      "representative": "BRATS_262",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_262"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_263",
+      "representative": "BRATS_263",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_263",
+        "BRATS_472"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_472"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_264",
+      "representative": "BRATS_264",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_264",
+        "BRATS_473"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_473"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_264"
+      ]
+    },
+    {
+      "component_id": "BRATS_265",
+      "representative": "BRATS_265",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_265",
+        "BRATS_474"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_474"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_266",
+      "representative": "BRATS_266",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_266",
+        "BRATS_475"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_475"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_475"
+      ]
+    },
+    {
+      "component_id": "BRATS_267",
+      "representative": "BRATS_267",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_267",
+        "BRATS_476"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_476"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_267",
+        "BRATS_476"
+      ]
+    },
+    {
+      "component_id": "BRATS_268",
+      "representative": "BRATS_268",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_268"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_269",
+      "representative": "BRATS_269",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_269"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_270",
+      "representative": "BRATS_270",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_270"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_271",
+      "representative": "BRATS_271",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_271",
+        "BRATS_477"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_477"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_272",
+      "representative": "BRATS_272",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_272"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_273",
+      "representative": "BRATS_273",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_273",
+        "BRATS_478"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_478"
+      ],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_274",
+      "representative": "BRATS_274",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_274",
+        "BRATS_479"
+      ],
+      "excluded_redundant_ids": [
+        "BRATS_479"
+      ],
+      "prior_project_exposure_ids": [
+        "BRATS_479"
+      ]
+    },
+    {
+      "component_id": "BRATS_295",
+      "representative": "BRATS_295",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_295"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_296",
+      "representative": "BRATS_296",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_296"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_297",
+      "representative": "BRATS_297",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_297"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_297"
+      ]
+    },
+    {
+      "component_id": "BRATS_298",
+      "representative": "BRATS_298",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_298"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_299",
+      "representative": "BRATS_299",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_299"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_300",
+      "representative": "BRATS_300",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_300"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_300"
+      ]
+    },
+    {
+      "component_id": "BRATS_301",
+      "representative": "BRATS_301",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_301"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_301"
+      ]
+    },
+    {
+      "component_id": "BRATS_302",
+      "representative": "BRATS_302",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_302"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_303",
+      "representative": "BRATS_303",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_303"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_303"
+      ]
+    },
+    {
+      "component_id": "BRATS_304",
+      "representative": "BRATS_304",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_304"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_305",
+      "representative": "BRATS_305",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_305"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_306",
+      "representative": "BRATS_306",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_306"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_306"
+      ]
+    },
+    {
+      "component_id": "BRATS_307",
+      "representative": "BRATS_307",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_307"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_308",
+      "representative": "BRATS_308",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_308"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_309",
+      "representative": "BRATS_309",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_309"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_310",
+      "representative": "BRATS_310",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_310"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_311",
+      "representative": "BRATS_311",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_311"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_312",
+      "representative": "BRATS_312",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_312"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_313",
+      "representative": "BRATS_313",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_313"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_314",
+      "representative": "BRATS_314",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_314"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_315",
+      "representative": "BRATS_315",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_315"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_316",
+      "representative": "BRATS_316",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_316"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_317",
+      "representative": "BRATS_317",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_317"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_318",
+      "representative": "BRATS_318",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_318"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_318"
+      ]
+    },
+    {
+      "component_id": "BRATS_319",
+      "representative": "BRATS_319",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_319"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_320",
+      "representative": "BRATS_320",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_320"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_321",
+      "representative": "BRATS_321",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_321"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_322",
+      "representative": "BRATS_322",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_322"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_322"
+      ]
+    },
+    {
+      "component_id": "BRATS_323",
+      "representative": "BRATS_323",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_323"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_324",
+      "representative": "BRATS_324",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_324"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_324"
+      ]
+    },
+    {
+      "component_id": "BRATS_325",
+      "representative": "BRATS_325",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_325"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_326",
+      "representative": "BRATS_326",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_326"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_327",
+      "representative": "BRATS_327",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_327"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_327"
+      ]
+    },
+    {
+      "component_id": "BRATS_328",
+      "representative": "BRATS_328",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_328"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_329",
+      "representative": "BRATS_329",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_329"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_330",
+      "representative": "BRATS_330",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_330"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_331",
+      "representative": "BRATS_331",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_331"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_332",
+      "representative": "BRATS_332",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_332"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_333",
+      "representative": "BRATS_333",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_333"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_334",
+      "representative": "BRATS_334",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_334"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_335",
+      "representative": "BRATS_335",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_335"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_335"
+      ]
+    },
+    {
+      "component_id": "BRATS_336",
+      "representative": "BRATS_336",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_336"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_336"
+      ]
+    },
+    {
+      "component_id": "BRATS_337",
+      "representative": "BRATS_337",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_337"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_338",
+      "representative": "BRATS_338",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_338"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_339",
+      "representative": "BRATS_339",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_339"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_340",
+      "representative": "BRATS_340",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_340"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_341",
+      "representative": "BRATS_341",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_341"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_342",
+      "representative": "BRATS_342",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_342"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_342"
+      ]
+    },
+    {
+      "component_id": "BRATS_343",
+      "representative": "BRATS_343",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_343"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_344",
+      "representative": "BRATS_344",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_344"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_344"
+      ]
+    },
+    {
+      "component_id": "BRATS_345",
+      "representative": "BRATS_345",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_345"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_346",
+      "representative": "BRATS_346",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_346"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_347",
+      "representative": "BRATS_347",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_347"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_348",
+      "representative": "BRATS_348",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_348"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_349",
+      "representative": "BRATS_349",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_349"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_350",
+      "representative": "BRATS_350",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_350"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_351",
+      "representative": "BRATS_351",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_351"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_351"
+      ]
+    },
+    {
+      "component_id": "BRATS_352",
+      "representative": "BRATS_352",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_352"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_353",
+      "representative": "BRATS_353",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_353"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_354",
+      "representative": "BRATS_354",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_354"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_355",
+      "representative": "BRATS_355",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_355"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_355"
+      ]
+    },
+    {
+      "component_id": "BRATS_356",
+      "representative": "BRATS_356",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_356"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_356"
+      ]
+    },
+    {
+      "component_id": "BRATS_357",
+      "representative": "BRATS_357",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_357"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_357"
+      ]
+    },
+    {
+      "component_id": "BRATS_358",
+      "representative": "BRATS_358",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_358"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_359",
+      "representative": "BRATS_359",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_359"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_360",
+      "representative": "BRATS_360",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_360"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_361",
+      "representative": "BRATS_361",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_361"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_362",
+      "representative": "BRATS_362",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_362"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_362"
+      ]
+    },
+    {
+      "component_id": "BRATS_363",
+      "representative": "BRATS_363",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_363"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_364",
+      "representative": "BRATS_364",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_364"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_365",
+      "representative": "BRATS_365",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_365"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_366",
+      "representative": "BRATS_366",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_366"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_366"
+      ]
+    },
+    {
+      "component_id": "BRATS_367",
+      "representative": "BRATS_367",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_367"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_368",
+      "representative": "BRATS_368",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_368"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_369",
+      "representative": "BRATS_369",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_369"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_370",
+      "representative": "BRATS_370",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_370"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_370"
+      ]
+    },
+    {
+      "component_id": "BRATS_371",
+      "representative": "BRATS_371",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_371"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_372",
+      "representative": "BRATS_372",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_372"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_373",
+      "representative": "BRATS_373",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_373"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_374",
+      "representative": "BRATS_374",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_374"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_375",
+      "representative": "BRATS_375",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_375"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_376",
+      "representative": "BRATS_376",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_376"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_376"
+      ]
+    },
+    {
+      "component_id": "BRATS_377",
+      "representative": "BRATS_377",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_377"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_377"
+      ]
+    },
+    {
+      "component_id": "BRATS_378",
+      "representative": "BRATS_378",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_378"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_379",
+      "representative": "BRATS_379",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_379"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_380",
+      "representative": "BRATS_380",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_380"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_381",
+      "representative": "BRATS_381",
+      "assigned_partition": "test",
+      "all_source_ids": [
+        "BRATS_381"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_381"
+      ]
+    },
+    {
+      "component_id": "BRATS_382",
+      "representative": "BRATS_382",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_382"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_414",
+      "representative": "BRATS_414",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_414"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_417",
+      "representative": "BRATS_417",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_417"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_417"
+      ]
+    },
+    {
+      "component_id": "BRATS_423",
+      "representative": "BRATS_423",
+      "assigned_partition": "val",
+      "all_source_ids": [
+        "BRATS_423"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_480",
+      "representative": "BRATS_480",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_480"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_481",
+      "representative": "BRATS_481",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_481"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_482",
+      "representative": "BRATS_482",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_482"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_483",
+      "representative": "BRATS_483",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_483"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": []
+    },
+    {
+      "component_id": "BRATS_484",
+      "representative": "BRATS_484",
+      "assigned_partition": "train",
+      "all_source_ids": [
+        "BRATS_484"
+      ],
+      "excluded_redundant_ids": [],
+      "prior_project_exposure_ids": [
+        "BRATS_484"
+      ]
+    }
+  ],
+  "limitations": "Numerical source-image grouping only. Published partition is not proof of historical training. Do not present as untouched, patient-independent, or external test. Use distinct verified patient/site cohort for confirmatory work."
+}

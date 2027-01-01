@@ -1,0 +1,13 @@
+Opened desktop browser
+BRATS_157 overlay pixel checks passed
+BRATS_267 overlay pixel checks passed
+BRATS_218 overlay pixel checks passed
+BRATS_157 overlay pixel checks passed
+Desktop 1440: three studies, all five overlay states, original modality preserved, linked slices, reset, exact sampled canvas pixels and recorded Dice; no network or errors.
+Opened touch browser
+BRATS_157 overlay pixel checks passed
+BRATS_267 overlay pixel checks passed
+BRATS_218 overlay pixel checks passed
+BRATS_157 overlay pixel checks passed
+Touch 390: three studies, all five overlay states, original modality preserved, linked slices, reset, exact sampled canvas pixels and recorded Dice; no network or errors.
+Corrupt case fails closed; separate valid study recovers.

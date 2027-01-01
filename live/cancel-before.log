@@ -1,0 +1,14 @@
+Section research viewer: http://127.0.0.1:33695  (Ctrl+C stops local server)
+127.0.0.1 - - [01/Jan/2027 00:15:29] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:15:30] "GET /live.js HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:15:30] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:15:31] "POST /analyze HTTP/1.1" 202 -
+127.0.0.1 - - [01/Jan/2027 00:15:31] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:15:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:15:32] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:15:33] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 00:15:33] "POST /cancel HTTP/1.1" 404 -
+BEFORE: original actual running Analyze has no cancel control or endpoint; analysis buttons remain disabled.
+[0;93m2027-01-01 00:15:31.976632068 [W:onnxruntime:Default, telemetry_1ds.cc:613 operator()] Failed to persist telemetry device ID; using an in-memory identifier[m
+
+Analysis failed for BRATS_075: SegResNet did not produce a mask

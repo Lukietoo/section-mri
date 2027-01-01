@@ -1,0 +1,2 @@
+Desktop 1440 fixed case, eight standard overlays and six error overlays with real canvas pixel checks passed; overlap, missed, extra, source modality, legend/reset verified.
+Touch 390 fixed case, eight standard overlays and six error overlays with real canvas pixel checks passed; overlap, missed, extra, source modality, legend/reset verified.

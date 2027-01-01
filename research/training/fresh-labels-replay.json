@@ -1,0 +1,140 @@
+{
+  "status": "all_saved_prediction_overlaps_replayed",
+  "protocol_sha256": "5b491866fc8b7d053e99716ba69f62efe6b2e28e039bc869932a16b46a475ed1",
+  "reference_cases": 20,
+  "reference_bytes": 563833,
+  "newly_fetched_count": 20,
+  "sources": [
+    {
+      "case": "BRATS_342",
+      "label_sha256": "854ef71be6957c225ce2987fe3a7618718d084aab0d020571dd9181e45f5c08a",
+      "bytes": 19860,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_300",
+      "label_sha256": "72c5a6561fe770044932b22dadc5dcebf074ed3a44b6633312612a38adb00485",
+      "bytes": 39443,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_120",
+      "label_sha256": "967085ee0fc5eb501e90b60ebd420e94faeded2c1cccaa437f0e61594ddce371",
+      "bytes": 19157,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_047",
+      "label_sha256": "1ed05bbf5c44985d6e8070c74ebecb5ba8d325f45ef70c77dc0466cd95452647",
+      "bytes": 44135,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_031",
+      "label_sha256": "47151aed0f88edb249e793795945b2b69aa8d2f27b52c3c57605ff58e9a48746",
+      "bytes": 18919,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_037",
+      "label_sha256": "33a38be4974383ca149fbd928dc7a37314e453d8f3b9a14ca9ee24f0202d28e8",
+      "bytes": 28873,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_466",
+      "label_sha256": "06a12278cf4be3e59027197d0e2ed0af82f35dd414fea63bc0f7d74d446ac7a3",
+      "bytes": 13208,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_257",
+      "label_sha256": "b83973f2b5e34b4c5afceb020e93d971953f341bdd6a474542d296057c777b0e",
+      "bytes": 27816,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_405",
+      "label_sha256": "2e2bbfd5bf0cb9a5b50b957d44665e05660cc7e7378bc6694d91aaf1c76f10a0",
+      "bytes": 21075,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_059",
+      "label_sha256": "7d5d5f2d44b840bc70fc647498249a944b10666eb1ce846e150b4d8ef1ca525b",
+      "bytes": 29335,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_420",
+      "label_sha256": "207ce7afd30db7c27fdf630c93cec4ea271c6796e9b07e219293ff71616706a8",
+      "bytes": 21749,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_344",
+      "label_sha256": "abad2a961c7ed3c4d4c1a4b4a604f06689b29c046669323d4e2ae105139f62ed",
+      "bytes": 31255,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_336",
+      "label_sha256": "29301e6914519f3aa46053e06cab5dc7fe4253aaabfdc2d84d49c6e8e281c7fe",
+      "bytes": 25621,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_081",
+      "label_sha256": "d5b7a631c479d3b3e147e818dade639d997ab3c2ca3e19e148ccb4a61d59f990",
+      "bytes": 29121,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_240",
+      "label_sha256": "82338f2c2cd67a1b19a154b872e2787d6d2c9046cff6ebf87b9b8be229feb67b",
+      "bytes": 50733,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_071",
+      "label_sha256": "ea504722d65cb990924f19c50bde7ab4b1071b74e459cc919ee43d57404f00bf",
+      "bytes": 23170,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_057",
+      "label_sha256": "15fc18960aa124d2e30d4436e26ed9e015812b8ab0c834080dbf2eb54ecdbd25",
+      "bytes": 35185,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_407",
+      "label_sha256": "577e5db9f278506afff1972fe51d91fee027e9751fd08ef2c1df5687bb604b01",
+      "bytes": 22993,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_064",
+      "label_sha256": "bcd8e69f1e6ec7d09dd39f50f15890a2526fc2e1530cc98e1bb060d1ae2d5139",
+      "bytes": 41936,
+      "downloaded": true
+    },
+    {
+      "case": "BRATS_454",
+      "label_sha256": "02673dbfaa00636cdf8a31663ac8c60a16f864857eec0a37895536f09d82ee09",
+      "bytes": 20249,
+      "downloaded": true
+    }
+  ],
+  "stages": {
+    "primary": {
+      "predictions_verified": 132,
+      "max_absolute_dice_error": 0
+    },
+    "validation_full": {
+      "predictions_verified": 36,
+      "max_absolute_dice_error": 0
+    }
+  },
+  "scope": "Raw public reference versus saved derived masks; no model weights/inference or clinical validation."
+}

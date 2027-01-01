@@ -13,11 +13,7 @@ tumor presence/absence detector, or external model validation.
 
 ## Setup (free, no accounts or API keys)
 
-This add-on archive contains the `live/` folder only. Copy it into the Section v0.3.1
-project root, the directory containing the original `viewer.template.html`,
-`build_gallery.py`, `run_prediction.py`, `evaluation-manifest.json`, and baseline
-data/model attribution documents. The baseline viewer is a separate existing deliverable.
-Use Python 3.12 and preferably a fresh virtual environment:
+Run these commands from the root of this repository. Use Python 3.12 and preferably a fresh virtual environment:
 
 ```sh
 python3.12 -m venv .venv
@@ -35,13 +31,12 @@ python live/server.py --inputs evaluation-input --port 8765
 ```
 
 Open **http://127.0.0.1:8765** in a recent Chromium browser. Internet access is needed only
-for fetching the licensed research assets and dependencies above; after setup all app
-preview, analysis and rendering traffic stays on loopback. Press Ctrl+C in the running
+for fetching the licensed research assets and dependencies above. The app HTTP interface stays on loopback. Section sets the documented ORT_DISABLE_TELEMETRY=1 before initializing ONNX Runtime to prevent native 1DS telemetry; the API opt-out is also applied. See the [pinned runtime privacy notice](https://github.com/microsoft/onnxruntime/blob/v1.32.0/docs/Privacy.md#disabling-telemetry). Press Ctrl+C in the running
 terminal to stop the server (and terminate an active inference child). Use another local
 port with `--port` if necessary. It intentionally binds only to 127.0.0.1 rather than
 exposing the server on the network. Do not reverse-proxy or deploy this local demo publicly.
 
-The model and sample weights/volumes are not redistributed in this add-on archive. The
+The model and sample weights/volumes are not redistributed in this repository. The
 manifest pins the exact original SHA-256 digests; missing pairs are omitted from the
 selector and unexpected bytes cause failure, not a fake result.
 
@@ -60,6 +55,8 @@ selector and unexpected bytes cause failure, not a fake result.
 CPU time varies; the actual model usually takes tens of seconds to a few minutes rather
 than a fixed fake progress bar. The status line reports the stage the server reached and
 wall-clock elapsed time. There is one active job at a time; duplicate requests are refused.
+While a job is active, use **Cancel** to stop that specific local run. The button is enabled only for the selected active case; the server keeps the analysis slot occupied until the child exits and temporary files are cleaned up. A cancelled run never exposes a result or a made-up score. Start Analyze again after cancellation. Stale and cross-origin requests cannot interrupt a newer job.
+
 The previous result is replaced when a new run starts. Navigating to a result does not
 compute again or pretend a precomputed mask is a live prediction.
 
@@ -111,7 +108,7 @@ The source images and model masks are licensed research assets/derivatives; reta
 attribution, note the display cropping and normalization modifications, and preserve
 CC BY-SA 4.0 for redistributed data/derivatives. See the baseline
 `README-SOURCE.md`, `README-MODEL.md`, `README-EVALUATION.md` for further details.
-This add-on supplies no new trained weights and does not claim independent validation
+This demo supplies no new trained weights and does not claim independent validation
 or clinical efficacy.
 
 ### Lightweight recovered-source checks (no ONNX inference)
@@ -130,4 +127,8 @@ server, exercise route guards and three-plane browser source controls, and requi
 the local job to remain idle. None starts model inference.
 
 ## Final re-verification
-The recovered source was independently re-tested end-to-end after the reset. Actual Analyze produced the exact prior pinned CPU mask and passed 3,110 pixel checks, linked viewer navigation, and touch emulation. See the final section of VERIFICATION.md and live-retest.log. The accompanying live demo is an actual recording; only the waiting interval was accelerated and labeled. The video is separate from the earlier offline gallery demo.
+The recovered source was independently re-tested end-to-end after the reset. Actual Analyze produced the exact prior pinned CPU mask and passed 3,110 pixel checks, linked viewer navigation, and touch emulation. See the final section of [VERIFICATION.md](VERIFICATION.md). The accompanying live demo is an actual recording; only the waiting interval was accelerated and labeled. The video is separate from the earlier offline gallery demo.
+
+The cancellation regression exercises the actual local viewer and pinned weights: start, cancel a running CPU job, check cancelled result is unavailable, start again, reject a stale cancellation ID, and verify the completed model mask. A 390px touch-emulated browser also starts and cancels an actual analysis. Run `PYTHON=/path/to/venv/bin/python CHROMIUM=/path/to/chromium node live/test_cancel_live.cjs evaluation-input`.
+
+Starting Analyze again from a prior result switches to the source-only study page while the new inference runs; cancelling returns to source-only with no falsely labeled current-run metric. The actual browser rerun-state regression uses the pinned model and verifies both result URLs are unavailable after a new run is cancelled.
