@@ -67,5 +67,6 @@ jobs:
           export NODE_PATH="$RUNNER_TEMP/section-browser/node_modules"
           export CHROMIUM="$(node -e 'console.log(require("playwright").chromium.executablePath())')"
           node test-gallery.cjs
+          node test-input.cjs
           node research/robustness/viewer/test.cjs
           node research/training/viewer/test_viewer.cjs Section-MRI-Trained-Pilot.html

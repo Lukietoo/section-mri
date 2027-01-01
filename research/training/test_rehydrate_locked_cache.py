@@ -1,5 +1,7 @@
 """Actual official source cache rehydration for one training and one held-out case."""
-import pathlib,tempfile,unittest,json
+import importlib.util,pathlib,tempfile,unittest,json
+# audit.py and the raw scans only exist in a restored evidence checkout; see LOCKED-CACHE-RECOVERY.md.
+if importlib.util.find_spec('audit') is None:raise unittest.SkipTest('needs a restored evidence checkout (LOCKED-CACHE-RECOVERY.md)')
 from rehydrate_locked_cache import rebuild,verify_cache_row,ROOT
 class RecoveryTest(unittest.TestCase):
     def test_actual_training_and_heldout_cache_bytes(self):
