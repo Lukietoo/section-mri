@@ -40,7 +40,7 @@ We predeclared a paired perturbation experiment on 12 fixed non-demo research ca
 | FLAIR zero | 0.6620 |
 | T1 post-contrast zero | 0.8801 |
 
-FLAIR-zero mean paired change was −0.2344 (descriptive paired bootstrap 95% interval −0.3633 to −0.1215), with 11/12 cases declining. Removing T1 post-contrast had a smaller average change in whole-tumor overlap (−0.0163). All 24 primary and 4 fixed exploratory perturbations plus complete-input control ran. A simple T2 tensor substitution improved FLAIR-zero mean by 0.0297 on the predeclared four-case exploratory subset, but did not restore the complete-input result. These are synthetic perturbations of one frozen model, not actual missing acquisitions, clinical validity, or a novel method. No new model was trained.
+FLAIR-zero mean paired change was −0.2344 (descriptive paired bootstrap 95% interval −0.3633 to −0.1215), with 11/12 cases declining. Removing T1 post-contrast had a smaller average change in whole-tumor overlap (−0.0163). All 24 primary and 4 fixed exploratory perturbations plus complete-input control ran. A simple T2 tensor substitution improved FLAIR-zero mean by 0.0297 on the predeclared four-case exploratory subset, but did not restore the complete-input result. These are synthetic perturbations of one frozen model, not actual missing acquisitions, clinical validity, or a novel method. No new model was trained in this frozen-model experiment.
 
 [Full research report](research/robustness/Section-MRI-Robustness-Report.md) · [Experimental protocol](research/robustness/protocol.json) · [Reproducible evidence](research/robustness/evidence.zip) · [Proposed controlled modality-dropout training plan](research/robustness/Training-Pilot-Plan.md)
 
@@ -53,6 +53,23 @@ An intensity-scale-aware audit of the original 72 proposed training-pilot studie
 All 116,886 unordered source-image pairs were screened, all 333 flags confirmed or rejected using full-resolution four-sequence comparisons, and all 1,936 published sequence fingerprints matched. Twenty previously documented repeated-range controls were confirmed; 94 confirmed pairs were outside those control ranges (not a novelty claim). Twenty-six of 72 publisher test IDs have a confirmed source-image link to train/validation. The 63 retained IDs of our separate locked training pilot do not share any confirmed pair component. These tests cannot establish patient or site independence.
 
 [Complete source-only audit report](research/wide-audit/SOURCE-AUDIT.md) · [Auditable source code, protocols, and evidence](research/wide-audit/source-audit-evidence.zip) · [Case-level linkage reanalysis](research/wide-audit/REANALYSIS.md) · [Reanalysis code and results](research/wide-audit/reanalysis-evidence.zip).
+
+## New matched training experiment: a negative result
+
+We trained four new 3D SegResNet models (two fixed seeds, two matched arms; 4.7M parameters each), 275 optimizer updates per model on 43 training cases, with 9 validation and 11 internal held-out IDs. All 132 planned primary predictions were completed and independently recomputed against original source annotations and archived; this is not the pretrained model above.
+
+| Fixed held-out input (11 cases; seed-averaged) | Complete training | Modality-dropout training | Paired change |
+|---|---:|---:|---:|
+| Complete | 0.6043 | 0.4592 | −0.1451 |
+| FLAIR zero | 0.3111 | 0.3724 | +0.0614 |
+| T1ce zero | 0.6025 | 0.4327 | −0.1699 |
+| Combined missing inputs (primary) | 0.4568 | 0.4025 | −0.0543 |
+
+Primary descriptive paired-case bootstrap 95% interval [−0.0947, −0.0166], 3/11 improved. The predeclared directional criterion failed; full-input quality also declined. This p=0.5 zero-dropout schedule is **not** an improvement under the compact, from-scratch training budget. No tuning or changing the main pretrained demo model. Small same-dataset case-level pilot only; no patient-independent or clinical validation.
+
+[Full matched-training report](research/training/Section-MRI-Matched-Training-Primary-Report.md) · [All 132 masks, source, protocol, and verified evidence](research/training/primary-evidence.zip) · [Open the fixed illustrative trained-model viewer](Section-MRI-Trained-Pilot.html) · [Watch the actual viewer demo](media/trained-pilot-demo.mp4).
+
+![Paired training comparison](research/training/Section-MRI-Matched-Training-Results.svg)
 
 ## Explore model failure modes
 

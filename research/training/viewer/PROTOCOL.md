@@ -1,0 +1,7 @@
+# Fixed illustrative trained-model viewer
+
+Registered 2027-01-01 ~09:52 UTC during locked primary evaluation. The first actual primary job is complete, but no score is inspected for choosing this visualization.
+
+The illustration is fixed to **BRATS_342**, the first ID in the locked 11-case internal test ordering, and **seed 17**, the first locked seed. Include all six recorded primary predictions from this case and seed: matched complete-input baseline and modality-dropout-trained arms under complete input, FLAIR-zero and T1ce-zero. Include the original annotation and original four MRI display sequences. Do not choose a better-looking case, seed, result or slice from outcome statistics. Default focus is a predicted voxel nearest the complete-input baseline mask centroid or the display volume center if empty. A user can navigate the actual volume and switch overlays without changing source images or slice coordinates.
+
+This illustration will only be constructed after all 132 primary evaluation rows pass complete accounting. Validate exact locked protocol hash, source image/reference SHA, all recorded mask hashes and full-volume counts/Dice, crop preserving all mask voxels, actual canvas pixels and controls. The new pilot weights were trained from random initialization; do not equate them to the separate pretrained-model benchmark. No new training or score selection is performed for this visualization. One preselected case/seed is illustrative, not evidence of cohort efficacy. Research only, not medical diagnosis.

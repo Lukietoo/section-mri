@@ -35,6 +35,8 @@ jobs:
         run: |
           python3 -m venv "$RUNNER_TEMP/section-venv"
           "$RUNNER_TEMP/section-venv/bin/python" -m pip install --disable-pip-version-check numpy==2.3.5 nibabel==5.5.0 scipy==1.16.3 onnxruntime==1.32.0
+          "$RUNNER_TEMP/section-venv/bin/python" research/training/verify_committed.py
+          "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -s research/training/viewer -p test_pack.py -v
           cd research/robustness
           "$RUNNER_TEMP/section-venv/bin/python" -m unittest discover -p 'test_*.py' -v
       - name: Install pinned browser test dependencies
@@ -47,3 +49,4 @@ jobs:
           export CHROMIUM="$(node -e 'console.log(require("playwright").chromium.executablePath())')"
           node test-gallery.cjs
           node research/robustness/viewer/test.cjs
+          node research/training/viewer/test_viewer.cjs Section-MRI-Trained-Pilot.html
