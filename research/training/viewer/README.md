@@ -20,3 +20,5 @@ The predeclared primary result was negative: dropout's combined missing-sequence
 ## Attribution
 
 Medical Segmentation Decathlon Task01 BrainTumour (BraTS 2016/2017), BRATS_342, https://medicaldecathlon.com/ and https://doi.org/10.1038/s41467-022-30695-9. Derived MRI images, reference display and predicted masks and demo that contains them are CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Original NIfTI files and source labels are not redistributed here. Research and educational use only; no diagnosis, treatment or real patient data. Code provided for reproducibility without implying a data-derived code license.
+
+- Actual error-overlay video `media/trained-error-overlay-demo.mp4`: 1440×900, 34.12 seconds at 25fps (853 frames); only the 3.04-second opening wait was trimmed. Actual error toggle, switching six prediction states, fixed slices, original MRI modality, opacity, no network/page errors. SHA-256 1cefcc4e7b89001332f84f182c33f49f48c7b45cca1341f6169871bcff218371. `record_error_demo.cjs` reproduces the actual recording.

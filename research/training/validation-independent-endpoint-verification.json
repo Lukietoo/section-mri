@@ -1,0 +1,23 @@
+{
+  "status": "verified_independent_validation_diagnostic",
+  "scope": "predeclared complete-input diagnostic on 9 validation case IDs, fixed final primary models; no training or tuning decisions use these outcomes; not independent test",
+  "rows": 36,
+  "case_count": 9,
+  "seeds": [
+    17,
+    29
+  ],
+  "complete_mean": 0.7889677789888557,
+  "dropout_mean": 0.638851445858085,
+  "paired_delta_mean": -0.15011633313077077,
+  "positive_cases": 0,
+  "negative_cases": 9,
+  "tied_cases": 0,
+  "descriptive_case_bootstrap_95": [
+    -0.17869256370014558,
+    -0.12088925612140118
+  ],
+  "results_sha256": "a7464d43f5069cc0ee6dbdba0b18f116fcaa22c9be5a9b62355d3a049018b2f0",
+  "summary_sha256": "e277968335487e810d5db77318809a009004a2af72e849fb6108dd21520dc1fd",
+  "mask_overlap_verification_sha256": "00cf6e08f1d1cfe72087395df3006824840f403fb2eac2ac9f725cb079cebd44"
+}

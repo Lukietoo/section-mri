@@ -71,9 +71,11 @@ We trained four new 3D SegResNet models (two fixed seeds, two matched arms; 4.7M
 
 Primary descriptive paired-case bootstrap 95% interval [−0.0947, −0.0166], 3/11 improved. The predeclared directional criterion failed; full-input quality also declined. This p=0.5 zero-dropout schedule is **not** an improvement under the compact, from-scratch training budget. No tuning or changing the main pretrained demo model. Small same-dataset case-level pilot only; no patient-independent or clinical validation.
 
+**Separate predeclared validation-only diagnostic:** all 36 fixed-model complete-input predictions on the nine validation IDs were also independently verified. Complete-input mean Dice 0.7890 vs 0.6389 (paired change −0.1501; descriptive 95% paired-case bootstrap [−0.1787, −0.1209]; all nine worsened). This reproduces the full-input degradation direction on validation, not a second independent test; no new tuning or model updates. [Final training report](research/training/Section-MRI-Matched-Training-Final-Report.md) · [Validation-specific evidence](research/training/validation-evidence.zip).
+
 [Full matched-training report](research/training/Section-MRI-Matched-Training-Primary-Report.md) · [All 132 masks, source, protocol, and verified evidence](research/training/primary-evidence.zip) · [Open the fixed illustrative trained-model viewer](Section-MRI-Trained-Pilot.html) · [Watch the actual viewer demo](media/trained-pilot-demo.mp4).
 
-The fixed viewer also has an **Errors** toggle on each recorded prediction: green overlap, amber missed annotation, blue extra prediction, on the unchanged source MRI. All six error modes were verified pixel-by-pixel at sampled native canvas coordinates in actual desktop/touch browsers. No additional inference or changes to predictions.
+The fixed viewer also has an **Errors** toggle on each recorded prediction: green overlap, amber missed annotation, blue extra prediction, on the unchanged source MRI. All six error modes were verified pixel-by-pixel at sampled native canvas coordinates in actual desktop/touch browsers. No additional inference or changes to predictions. [Watch the real error-overlay workflow](media/trained-error-overlay-demo.mp4), with only 3.04 seconds of initial loading trimmed.
 
 ![Paired training comparison](research/training/Section-MRI-Matched-Training-Results.svg)
 
