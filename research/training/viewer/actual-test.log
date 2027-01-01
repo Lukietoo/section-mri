@@ -1,2 +1,2 @@
-Desktop 1440 fixed case, eight overlay states and real sampled canvas checks passed; slices, source modality and recorded scores verified.
-Touch 390 fixed case, eight overlay states and real sampled canvas checks passed; slices, source modality and recorded scores verified.
+Desktop 1440 fixed case, eight standard overlays and six error overlays with real canvas pixel checks passed; overlap, missed, extra, source modality, legend/reset verified.
+Touch 390 fixed case, eight standard overlays and six error overlays with real canvas pixel checks passed; overlap, missed, extra, source modality, legend/reset verified.

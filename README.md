@@ -73,6 +73,8 @@ Primary descriptive paired-case bootstrap 95% interval [−0.0947, −0.0166], 3
 
 [Full matched-training report](research/training/Section-MRI-Matched-Training-Primary-Report.md) · [All 132 masks, source, protocol, and verified evidence](research/training/primary-evidence.zip) · [Open the fixed illustrative trained-model viewer](Section-MRI-Trained-Pilot.html) · [Watch the actual viewer demo](media/trained-pilot-demo.mp4).
 
+The fixed viewer also has an **Errors** toggle on each recorded prediction: green overlap, amber missed annotation, blue extra prediction, on the unchanged source MRI. All six error modes were verified pixel-by-pixel at sampled native canvas coordinates in actual desktop/touch browsers. No additional inference or changes to predictions.
+
 ![Paired training comparison](research/training/Section-MRI-Matched-Training-Results.svg)
 
 ## Explore model failure modes
