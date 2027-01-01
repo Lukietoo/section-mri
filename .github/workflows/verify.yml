@@ -31,6 +31,14 @@ jobs:
         run: |
           python3 research/wide-audit/verify_committed.py
           python3 -m unittest discover -s research/wide-audit -p test_verify_committed.py -v
+      - name: Reconstruct source-grouped manifest
+        run: |
+          mkdir -p "$RUNNER_TEMP/section-audit" "$RUNNER_TEMP/section-primary"
+          python3 -m zipfile -e research/wide-audit/source-audit-evidence.zip "$RUNNER_TEMP/section-audit"
+          python3 -m zipfile -e research/training/primary-evidence.zip "$RUNNER_TEMP/section-primary"
+          python3 research/wide-audit/grouped/build_grouped_manifest.py research "$RUNNER_TEMP/section-audit/evidence/component-map.json" "$RUNNER_TEMP/section-primary/evidence/locked-protocol.json" "$RUNNER_TEMP/grouped.json"
+          cmp research/wide-audit/grouped/grouped-manifest.json "$RUNNER_TEMP/grouped.json"
+          python3 -m unittest discover -s research/wide-audit/grouped -p test_grouped_manifest.py -v
       - name: Analytic research-method tests
         run: |
           python3 -m venv "$RUNNER_TEMP/section-venv"

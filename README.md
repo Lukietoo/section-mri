@@ -48,11 +48,15 @@ FLAIR-zero mean paired change was −0.2344 (descriptive paired bootstrap 95% in
 
 An intensity-scale-aware audit of the original 72 proposed training-pilot studies found four near-identical MRI pairs missed by exact voxel fingerprints, including one pair crossing the provisional train/test partition. Independent full-resolution verification found identical nonzero foreground support in all 16 corresponding channels and minimum foreground Pearson correlation greater than 0.999998. Both IDs of every pair were excluded before any model training or held-out predictions, leaving a 43/10/11 revised case-level candidate set before the separate prior-source context screen; no patient identity or site independence claim. [Audit finding, actual image comparison and reproducibility evidence](research/leakage-audit/README.md).
 
+[Download the two-page research brief (PDF)](research/Section-MRI-Research-Brief.pdf).
+
 ## Dataset-wide source audit
 
 All 116,886 unordered source-image pairs were screened, all 333 flags confirmed or rejected using full-resolution four-sequence comparisons, and all 1,936 published sequence fingerprints matched. Twenty previously documented repeated-range controls were confirmed; 94 confirmed pairs were outside those control ranges (not a novelty claim). Twenty-six of 72 publisher test IDs have a confirmed source-image link to train/validation. The 63 retained IDs of our separate locked training pilot do not share any confirmed pair component. These tests cannot establish patient or site independence.
 
 [Complete source-only audit report](research/wide-audit/SOURCE-AUDIT.md) · [Auditable source code, protocols, and evidence](research/wide-audit/source-audit-evidence.zip) · [Case-level linkage reanalysis](research/wide-audit/REANALYSIS.md) · [Reanalysis code and results](research/wide-audit/reanalysis-evidence.zip).
+
+The source-only audit also enables a deterministic [example future grouped training manifest](research/wide-audit/grouped/README.md) with one representative per confirmed component: 235/66/69 train/validation/test, 370 IDs total, 114 redundant IDs excluded. It is not a new untouched test set: 64 of 69 proposed test components have recorded project exposure; remaining IDs may also have historical exposure. No model was trained on this example.
 
 ## New matched training experiment: a negative result
 
