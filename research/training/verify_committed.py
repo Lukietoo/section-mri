@@ -14,8 +14,10 @@ EXPECTED = {
     "zip": "1026204edcfe6192ca35729995181828ab3138792289008050f1acf5bbdb88b4",
     "results": "9b0470dcb2c047a7d093492b8e9a7e0533198eca6ff316bf09a4fe653f077b85",
     "endpoint": "69d1a785e70348e42a43927b511ccf91904f203d516a0c05aa3fefa55501420e",
-    "viewer": "03688e21161bbd53ca0393dd01bd444aaf7a2c92d09b58ebff8b2b308156a119",
+    "viewer_data": "0c67d23a50577e9be4768495a84b1d3f196bdb47ade7ef2a7c12f71afb239548",
 }
+SLOT = ('<script id="meta" type="application/json">__META__</script>'
+        '<script id="payload" type="application/octet-stream">__PAYLOAD__</script>')
 
 
 def sha(p):
@@ -31,7 +33,13 @@ def run():
     archive = HERE/"primary-evidence.zip"
     viewer = ROOT/"Section-MRI-Trained-Pilot.html"
     require(sha(archive) == EXPECTED["zip"], "Training evidence digest mismatch")
-    require(sha(viewer) == EXPECTED["viewer"], "Trained viewer digest mismatch")
+    # The page must be exactly the committed template around the pinned scan, masks and scores.
+    # Interface edits only need a rebuilt page; any change to the embedded evidence still fails.
+    before, after = (HERE/"viewer/template.html").read_text().split(SLOT)
+    page = viewer.read_text()
+    require(page.startswith(before) and page.endswith(after), "Trained viewer differs from its template")
+    embedded = page[len(before):len(page)-len(after)]
+    require(hashlib.sha256(embedded.encode()).hexdigest() == EXPECTED["viewer_data"], "Trained viewer data mismatch")
     with tempfile.TemporaryDirectory(prefix="section-primary-") as td:
         td = Path(td)
         with zipfile.ZipFile(archive) as z:

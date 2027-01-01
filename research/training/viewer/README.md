@@ -14,7 +14,7 @@ The predeclared primary result was negative: dropout's combined missing-sequence
 - Actual 1440×900 desktop and touch-emulated 390×844 Chromium tested all eight standard overlays plus six error overlays, every error category's sampled native canvas pixels, original numerical scores, original MRI sequence, locked slice selection, reset and no network/page errors.
 - `Section-MRI-Trained-Pilot-Demo.mp4` (the earlier standard-overlay demonstration, not in this final offline ZIP) was a continuous actual 1440×900 Chromium recording, 38.68 seconds, 25fps/967 frames. No cuts, sped-up segments, generated film or audio; capture-only cursor tracks the real pointer events.
 - `test_pack.py` checks mask geometry and checksum rejection. `build.py` rejects incomplete evaluations and mismatched source/model/masks. `test_viewer.cjs` checks actual UI; `record_demo.cjs` records the real workflow. 
-- SHA-256 HTML: 03688e21161bbd53ca0393dd01bd444aaf7a2c92d09b58ebff8b2b308156a119.
+- SHA-256 of the embedded scan, masks and scores: 0c67d23a50577e9be4768495a84b1d3f196bdb47ade7ef2a7c12f71afb239548 (checked by `../verify_committed.py`).
 - SHA-256 demo: 35d270ab48d43cae45b53fa9891be77e9bb64b0099bdfad5edf64b5d8d4872f4.
 
 ## Attribution
