@@ -4,7 +4,7 @@ Section is a brain MRI viewer that runs offline in one HTML file. It shows a sca
 
 ![Section with the Errors overlay on: green where model and annotation agree, orange where the model missed, blue where it marked extra](media/viewer.png)
 
-[36-second gallery demo](media/demo.mp4) · [Live model run](media/live-demo.mp4) · [Two-page research brief (PDF)](research/Section-MRI-Research-Brief.pdf)
+[34-second gallery demo](media/demo.mp4) · [Live model run](media/live-demo.mp4) · [Two-page research brief (PDF)](research/Section-MRI-Research-Brief.pdf)
 
 ## Try it
 
